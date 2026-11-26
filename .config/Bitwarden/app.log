@@ -2795,3 +2795,32 @@
 [2026-11-26 08:54:02.296] [info]  Retrieving application id
 [2026-11-26 09:12:04.794] [info]  Retrieving application id
 [2026-11-26 09:12:04.799] [info]  Retrieving application id
+[2026-11-26 09:33:37.880] [info]  Retrieving application id
+[2026-11-26 09:33:37.881] [info]  Retrieving application id
+[2026-11-26 09:35:36.274] [info]  [NAPI] [INFO] ssh_agent::server::session_bind: verified fingerprint=SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU is_forwarding=false
+[2026-11-26 09:35:36.274] [info]  [NAPI] [INFO] ssh_agent::authorization: Keystore not yet initialized on list request, requesting list approval.
+[2026-11-26 09:35:41.483] [info]  Retrieving application id
+[2026-11-26 09:35:41.725] [info]  Retrieving application id
+[2026-11-26 09:35:41.730] [info]  Retrieving application id
+[2026-11-26 09:35:41.848] [info]  [NAPI] [INFO] desktop_core::password::password: OS keyring is_locked=false
+[2026-11-26 09:35:41.851] [info]  [NAPI] [INFO] ssh_agent::agent: Key data replaced.
+[2026-11-26 09:35:41.852] [info]  [NAPI] [INFO] ssh_agent::agent: Key data replaced.
+[2026-11-26 09:35:41.868] [info]  Retrieving application id
+[2026-11-26 09:35:41.896] [info]  Retrieving application id
+[2026-11-26 09:35:41.979] [info]  [EncryptedMigrationsScheduler] No migrations needed for user b7b07107-0929-4e1c-9604-37dd5b845d2f
+[2026-11-26 09:35:42.538] [info]  Environment did not respond in time, emitting previous config.
+[2026-11-26 09:38:38.991] [info]  [NAPI] [INFO] ssh_agent::server::session_bind: verified fingerprint=SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU is_forwarding=false
+[2026-11-26 09:38:38.992] [info]  [NAPI] [INFO] ssh_agent::authorization: Allowing list request.
+[2026-11-26 09:41:32.174] [error] Error refreshing access token:  Error: Failed to fetch
+[2026-11-26 09:45:36.176] [info]  [NAPI] [INFO] ssh_agent::server::session_bind: verified fingerprint=SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU is_forwarding=false
+[2026-11-26 09:45:36.177] [info]  [NAPI] [INFO] ssh_agent::authorization: Allowing list request.
+[2026-11-26 09:52:23.339] [info]  [NAPI] [INFO] ssh_agent::server::session_bind: verified fingerprint=SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU is_forwarding=false
+[2026-11-26 09:52:23.340] [info]  [NAPI] [INFO] ssh_agent::authorization: Allowing list request.
+[2026-11-26 09:56:55.407] [info]  [NAPI] [INFO] ssh_agent::server::session_bind: verified fingerprint=SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU is_forwarding=false
+[2026-11-26 09:56:55.408] [info]  [NAPI] [INFO] ssh_agent::authorization: Allowing list request.
+[2026-11-26 09:57:55.800] [info]  [NAPI] [INFO] ssh_agent::server::session_bind: verified fingerprint=SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU is_forwarding=false
+[2026-11-26 09:57:55.800] [info]  [NAPI] [INFO] ssh_agent::authorization: Allowing list request.
+[2026-11-26 09:58:58.094] [info]  [NAPI] [INFO] ssh_agent::server::session_bind: verified fingerprint=SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU is_forwarding=false
+[2026-11-26 09:58:58.095] [info]  [NAPI] [INFO] ssh_agent::authorization: Allowing list request.
+[2026-11-26 09:59:22.449] [info]  [NAPI] [INFO] ssh_agent::server::session_bind: verified fingerprint=SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU is_forwarding=false
+[2026-11-26 09:59:22.449] [info]  [NAPI] [INFO] ssh_agent::authorization: Allowing list request.

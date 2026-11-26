@@ -1,3 +1,15 @@
-2026/11/24-13:02:34.844 a87 Reusing MANIFEST /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_github.com_0.indexeddb.leveldb/MANIFEST-000001
-2026/11/24-13:02:34.844 a87 Recovering log #7
-2026/11/24-13:02:34.845 a87 Reusing old log /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_github.com_0.indexeddb.leveldb/000007.log 
+2026/11/26-09:31:21.374 a7a Reusing MANIFEST /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_github.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/26-09:31:21.375 a7a Recovering log #7
+2026/11/26-09:31:21.375 a7a Reusing old log /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_github.com_0.indexeddb.leveldb/000007.log 
+2026/11/26-09:38:25.436 a7d Level-0 table #12: started
+2026/11/26-09:38:25.438 a7d Level-0 table #12: 19789 bytes OK
+2026/11/26-09:38:25.440 a7d Delete type=0 #7
+2026/11/26-09:38:25.440 a7d Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2026/11/26-09:38:25.441 a7d Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x02\x01\x1f\x03\x00\x90h(`"zB\x00\x01T\x00k\x00e\x00y\x00-\x00[\x00"\x00i\x00s\x00:\x00p\x00r\x00 \x00i\x00s\x00:\x00o\x00p\x00e\x00n\x00 \x00a\x00r\x00c\x00h\x00i\x00v\x00e\x00d\x00:\x00f\x00a\x00l\x00s\x00e\x00 \x00s\x00o\x00r\x00t\x00:\x00u\x00p\x00d\x00a\x00t\x00e\x00d\x00-\x00d\x00e\x00s\x00c\x00"\x00,\x00"\x00a\x00u\x00t\x00h\x00o\x00r\x00"\x00,\x00"\x00g\x00c\x00o\x00d\x00e\x00u\x00s\x00"\x00,\x00"\x00o\x00n\x00e\x00-\x00y\x00e\x00a\x00r\x00"\x00]' @ 601 : 1
+2026/11/26-09:38:25.441 a7d Compacting 1@1 + 1@2 files
+2026/11/26-09:38:25.443 a7d Generated table #13@1: 102 keys, 36189 bytes
+2026/11/26-09:38:25.443 a7d Compacted 1@1 + 1@2 files => 36189 bytes
+2026/11/26-09:38:25.444 a7d compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/11/26-09:38:25.445 a7d Delete type=2 #9
+2026/11/26-09:38:25.445 a7d Delete type=2 #12
+2026/11/26-09:38:25.445 ac3 Manual compaction at level-1 from '\x00\x02\x01\x1f\x03\x00\x90h(`"zB\x00\x01T\x00k\x00e\x00y\x00-\x00[\x00"\x00i\x00s\x00:\x00p\x00r\x00 \x00i\x00s\x00:\x00o\x00p\x00e\x00n\x00 \x00a\x00r\x00c\x00h\x00i\x00v\x00e\x00d\x00:\x00f\x00a\x00l\x00s\x00e\x00 \x00s\x00o\x00r\x00t\x00:\x00u\x00p\x00d\x00a\x00t\x00e\x00d\x00-\x00d\x00e\x00s\x00c\x00"\x00,\x00"\x00a\x00u\x00t\x00h\x00o\x00r\x00"\x00,\x00"\x00g\x00c\x00o\x00d\x00e\x00u\x00s\x00"\x00,\x00"\x00o\x00n\x00e\x00-\x00y\x00e\x00a\x00r\x00"\x00]' @ 601 : 1 .. (end); will stop at (end)

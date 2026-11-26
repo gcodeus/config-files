@@ -1,15 +1,3 @@
-2026/11/26-09:09:21.667 a7a Reusing MANIFEST /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_mail.google.com_0.indexeddb.leveldb/MANIFEST-000001
-2026/11/26-09:09:21.667 a7a Recovering log #7
-2026/11/26-09:09:21.671 a7a Reusing old log /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_mail.google.com_0.indexeddb.leveldb/000007.log 
-2026/11/26-09:09:56.204 a7d Level-0 table #12: started
-2026/11/26-09:09:56.208 a7d Level-0 table #12: 74587 bytes OK
-2026/11/26-09:09:56.210 a7d Delete type=0 #7
-2026/11/26-09:09:56.211 a7d Manual compaction at level-0 from (begin) .. (end); will stop at (end)
-2026/11/26-09:09:56.211 a7d Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x01\x01\x02\x01(\x00S\x00t\x00o\x00r\x00e\x00d\x00N\x00e\x00t\x00w\x00o\x00r\x00k\x00F\x00e\x00t\x00c\x00h\x00C\x00o\x00u\x00n\x00t\x00e\x00r\x00s\x00:\x00:\x00S\x00T\x00A\x00T\x00I\x00C\x00_\x00A\x00S\x00S\x00E\x00T' @ 1176 : 1
-2026/11/26-09:09:56.211 a7d Compacting 1@1 + 1@2 files
-2026/11/26-09:09:56.214 a7d Generated table #13@1: 71 keys, 1879 bytes
-2026/11/26-09:09:56.214 a7d Compacted 1@1 + 1@2 files => 1879 bytes
-2026/11/26-09:09:56.216 a7d compacted to: files[ 0 0 1 0 0 0 0 ]
-2026/11/26-09:09:56.216 a7d Delete type=2 #9
-2026/11/26-09:09:56.216 a7d Delete type=2 #12
-2026/11/26-09:09:56.216 a7d Manual compaction at level-1 from '\x00\x01\x01\x02\x01(\x00S\x00t\x00o\x00r\x00e\x00d\x00N\x00e\x00t\x00w\x00o\x00r\x00k\x00F\x00e\x00t\x00c\x00h\x00C\x00o\x00u\x00n\x00t\x00e\x00r\x00s\x00:\x00:\x00S\x00T\x00A\x00T\x00I\x00C\x00_\x00A\x00S\x00S\x00E\x00T' @ 1176 : 1 .. (end); will stop at (end)
+2026/11/26-09:38:18.346 ac3 Reusing MANIFEST /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_mail.google.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/26-09:38:18.346 ac3 Recovering log #11
+2026/11/26-09:38:18.346 ac3 Reusing old log /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_mail.google.com_0.indexeddb.leveldb/000011.log 

@@ -22,4 +22,8 @@ function safe-eject
     echo "✓ /run/media/$USER/argv[1] safely removed"
 end
 
-
+function cfg-push
+    cfg add .config
+    cfg commit -m "update"
+    cfg push
+end
