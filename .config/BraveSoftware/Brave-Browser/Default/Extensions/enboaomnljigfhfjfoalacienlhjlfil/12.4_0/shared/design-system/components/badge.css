@@ -1,0 +1,40 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/* Text-only metadata: shared geometry, semantic color variants. */
+@layer ut.components {
+  .ut-badge[data-variant] {
+    display: inline-flex;
+    align-items: center;
+    box-sizing: border-box;
+    flex: 0 0 auto;
+    max-width: 100%;
+    height: var(--ut-badge-height);
+    margin: 0;
+    padding: 2px var(--ut-badge-padding-x);
+    border: 0;
+    border-radius: var(--ut-badge-radius);
+    background: var(--ut-badge-bg);
+    color: var(--ut-badge-text);
+    font-size: var(--ut-badge-font-size);
+    font-weight: var(--ut-badge-font-weight);
+    line-height: var(--ut-badge-line-height);
+    letter-spacing: normal;
+    text-transform: none;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    box-shadow: none;
+    cursor: inherit;
+  }
+  .ut-badge[data-variant="recommended"] { --ut-badge-bg: var(--ut-badge-recommended-bg); --ut-badge-text: var(--ut-badge-recommended-text); }
+  .ut-badge[data-variant="active"] { --ut-badge-bg: var(--ut-badge-active-bg); --ut-badge-text: var(--ut-badge-active-text); }
+  .ut-badge[data-variant="experimental"] { --ut-badge-bg: var(--ut-badge-experimental-bg); --ut-badge-text: var(--ut-badge-experimental-text); }
+  .ut-badge[data-variant="plus"] { --ut-badge-bg: var(--ut-badge-plus-bg); --ut-badge-text: var(--ut-badge-plus-text); }
+  .ut-badge[data-variant][hidden] { display: none; }
+}

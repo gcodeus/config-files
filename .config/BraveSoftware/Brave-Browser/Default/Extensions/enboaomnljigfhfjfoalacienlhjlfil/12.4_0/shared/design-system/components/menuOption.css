@@ -1,0 +1,39 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/* Compact menu actions, scoped to products that import this component. */
+@layer ut.surfaces {
+  .ut-menu-option {
+    --ut-menu-option-background: transparent;
+    background: var(--ut-menu-option-background);
+    min-height: 40px;
+    box-sizing: border-box;
+    border-radius: var(--ut-radius-state);
+    transition: background-color var(--ut-motion-duration-fast) ease;
+    transform: none;
+  }
+  .ut-menu-option:is([aria-current="page"], [aria-checked="true"], [aria-selected="true"]) {
+    --ut-menu-option-background: var(--ut-interaction-soft-l1);
+    background: var(--ut-menu-option-background);
+    color: var(--ut-color-text-primary);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .ut-menu-option:not(:disabled, [aria-disabled="true"], [aria-busy="true"]):not(:active):not([aria-current="page"], [aria-checked="true"], [aria-selected="true"]):hover { background: var(--ut-interaction-quiet-hover); }
+    .ut-menu-option:not(:disabled, [aria-disabled="true"], [aria-busy="true"]):not(:active):is([aria-current="page"], [aria-checked="true"], [aria-selected="true"]):hover { background: var(--ut-interaction-soft-l1-hover); }
+  }
+  .ut-menu-option:not(:disabled, [aria-disabled="true"], [aria-busy="true"]):active {
+    background: var(--ut-interaction-quiet-pressed);
+    transform: none;
+  }
+  .ut-menu-option:not(:disabled, [aria-disabled="true"], [aria-busy="true"]):is([aria-current="page"], [aria-checked="true"], [aria-selected="true"]):active { background: var(--ut-interaction-soft-l1-pressed); }
+  .ut-menu-option:is(:disabled, [aria-disabled="true"], [aria-busy="true"]) { background: var(--ut-menu-option-background); }
+  .ut-menu-option:focus-visible {
+    outline: 2px solid var(--ut-color-focus-ring);
+    outline-offset: -2px;
+  }
+}

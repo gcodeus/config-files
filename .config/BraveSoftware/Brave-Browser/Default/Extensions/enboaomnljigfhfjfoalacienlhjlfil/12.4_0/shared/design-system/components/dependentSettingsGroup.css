@@ -1,0 +1,61 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/* One parent card contains the master row and an inset dependent surface. */
+@layer ut.surfaces {
+  .ut-dependent-settings-group {
+    --ut-dependent-inset: var(--ut-space-3);
+    --ut-dependent-gap: 0px;
+    --ut-dependent-duration: 180ms;
+  }
+  .ut-dependent-settings-group__master .ut-option-row__label { font-weight: 600; }
+  .ut-dependent-settings-group__children .ut-option-row__label { font-weight: 500; }
+  .ut-dependent-settings-group__region {
+    display: grid;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    visibility: hidden;
+    transition: grid-template-rows var(--ut-dependent-duration) ease,
+      opacity var(--ut-dependent-duration) ease,
+      visibility 0s var(--ut-dependent-duration);
+  }
+  .ut-dependent-settings-group[data-expanded="true"] > .ut-dependent-settings-group__region {
+    grid-template-rows: 1fr;
+    opacity: 1;
+    visibility: visible;
+    transition-delay: 0s;
+  }
+  .ut-dependent-settings-group__clip { min-height: 0; overflow: hidden; }
+  .ut-dependent-settings-group .ut-dependent-settings-group__children {
+    margin-block-start: var(--ut-dependent-gap);
+    margin-inline: var(--ut-dependent-inset);
+    margin-block-end: var(--ut-dependent-inset);
+    background: var(--ut-color-background-muted);
+    border-color: var(--ut-color-border-subtle);
+  }
+  .ut-dependent-settings-group > .ut-dependent-settings-group__master .ut-option-row .ut-control-label::after { display: none; }
+  .ut-dependent-settings-group__children > :last-child > .ut-option-row > .ut-control-label::after { display: none; }
+  .ut-dependent-settings-group__item[hidden] { display: none !important; }
+  .ut-dependent-settings-group .ut-dependent-settings-group__children > [data-dependent-last] > .ut-option-row > .ut-control-label::after { display: none; }
+  /* Form masters share the outer card rather than drawing another card. */
+  .ut-dependent-settings-group__master > .ut-toggle-row[data-appearance="settings"] {
+    border: 0;
+    border-radius: 0;
+    --ut-form-background: transparent;
+  }
+  .ut-dependent-settings-group__master > .ut-toggle-row .ut-toggle-row__label { font-weight: 600; }
+  .ut-dependent-settings-group__children > .ut-form-section {
+    box-sizing: border-box;
+    padding: var(--ut-space-4);
+    margin: 0;
+  }
+  .ut-settings-sequence { display: grid; gap: var(--ut-space-2); }
+  @media (prefers-reduced-motion: reduce) {
+    .ut-dependent-settings-group__region { transition: none; }
+  }
+}

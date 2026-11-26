@@ -1,0 +1,59 @@
+2026/11/19-23:00:41.293 c7f Reusing MANIFEST /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.xvideos.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/19-23:00:41.293 c7f Recovering log #30
+2026/11/19-23:00:41.293 c7f Reusing old log /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.xvideos.com_0.indexeddb.leveldb/000030.log 
+2026/11/19-23:00:41.293 c7f Delete type=2 #29
+2026/11/19-23:00:41.293 c7f Delete type=2 #26
+2026/11/19-23:00:41.896 c82 Level-0 table #35: started
+2026/11/19-23:00:41.902 c82 Level-0 table #35: 234823 bytes OK
+2026/11/19-23:00:41.907 c82 Delete type=0 #30
+2026/11/19-23:00:42.191 c91 Level-0 table #37: started
+2026/11/19-23:00:42.199 c91 Level-0 table #37: 234245 bytes OK
+2026/11/19-23:00:42.204 c91 Delete type=0 #34
+2026/11/19-23:00:42.413 c7f Level-0 table #39: started
+2026/11/19-23:00:42.419 c7f Level-0 table #39: 133060 bytes OK
+2026/11/19-23:00:42.421 c7f Delete type=0 #36
+2026/11/19-23:00:42.423 c7f Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at '\x00\x05\x01\x02\x03\x00\x00\x00\x00\x00\x00,@' @ 15985 : 1
+2026/11/19-23:00:42.423 c7f Compacting 3@0 + 1@1 files
+2026/11/19-23:00:42.441 c7f Generated table #40@0: 1736 keys, 16865 bytes
+2026/11/19-23:00:42.441 c7f Compacted 3@0 + 1@1 files => 16865 bytes
+2026/11/19-23:00:42.443 c7f compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/19-23:00:42.443 c7f Delete type=2 #39
+2026/11/19-23:00:42.444 c7f Manual compaction at level-0 from '\x00\x05\x01\x02\x03\x00\x00\x00\x00\x00\x00,@' @ 15985 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/11/19-23:00:43.089 c7f Level-0 table #42: started
+2026/11/19-23:00:43.096 c7f Level-0 table #42: 234210 bytes OK
+2026/11/19-23:00:43.099 c7f Delete type=0 #38
+2026/11/19-23:00:43.099 c7f Delete type=2 #37
+2026/11/19-23:00:43.099 c7f Delete type=2 #32
+2026/11/19-23:00:43.099 c7f Delete type=2 #35
+2026/11/19-23:00:43.358 c82 Compacting 1@0 + 1@1 files
+2026/11/19-23:00:43.367 c82 Generated table #43@0: 1967 keys, 32042 bytes
+2026/11/19-23:00:43.367 c82 Compacted 1@0 + 1@1 files => 32042 bytes
+2026/11/19-23:00:43.369 c82 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/19-23:00:43.369 c82 Delete type=2 #40
+2026/11/19-23:00:43.369 c82 Delete type=2 #42
+2026/11/19-23:00:43.486 c82 Compacting 1@1 + 1@2 files
+2026/11/19-23:00:43.489 c82 Generated table #44@1: 148 keys, 16970 bytes
+2026/11/19-23:00:43.489 c82 Compacted 1@1 + 1@2 files => 16970 bytes
+2026/11/19-23:00:43.491 c82 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/11/19-23:00:43.492 c82 Delete type=2 #16
+2026/11/19-23:00:43.492 c82 Delete type=2 #43
+2026/11/19-23:00:43.671 c91 Level-0 table #46: started
+2026/11/19-23:00:43.682 c91 Level-0 table #46: 245211 bytes OK
+2026/11/19-23:00:43.687 c91 Delete type=0 #41
+2026/11/19-23:00:43.816 c7f Compacting 1@1 + 1@2 files
+2026/11/19-23:00:43.827 c7f Generated table #47@1: 177 keys, 27160 bytes
+2026/11/19-23:00:43.827 c7f Compacted 1@1 + 1@2 files => 27160 bytes
+2026/11/19-23:00:43.829 c7f compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/11/19-23:00:43.829 c7f Delete type=2 #44
+2026/11/19-23:00:43.829 c7f Delete type=2 #46
+2026/11/19-23:00:43.957 c7f Level-0 table #49: started
+2026/11/19-23:00:43.963 c7f Level-0 table #49: 130891 bytes OK
+2026/11/19-23:00:43.965 c7f Delete type=0 #45
+2026/11/19-23:00:43.966 c7f Manual compaction at level-0 from '\x00\x06\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/11/19-23:00:43.966 c7f Manual compaction at level-1 from '\x00\x06\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at '\x00\x06\x01\x02\x03\x00\x00\x00\x00\x00\x00,@' @ 22205 : 1
+2026/11/19-23:00:43.966 c7f Compacting 1@1 + 1@2 files
+2026/11/19-23:00:43.974 c7f Generated table #50@1: 350 keys, 41122 bytes
+2026/11/19-23:00:43.974 c7f Compacted 1@1 + 1@2 files => 41122 bytes
+2026/11/19-23:00:43.976 c7f compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/11/19-23:00:43.976 c7f Delete type=2 #49
+2026/11/19-23:00:43.977 c7f Manual compaction at level-1 from '\x00\x06\x01\x02\x03\x00\x00\x00\x00\x00\x00,@' @ 22205 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at (end)

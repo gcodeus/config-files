@@ -1,0 +1,201 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+#youtubeBlockingScheduleScreen > .ut-stack-lg {
+  gap: 12px;
+}
+
+#youtubeBlockingScheduleScreen .ut-form-surface {
+  box-sizing: border-box;
+  padding: 5px 15px;
+}
+
+#youtubeBlockingScheduleScreen .ut-form-surface.ut-form-surface--flush {
+  margin-bottom: 0;
+}
+
+#youtubeBlockingScheduleScreen .ut-form-row {
+  box-sizing: border-box;
+  padding: 4px 0;
+}
+
+#youtubeBlockingScheduleScreen label.ut-control-label .ut-form-row {
+  width: 100%;
+}
+
+/* Interval tabs */
+
+#youtubeBlockingScheduleScreen .scheduleGroupsWrapper,
+#youtubeBlockingScheduleScreen .scheduleGroupPanels,
+#youtubeBlockingScheduleScreen .scheduleGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+#youtubeBlockingScheduleScreen .scheduleGroupsWrapper {
+  gap: var(--ut-space-4);
+}
+
+#youtubeBlockingScheduleScreen .scheduleGroupPanels,
+#youtubeBlockingScheduleScreen .scheduleGroup {
+  gap: 10px;
+}
+
+#youtubeBlockingScheduleScreen .scheduleGroup[hidden] {
+  display: none;
+}
+
+#youtubeBlockingScheduleScreen .scheduleTabsRow {
+  --schedule-tab-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: var(--ut-space-3);
+  min-width: 0;
+  padding: 0;
+}
+
+#youtubeBlockingScheduleScreen .scheduleTabsViewport {
+  flex: 1 1 0;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+#youtubeBlockingScheduleScreen .scheduleTabsViewport::-webkit-scrollbar {
+  display: none;
+}
+
+#youtubeBlockingScheduleScreen .scheduleTabsScroller {
+  display: flex;
+  width: 100%;
+  gap: 6px;
+}
+
+#youtubeBlockingScheduleScreen .scheduleGroupTab {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+  max-width: min(260px, 100%);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 18px;
+  min-height: var(--schedule-tab-height);
+  padding: var(--ut-space-3) var(--ut-space-4);
+  border-radius: var(--ut-radius-compact-surface);
+  white-space: nowrap;
+}
+
+#youtubeBlockingScheduleScreen .scheduleGroupTabIcon {
+  flex-shrink: 0;
+  font-size: 16px;
+  margin-right: 8px;
+  color: var(--ut-schedule-icon, currentColor);
+}
+
+#youtubeBlockingScheduleScreen [data-schedule-group-number] {
+  margin-left: 3px;
+}
+
+#youtubeBlockingScheduleScreen .scheduleGroupTab > .youtubeBlockingScheduleScreen-translate-interval-label {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#youtubeBlockingScheduleScreen [data-schedule-group-number] {
+  flex-shrink: 0;
+}
+
+#youtubeBlockingScheduleScreen .scheduleGroupTab[aria-selected="true"] {
+  border-color: transparent;
+}
+
+#youtubeBlockingScheduleScreen .scheduleTabsAdd {
+  display: flex;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+}
+
+#youtubeBlockingScheduleScreen .scheduleDeleteAction {
+  align-self: flex-start;
+  margin-top: 4px;
+}
+
+#youtubeBlockingScheduleScreen .scheduleDeleteAction[hidden] {
+  display: none;
+}
+
+/* Time range fields */
+
+#youtubeBlockingScheduleScreen .intervalWrapper {
+  gap: 8px;
+}
+
+#youtubeBlockingScheduleScreen .scheduleRangeDelete {
+  align-items: center;
+  display: flex;
+  width: 44px;
+}
+
+#youtubeBlockingScheduleScreen .scheduleRangeDelete .action i {
+  font-size: inherit;
+}
+
+/* Validation */
+
+#youtubeBlockingScheduleScreen #youtubeBlockingScheduleError {
+  margin: 0 15px;
+  text-align: left;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #youtubeBlockingScheduleScreen *,
+  #youtubeBlockingScheduleScreen *::before,
+  #youtubeBlockingScheduleScreen *::after {
+    transition-duration: 0.01ms;
+  }
+}
+
+/* Scheduled Block is the reference screen for the updated spacing rhythm. */
+.layout--default:has(#youtubeBlockingScheduleScreen) > .header {
+  margin: var(--ut-space-4) var(--ut-space-4) 0;
+}
+
+.layout--default:has(#youtubeBlockingScheduleScreen) > .outlet {
+  padding: var(--ut-space-6) var(--ut-space-4) 0;
+}
+
+#youtubeBlockingScheduleScreen .ut-sticky-actions {
+  padding-top: var(--ut-space-6);
+}
+
+#youtubeBlockingScheduleScreen .ut-time-range-field .ut-row__leading {
+  font-size: var(--ut-font-size-md);
+}
+
+/* Section spacing; alignment is owned by the shared inline-action layout. */
+#youtubeBlockingScheduleScreen .intervalWrapper > .scheduleAddRange {
+  margin-block-start: 4px;
+}
+
+/* Range-owned validation stays in the row's normal grid flow. */
+#youtubeBlockingScheduleScreen .scheduleTimeRow[data-invalid] {
+  row-gap: 6px;
+  margin-bottom: 4px; /* Together with the existing 8px stack gap: 12px. */
+}
+
+#youtubeBlockingScheduleScreen .scheduleRangeError {
+  grid-column: 1 / -1;
+  --ut-validation-message-gap: 0; /* The range grid already provides 6px. */
+}
+
+#youtubeBlockingScheduleScreen .scheduleTimeRow[data-invalid] .ut-time-range-field {
+  background: var(--ut-validation-field-background);
+  border-color: var(--ut-validation-field-border);
+}

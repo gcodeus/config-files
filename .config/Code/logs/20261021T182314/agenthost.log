@@ -1,0 +1,37 @@
+2026-10-21 18:23:17.225 [info] Agent Host process started successfully
+2026-10-21 18:23:17.362 [info] AgentService initialized
+2026-10-21 18:23:17.397 [info] Registering agent provider: copilotcli
+2026-10-21 18:23:17.402 [info] Registering agent provider: claude
+2026-10-21 18:23:17.410 [info] Registering agent provider: codex
+2026-10-21 18:23:17.420 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-10-21 18:23:17.422 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-10-21 18:23:17.487 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-10-21 18:23:17.489 [info] [Claude] Models refreshed (merged). Count: 0, 
+2026-10-21 18:23:17.495 [info] [ProtocolServer] Initialize: clientId=6497dc34-641a-491c-a8d9-f7a1cbb7809d, protocolVersions=[1.0.0, 0.10.0, 0.9.0]
+2026-10-21 18:23:17.518 [info] [Claude] SDK not downloaded yet; deferring the migratable chat list
+2026-10-21 18:23:17.523 [info] [WebSocketProtocol] Server listening on socket /tmp/vscode-ah-d99b00b0554d/pULnyXT-VHdrpc74cXm4hg.sock
+2026-10-21 18:23:17.536 [info] [CommandAutoApprover] Tree-sitter initialized (bash=available, powershell=available)
+2026-10-21 18:23:17.541 [info] [CopilotDiscovery] Started: maxCandidateWatches=32, maxConcurrentStats=4, coalesceMs=500
+2026-10-21 18:23:17.542 [info] [AgentService] sessions_v2 import for provider copilotcli: 0 synchronized, 0 current, 0 excluded, 0 stale exclusions, 0 incomplete, 0 failed, marker set in 113ms (0 db opens, 0 db stats)
+2026-10-21 18:23:17.554 [info] [CopilotDiscovery] Scan 1 started: initial=true, candidates=0, reasons={}, watched=0, pending=0, ignoredHostEvents=0
+2026-10-21 18:23:17.555 [info] [Copilot] Listing discoverable chats...
+2026-10-21 18:23:17.557 [info] [Copilot] Starting CopilotClient...
+2026-10-21 18:23:17.558 [info] [Copilot] Set CLI env: GITHUB_COPILOT_INTEGRATION_ID=vscode-chat
+2026-10-21 18:23:17.558 [info] [Copilot] Enabled repository-size-gated tgrep indexed search
+2026-10-21 18:23:17.585 [info] [Copilot] Using bundled runtime path: /usr/share/code/resources/app/node_modules.asar.unpacked/@github/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime
+2026-10-21 18:23:17.612 [info] [node-compile-cache] agent-host: packaged cache inactive (status: disabled, configured: /usr/share/code/resources/app/node-compile-cache/agent-host, active: none)
+2026-10-21 18:23:17.714 [info] [Copilot] CopilotClient started successfully
+2026-10-21 18:23:17.719 [info] [Copilot] Listed 0 SDK session(s) for discoverable chats
+2026-10-21 18:23:17.722 [info] [CopilotDiscovery] Scan 1 catalog: sdkSessions=0, candidates=0, listMs=165, classifyMs=3, published=0, external=0, legacy=0, known=0, disabledLegacy=0, archivedLegacy=0, missingCwd=0, unsupportedClient=0, stale=0, failed=0
+2026-10-21 18:23:17.723 [info] [CopilotDiscovery] Scan 1 finished: elapsedMs=169, completed=0, pending=0, watched=0, overflow=0, ignoredHostEvents=0
+2026-10-21 18:23:18.853 [info] [Copilot] Auth token updated
+2026-10-21 18:23:18.878 [info] [ClaudeProxyService] listening on http://127.0.0.1:38695
+2026-10-21 18:23:18.878 [info] [Claude] Auth token updated
+2026-10-21 18:23:18.885 [info] [AgentService] pruned 0 stale external session row(s) older than 30 days
+2026-10-21 18:23:18.887 [info] [Claude] SDK not downloaded yet; deferring chat discovery
+2026-10-21 18:23:18.989 [info] [ProtocolServer] Client disconnected: 6497dc34-641a-491c-a8d9-f7a1cbb7809d, subscriptions=1
+2026-10-21 18:23:18.990 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-10-21 18:23:18.990 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-10-21 18:23:19.988 [warning] Agent Host protocol requests did not finish within 1000ms during shutdown.
+2026-10-21 18:23:19.989 [info] AgentService: shutting down all providers...
+2026-10-21 18:23:19.990 [info] [Copilot] Shutting down...

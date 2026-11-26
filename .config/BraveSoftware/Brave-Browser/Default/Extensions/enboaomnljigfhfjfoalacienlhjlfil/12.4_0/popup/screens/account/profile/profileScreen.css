@@ -1,0 +1,254 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+#profileScreen .profileInfo {
+  display: flex;
+}
+
+html[data-browser="safari"]
+  #profileScreen
+  .profileSetupAlert[data-state="visible"] {
+  display: flex;
+}
+
+#profileScreen .profileSetupAlert[data-state="hidden"] {
+  display: none;
+}
+
+#profileScreen .profileSetupAlert__icon {
+  color: var(--ut-color-warning);
+}
+
+#profileScreen .accountLogOutBlock .proLoginInfo_text {
+  font-size: var(--ut-font-size-md);
+  text-align: end;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+#profileScreen .ut-menu-list {
+  padding: 0;
+}
+
+#profileScreen .ut-menu-list.noMb {
+  margin-bottom: 0;
+}
+
+#profileScreen .ut-menu-list .ut-menu-list__item {
+  padding: 12px 16px;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+#profileScreen .ut-menu-list__item {
+  gap: 16px;
+}
+
+#profileScreen .ut-menu-list__item .ut-row__leading {
+  box-sizing: border-box;
+  gap: 10px;
+}
+
+#profileScreen .ut-menu-list__item .ut-row__trailing {
+  gap: 10px;
+  max-width: 170px;
+  min-width: 0;
+}
+
+#profileScreen .ut-menu-list__item i {
+  transition: color 150ms ease;
+}
+
+#profileScreen .ut-menu-list__item .ut-row__trailing select {
+  -webkit-appearance: none;
+  outline: 0;
+  border: none;
+  font-size: var(--ut-font-size-md);
+  box-shadow: none;
+  background: 0 0;
+  color: var(--ut-color-text-secondary);
+  cursor: pointer;
+  transition: color 150ms ease;
+  text-align-last: right;
+}
+
+#profileScreen .ut-menu-list__item .ut-row__leading .headline {
+  font-size: var(--ut-font-size-md);
+  display: block;
+  margin-bottom: 4px;
+}
+
+#profileScreen .ut-menu-list__item .ut-row__leading .ut-field__description {
+  font-size: var(--ut-font-size-sm-plus);
+  text-align: left;
+  color: var(--ut-color-text-secondary);
+  line-height: var(--ut-line-height-control);
+}
+
+[dir="rtl"] #profileScreen .ut-menu-list__item .ut-row__trailing select {
+  text-align-last: left;
+}
+
+#profileScreen .ut-option-row,
+#profileScreen .ut-switch-row,
+#profileScreen .cloudSyncDataWrapper {
+  width: 100%;
+  cursor: pointer;
+}
+
+#profileScreen .crossPlatformSyncRow[hidden] {
+  display: none;
+}
+
+#profileScreen .ut-menu-list__item:has(+ .crossPlatformSyncRow[hidden])::after {
+  display: none;
+}
+
+#profileScreen .crossPlatformSyncRow .featureInfoWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+#profileScreen .cloudSyncDataWrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+#profileScreen #syncRecoveryCard[hidden] {
+  display: none;
+}
+
+#profileScreen #syncRecoveryCard {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  border-radius: var(--ut-radius-card);
+}
+
+#profileScreen #syncRecoveryCard h3,
+#profileScreen #syncRecoveryCard p {
+  margin: 0;
+  font-size: var(--ut-font-size-sm-plus);
+  line-height: var(--ut-line-height-control);
+}
+
+#profileScreen #syncRecoveryCard p {
+  color: var(--ut-color-text-secondary);
+}
+
+#profileScreen #syncRecoveryFeedback:empty {
+  display: none;
+}
+
+#profileScreen .pro-badge {
+  display: none;
+}
+
+
+html[data-plus-state="active"] #profileScreen .pro-badge {
+  display: inline-flex;
+}
+
+html[data-auth-state="signed-out"] #profileScreen .pro-badge {
+  display: none;
+}
+
+#profileScreen .plusPromotionCard {
+  position: relative;
+}
+
+html[data-plus-state="active"] #profileScreen .plusPromotionCard {
+  display: none;
+}
+
+#profileScreen .plusPromotionHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+
+
+#profileScreen .plusPromotionCard .pro-block-want-more-header {
+  color: var(--ut-color-text-primary);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+#profileScreen .plusPromotionCard .subheader {
+  margin-top: 4px;
+  color: var(--ut-color-text-secondary);
+  font-size: 13px;
+  line-height: 20px;
+}
+
+#profileScreen .plusPromotionMark {
+  display: none;
+}
+
+#profileScreen .plusPromotionBenefits {
+  display: grid;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+#profileScreen .plusPromotionBenefit {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ut-color-text-secondary);
+  font-size: 13px;
+  line-height: 20px;
+}
+
+#profileScreen .plusPromotionBenefit i {
+  flex: 0 0 auto;
+  color: var(--ut-color-text-secondary);
+  font-size: 12px;
+}
+
+[dir="rtl"] #profileScreen .plusPromotionCta i {
+  transform: rotate(180deg);
+}
+
+/* The account label and status reserve space before the email is truncated. */
+#profileScreen .profileInfo .ut-row__leading {
+  flex: 0 1 auto;
+}
+
+#profileScreen .profileInfo .ut-action-card__title-row > .moreScreen-translate-account {
+  font-size: var(--ut-font-size-md);
+  font-weight: var(--ut-font-weight-medium);
+  line-height: var(--ut-line-height-control);
+}
+
+#profileScreen .profileInfo .ut-row__leading > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+#profileScreen .profileInfo .pro-badge {
+  flex-shrink: 0;
+}
+
+#profileScreen .profileInfo .ut-row__trailing {
+  flex: 1 1 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #profileScreen .ut-menu-list .ut-menu-list__item,
+  #profileScreen .ut-menu-list__item :is(i, select) { transition: none; }
+}

@@ -1,0 +1,145 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.tokens {
+  :where(:root[data-ut-design-system], [data-ut-surface]) {
+    --ut-color-white: #ffffff;
+    --ut-color-black: #000000;
+    --ut-color-slate-25: #f8faff;
+    --ut-color-slate-50: #f0f2f8;
+    --ut-color-slate-100: #e4eaf2;
+    --ut-color-slate-200: #cfd6e3;
+    --ut-color-slate-300: #aeb7c7;
+    --ut-color-slate-400: #8d93a1;
+    --ut-color-slate-500: #687184;
+    --ut-color-slate-600: #475164;
+    --ut-color-slate-700: #30394a;
+    --ut-color-slate-800: #252c3a;
+    --ut-color-slate-850: #1d2431;
+    --ut-color-slate-900: #151a24;
+    --ut-color-slate-950: #0a101b;
+    --ut-color-blue-300: #8fb6ff;
+    --ut-color-blue-400: #6695ee;
+    --ut-color-blue-500: #3f72d3;
+    --ut-color-blue-600: #1e64cf;
+    --ut-color-blue-700: #2147b7;
+    --ut-color-blue-800: #17245f;
+    --ut-color-ice-300: #c8d0e2eb;
+    --ut-color-red-400: #ff8a80;
+    --ut-color-red-500: #ef6a5e;
+    --ut-color-red-600: #de4639;
+    --ut-color-green-500: #22c55e;
+    --ut-color-amber-500: #f59e0b;
+
+    --ut-effect-primary-gradient:
+      linear-gradient(180deg, #ffffff22 0%, #ffffff0a 12%, transparent 27%),
+      radial-gradient(circle at 92% 118%, #516dbc 0%, #3f5aac 27%, transparent 58%),
+      linear-gradient(135deg, #17245f 0%, #2147b7 43%, #2a4cae 70%, #435bb3 100%);
+    --ut-effect-primary-gradient-hover:
+      linear-gradient(180deg, #ffffff26 0%, #ffffff0c 12%, transparent 27%),
+      radial-gradient(circle at 92% 118%, #5672c2 0%, #445fb2 27%, transparent 58%),
+      linear-gradient(135deg, #192866 0%, #264dbd 43%, #2f54b5 70%, #4862bc 100%);
+    --ut-effect-primary-border: #b9ceff1c;
+    --ut-effect-primary-shadow:
+      inset 0 1px 0 #ffffff30,
+      inset 0 -1px 0 #07144038,
+      0 8px 22px #173b9b2b;
+    --ut-effect-primary-shadow-hover:
+      inset 0 1px 0 #ffffff3d,
+      inset 0 -1px 0 #0714402e,
+      0 10px 26px #244fcf3a;
+
+    --ut-space-0: 0;
+    --ut-space-1: 4px;
+    --ut-space-2: 8px;
+    --ut-space-3: 12px;
+    --ut-space-4: 16px;
+    --ut-space-5: 20px;
+    --ut-space-6: 24px;
+    --ut-space-7: 28px;
+    --ut-space-8: 32px;
+    --ut-space-10: 40px;
+
+    --ut-radius-xs: 6px;
+    --ut-radius-control-inner: 4px;
+    --ut-radius-day: 11px;
+    --ut-radius-sm: 8px;
+    --ut-radius-md: 10px;
+    --ut-radius-compact-surface: 12px;
+    /* Role aliases preserve existing control/button geometry. */
+    --ut-radius-metadata: var(--ut-radius-xs);
+    --ut-radius-state: var(--ut-radius-md);
+    --ut-radius-card: 16px;
+    --ut-radius-lg: 14px;
+    --ut-radius-xl: 20px;
+    --ut-radius-2xl: 22px;
+    --ut-radius-full: 999px;
+    --ut-radius-field: 7px;
+    --ut-radius-hotkey: 5px;
+    --ut-radius-dialog: 16px;
+    --ut-radius-action: 18px;
+
+    --ut-control-height-sm: 32px;
+    --ut-control-height-md: 40px;
+    --ut-control-height-lg: 48px;
+    --ut-icon-control-sm: 28px;
+    --ut-icon-control-md: 34px;
+    --ut-icon-control-lg: 40px;
+
+    --ut-font-size-xs: 10px;
+    --ut-font-size-status: 11px;
+    --ut-font-family-sans:
+      -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --ut-font-size-sm: 12px;
+    --ut-font-size-sm-plus: 13px;
+    --ut-font-size-md: 14px;
+    --ut-inline-select-font: 500 14px/20px var(--ut-font-family-sans);
+    --ut-font-size-lg: 16px;
+    --ut-font-size-xl: 18px;
+    --ut-font-size-2xl: 20px;
+    --ut-font-size-3xl: 24px;
+    --ut-icon-size-xl: 34px;
+    --ut-line-height-tight: 1.2;
+    --ut-line-height-normal: 1.45;
+    --ut-line-height-relaxed: 1.6;
+    --ut-line-height-reading: 1.5;
+    --ut-line-height-body: 18px;
+    --ut-line-height-control: 20px;
+    --ut-line-height-message: 22px;
+    --ut-line-height-medium: 24px;
+    --ut-line-height-bullet: 25px;
+    --ut-line-height-heading: 26px;
+    --ut-line-height-large: 40px;
+    --ut-font-weight-regular: 400;
+    --ut-font-weight-medium: 500;
+    --ut-font-weight-semibold: 600;
+    --ut-font-weight-bold: 700;
+
+    --ut-motion-duration-fast: 120ms;
+    --ut-motion-duration-standard: 180ms;
+    --ut-motion-duration-slow: 240ms;
+    --ut-motion-easing-standard: cubic-bezier(0.22, 1, 0.36, 1);
+    --ut-motion-easing-emphasized: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+    --ut-z-base: 0;
+    --ut-z-sticky: 100;
+    --ut-z-drawer: 900;
+    --ut-z-overlay: 1000;
+    --ut-z-dialog: 1100;
+    --ut-z-toast: 1200;
+    --ut-z-host-page-overlay: 2147483647;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    :where(:root[data-ut-design-system], [data-ut-surface]) {
+      --ut-motion-duration-fast: 0ms;
+      --ut-motion-duration-standard: 0ms;
+      --ut-motion-duration-slow: 0ms;
+    }
+  }
+}

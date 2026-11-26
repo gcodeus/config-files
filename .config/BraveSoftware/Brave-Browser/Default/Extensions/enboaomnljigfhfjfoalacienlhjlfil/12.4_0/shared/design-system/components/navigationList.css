@@ -1,0 +1,99 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.components {
+  .ut-navigation-list {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    background: var(--ut-color-background-surface);
+    border: 1px solid var(--ut-color-border-subtle);
+    border-radius: var(--ut-radius-card);
+    overflow: visible;
+  }
+
+  .ut-navigation-list__item {
+    position: relative;
+    border-radius: 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  .ut-navigation-list__item:first-child { border-start-start-radius: calc(var(--ut-radius-card) - 1px); border-start-end-radius: calc(var(--ut-radius-card) - 1px); }
+  .ut-navigation-list__item:last-child { border-end-start-radius: calc(var(--ut-radius-card) - 1px); border-end-end-radius: calc(var(--ut-radius-card) - 1px); }
+
+  .ut-navigation-list__item + .ut-navigation-list__item::before {
+    content: "";
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline: var(--ut-list-divider-inset);
+    height: 1px;
+    background: var(--ut-color-divider-subtle);
+    pointer-events: none;
+  }
+
+  .ut-navigation-row {
+    appearance: none;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 76px;
+    padding: 14px 16px;
+    border: 0;
+    border-radius: inherit;
+    background: transparent;
+    color: var(--ut-color-text-primary);
+    font: inherit;
+    text-align: start;
+    cursor: pointer;
+    transition: background-color var(--ut-motion-duration-fast) ease;
+  }
+
+  .ut-navigation-row__icon {
+    display: grid;
+    place-items: center;
+    width: 24px;
+    flex: 0 0 24px;
+    margin-inline-end: 2px;
+    font-size: 21px;
+    line-height: 24px;
+    color: var(--ut-color-text-secondary);
+  }
+  .ut-navigation-row__icon > svg { display: block; width: 22px; height: 22px; }
+  .ut-navigation-row__heading {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px 8px;
+    min-width: 0;
+  }
+  .ut-navigation-row__heading .ut-navigation-row__title { overflow-wrap: anywhere; min-width: 0; }
+  .ut-navigation-row__content { display: flex; flex-direction: column; flex: 1; min-width: 0; gap: 4px; }
+  .ut-navigation-row__title { font-size: 15px; font-weight: 600; line-height: 20px; }
+  .ut-navigation-row__description { color: var(--ut-color-text-supporting, var(--ut-color-text-secondary)); font-size: 13px; font-weight: 400; line-height: 20px; }
+  .ut-navigation-row__content > span { white-space: normal; overflow-wrap: anywhere; }
+  .ut-navigation-row__trailing { display: flex; align-items: center; flex-shrink: 0; gap: 12px; white-space: nowrap; }
+  .ut-navigation-row__chevron { width: 16px; height: 16px; flex-shrink: 0; fill: none; stroke: var(--ut-color-text-tertiary); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+  [dir="rtl"] .ut-navigation-row__chevron { transform: rotate(180deg); }
+
+  @media (hover: hover) and (pointer: fine) {
+    .ut-navigation-row:not(:disabled, [aria-disabled="true"], [aria-busy="true"]):not(:active):hover { background-color: var(--_ut-interaction-quiet-hover-strong); }
+  }
+  .ut-navigation-row:not(:disabled, [aria-disabled="true"], [aria-busy="true"]):active { background-color: var(--ut-interaction-quiet-pressed); }
+  .ut-navigation-row:focus-visible {
+    position: relative;
+    z-index: 1;
+    border-radius: inherit;
+    outline: 2px solid var(--ut-color-focus-ring);
+    outline-offset: 2px;
+  }
+}

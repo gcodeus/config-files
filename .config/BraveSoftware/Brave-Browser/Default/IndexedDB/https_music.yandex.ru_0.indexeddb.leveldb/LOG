@@ -1,0 +1,22 @@
+2026/11/25-11:50:53.071 ac9 Reusing MANIFEST /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_music.yandex.ru_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/25-11:50:53.071 ac9 Recovering log #11
+2026/11/25-11:50:53.072 ac9 Reusing old log /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_music.yandex.ru_0.indexeddb.leveldb/000011.log 
+2026/11/25-12:13:42.352 acc Level-0 table #15: started
+2026/11/25-12:13:42.355 acc Level-0 table #15: 7199 bytes OK
+2026/11/25-12:13:42.359 acc Delete type=0 #11
+2026/11/25-12:13:42.359 acc Manual compaction at level-0 from (begin) .. (end); will stop at '\x00\x02\x01 \x01\x08\x003\x005\x004\x003\x003\x009\x004\x001\x00\x03\x00\x00\x00\x00\x00\xe8\x8f@' @ 35357 : 1
+2026/11/25-12:13:42.359 acc Compacting 1@0 + 1@1 files
+2026/11/25-12:13:42.378 acc Generated table #16@0: 13676 keys, 147628 bytes
+2026/11/25-12:13:42.378 acc Compacted 1@0 + 1@1 files => 147628 bytes
+2026/11/25-12:13:42.380 acc compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/25-12:13:42.380 acc Delete type=2 #15
+2026/11/25-12:13:42.380 acc Delete type=2 #12
+2026/11/25-12:13:42.380 acc Manual compaction at level-0 from '\x00\x02\x01 \x01\x08\x003\x005\x004\x003\x003\x009\x004\x001\x00\x03\x00\x00\x00\x00\x00\xe8\x8f@' @ 35357 : 1 .. (end); will stop at (end)
+2026/11/25-12:13:42.380 acc Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x04\x01\x1f\x01\x09\x007\x006\x006\x004\x004\x000\x006\x002\x004\x00\x019\x00c\x00a\x001\x006\x007\x005\x003\x006\x00-\x001\x00e\x00a\x005\x00-\x004\x00a\x00c\x006\x00-\x008\x00f\x001\x007\x00-\x00c\x000\x00c\x009\x002\x001\x00d\x00e\x008\x00b\x007\x004\x00-\x00V\x00I\x00E\x00W\x00-\x00u\x00s\x00e\x00r\x00:\x00o\x00n\x00y\x00o\x00u\x00r\x00w\x00a\x00v\x00e' @ 886 : 1
+2026/11/25-12:13:42.380 acc Compacting 1@1 + 1@2 files
+2026/11/25-12:13:42.386 acc Generated table #17@1: 1246 keys, 31184 bytes
+2026/11/25-12:13:42.386 acc Compacted 1@1 + 1@2 files => 31184 bytes
+2026/11/25-12:13:42.388 acc compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/11/25-12:13:42.388 acc Delete type=2 #9
+2026/11/25-12:13:42.388 acc Delete type=2 #16
+2026/11/25-12:13:42.388 acc Manual compaction at level-1 from '\x00\x04\x01\x1f\x01\x09\x007\x006\x006\x004\x004\x000\x006\x002\x004\x00\x019\x00c\x00a\x001\x006\x007\x005\x003\x006\x00-\x001\x00e\x00a\x005\x00-\x004\x00a\x00c\x006\x00-\x008\x00f\x001\x007\x00-\x00c\x000\x00c\x009\x002\x001\x00d\x00e\x008\x00b\x007\x004\x00-\x00V\x00I\x00E\x00W\x00-\x00u\x00s\x00e\x00r\x00:\x00o\x00n\x00y\x00o\x00u\x00r\x00w\x00a\x00v\x00e' @ 886 : 1 .. (end); will stop at (end)

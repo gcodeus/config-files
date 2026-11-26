@@ -1,0 +1,67 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/*
+ * Browser-popup composition root. Add popup UI styles here, never as another
+ * stylesheet link in popup.html.
+ */
+
+@layer ut.reset, ut.vendor, ut.tokens, ut.foundations, ut.components, ut.patterns, ut.surfaces, ut.compatibility;
+
+@import url("./css/reset.css") layer(ut.reset);
+@import url("./css/fa/fontawesome.css") layer(ut.vendor);
+@import url("./css/fa/solid.css") layer(ut.vendor);
+@import url("./css/fa/brands.css") layer(ut.vendor);
+@import url("./css/fa/regular.css") layer(ut.vendor);
+
+@import url("../shared/design-system/index.css");
+@import url("../shared/design-system/products/untrap.css");
+
+@import url("./css/general.css") layer(ut.surfaces);
+@import url("./services/protectedChange.css") layer(ut.surfaces);
+@import url("./application/runtimeDelivery.css") layer(ut.surfaces);
+@import url("./css/theme.css") layer(ut.surfaces);
+@import url("./css/scheduleControls.css") layer(ut.surfaces);
+@import url("./screens/main/main.css") layer(ut.surfaces);
+@import url("./screens/environments/environmentsScreen.css") layer(ut.surfaces);
+@import url("./screens/environmentOptimization/environmentOptimizationScreen.css") layer(ut.surfaces);
+@import url("./screens/summary/summaryScreen.css") layer(ut.surfaces);
+@import url("./screens/more/more.css") layer(ut.surfaces);
+@import url("./screens/options/options.css") layer(ut.surfaces);
+@import url("../shared/options/managedOptionsRenderer.css") layer(ut.surfaces);
+@import url("./screens/options/managedOptionsPresentation.css") layer(ut.surfaces);
+@import url("./screens/youtubeBlockingSchedule/youtubeBlockingSchedule.css") layer(ut.surfaces);
+@import url("./screens/account/profile/profileScreen.css") layer(ut.surfaces);
+@import url("./screens/bypassPrevention/bypassPreventionScreen.css") layer(ut.surfaces);
+@import url("./screens/contentFilter/contentFilter.css");
+@import url("./screens/importExport/importExport.css") layer(ut.surfaces);
+@import url("./screens/openingTimerWait/openingTimerWait.css") layer(ut.surfaces);
+@import url("./screens/shortcuts/shortcuts.css") layer(ut.surfaces);
+@import url("./screens/account/proLogin/proLogin.css") layer(ut.surfaces);
+@import url("./screens/account/proSignUp/proSignUp.css") layer(ut.surfaces);
+@import url("./screens/account/accountManage/accountManage.css") layer(ut.surfaces);
+@import url("./screens/verification/verification.css") layer(ut.surfaces);
+@import url("./screens/account/reset-password/reset-password.css") layer(ut.surfaces);
+@import url("./screens/plusPromo/plusPromoScreen.css") layer(ut.surfaces);
+@import url("../shared/summaryTimestamps.css") layer(ut.surfaces);
+@import url("../shared/summarySettings.css") layer(ut.surfaces);
+@import url("../shared/summaryLoading.css") layer(ut.surfaces);
+@import url("../shared/summaryState.css") layer(ut.surfaces);
+@import url("./css/animation.css") layer(ut.surfaces);
+@import url("./layouts/default/defaultLayout.css") layer(ut.surfaces);
+@import url("./screens/youtubeBlockTemporary/youtubeBlockTemporary.css") layer(ut.surfaces);
+@import url("./screens/youtubeEntryConfirmation/youtubeEntryConfirmation.css") layer(ut.surfaces);
+@import url("./screens/youtubeSessionDuration/youtubeSessionDuration.css") layer(ut.surfaces);
+@import url("./screens/settingsProtection/settingsProtectionScreen.css") layer(ut.surfaces);
+@import url("./screens/ecosystem/ecosystemScreen.css") layer(ut.surfaces);
+@import url("./screens/myApps/myAppsScreen.css") layer(ut.surfaces);
+
+@import url("./recovery/entry.css") layer(ut.surfaces);
+@import url("../shared/summaryReading.css");
+
+@import url("./layouts/app/appLayout.css") layer(ut.surfaces);

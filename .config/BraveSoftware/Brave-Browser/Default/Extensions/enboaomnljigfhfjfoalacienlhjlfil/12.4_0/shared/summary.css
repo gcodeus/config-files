@@ -1,0 +1,22 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/*
+ * Injected Summary product-surface entrypoint. Device adapters are loaded
+ * separately by the manifest; all shared Summary UI belongs here.
+ */
+
+@layer ut.reset, ut.vendor, ut.tokens, ut.foundations, ut.components, ut.patterns, ut.surfaces, ut.compatibility;
+
+@import url("./design-system/index.css");
+@import url("./design-system/products/untrap.css");
+@import url("./summaryTimestamps.css") layer(ut.surfaces);
+@import url("./summarySettings.css") layer(ut.surfaces);
+@import url("./summaryLoading.css") layer(ut.surfaces);
+@import url("./summaryState.css") layer(ut.surfaces);
+@import url("./summaryReading.css");

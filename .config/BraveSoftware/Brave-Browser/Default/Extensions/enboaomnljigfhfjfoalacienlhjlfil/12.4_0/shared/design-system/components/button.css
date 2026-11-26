@@ -1,0 +1,373 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@import url("./textButton.css");
+
+@layer ut.components {
+  /* Native hidden state must win over variant display geometry. */
+  .ut-button[hidden] { display: none !important; }
+
+  .ut-button {
+    --ut-button-height: var(--ut-control-height-md);
+    --ut-button-min-height: var(--ut-button-height);
+    --ut-button-padding-block: 0px;
+    --ut-button-padding-inline: 15px;
+    --ut-button-radius: var(--ut-radius-full);
+    --ut-button-background: var(--ut-color-background-raised);
+    --ut-button-background-image: none;
+    --ut-button-background-hover: var(--ut-color-background-hover);
+    --ut-button-background-image-hover: none;
+    --ut-button-border: var(--ut-color-border-control, var(--ut-color-border-subtle));
+    --ut-button-color: var(--ut-color-text-primary);
+    --ut-button-shadow: none;
+    --ut-button-shadow-hover: none;
+    --ut-button-font-family: inherit;
+    --ut-button-font-size: var(--ut-font-size-md);
+    --ut-button-font-weight: var(--ut-font-weight-regular);
+    --ut-button-line-height: var(--ut-line-height-tight);
+    --ut-button-text-transform: capitalize;
+
+    position: relative;
+    isolation: isolate;
+    min-width: 0;
+    min-height: var(--ut-button-min-height);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--ut-space-2);
+    padding: var(--ut-button-padding-block) var(--ut-button-padding-inline);
+    border: 1px solid var(--ut-button-border);
+    border-radius: var(--ut-button-radius);
+    appearance: none;
+    background-color: var(--ut-button-background);
+    background-image: var(--ut-button-background-image);
+    box-shadow: var(--ut-button-shadow);
+    color: var(--ut-button-color);
+    font-family: var(--ut-button-font-family);
+    font-size: var(--ut-button-font-size);
+    font-weight: var(--ut-button-font-weight);
+    line-height: var(--ut-button-line-height);
+    text-align: center;
+    text-decoration: none;
+    text-transform: var(--ut-button-text-transform);
+    cursor: pointer;
+    touch-action: manipulation;
+    user-select: none;
+    transition:
+      transform 0.3s ease,
+      border-color 0.3s ease,
+      box-shadow 0.3s ease;
+  }
+
+  .ut-button::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border: 0;
+    border-radius: inherit;
+    background-color: var(--ut-button-background-hover);
+    background-image: var(--ut-button-background-image-hover);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity var(--ut-motion-duration-standard) ease;
+  }
+
+  .ut-button[data-size="sm"] {
+    --ut-button-height: var(--ut-control-height-sm);
+    --ut-button-padding-inline: var(--ut-space-4);
+    --ut-button-font-size: var(--ut-font-size-sm);
+  }
+
+  .ut-button[data-size="lg"] {
+    --ut-button-height: var(--ut-control-height-lg);
+    --ut-button-padding-inline: var(--ut-space-6);
+    --ut-button-font-size: var(--ut-font-size-lg);
+  }
+
+  .ut-button[data-block] {
+    width: 100%;
+  }
+
+  .ut-button[data-appearance="compact-label"] {
+    --ut-button-height: 36px;
+    --ut-button-padding-inline: 8px;
+    --ut-button-radius: var(--ut-radius-compact-surface);
+    --ut-button-background-hover: var(
+      --ut-color-neutral-action-background-hover
+    );
+    min-width: 44px;
+    color: var(--ut-color-text-secondary);
+    --ut-button-font-size: var(--ut-font-size-sm-plus);
+    --ut-button-font-weight: var(--ut-font-weight-medium);
+  }
+
+  .ut-button[data-appearance="compact-label"]:is(:hover, :focus-visible) {
+    color: var(--ut-color-text-primary);
+  }
+
+  .ut-button[data-variant="primary"] {
+    --ut-button-background: var(--ut-color-action-primary);
+    --ut-button-background-image: var(--ut-action-primary-gradient);
+    --ut-button-background-hover: var(--ut-color-action-primary);
+    --ut-button-background-image-hover: var(--ut-action-primary-gradient-hover);
+    --ut-button-border: var(--ut-action-primary-border);
+    --ut-button-color: var(--ut-color-action-primary-foreground);
+    --ut-button-shadow: var(--ut-shadow-control);
+    --ut-button-shadow-hover: var(--ut-shadow-control-hover);
+    background-blend-mode: screen, screen, normal;
+    background-position: 10% 0;
+    background-size: 135% 135%;
+  }
+
+  .ut-button[data-variant="primary"]::before {
+    background-blend-mode: screen, screen, normal;
+    background-position: 10% 0;
+    background-size: 135% 135%;
+  }
+
+  .ut-button[data-variant="secondary"] {
+    --ut-button-background: var(--ut-color-neutral-action-background);
+    --ut-button-background-hover: var(
+      --ut-color-neutral-action-background-hover
+    );
+    --ut-button-border: transparent;
+    --ut-button-color: var(--ut-color-neutral-action-foreground);
+  }
+
+  .ut-button[data-variant="ice"] {
+    --ut-button-border: var(--ut-color-segment-selected-border);
+    --ut-button-color: var(--ut-color-segment-selected-foreground);
+    --ut-button-shadow: var(--ut-shadow-segment-selected);
+    --ut-button-shadow-hover: var(--ut-shadow-segment-selected);
+    --ut-button-radius: var(--ut-radius-field);
+    background: var(--ut-background-segment-selected);
+  }
+
+  .ut-button[data-variant="ice"]::before {
+    background: var(--ut-background-segment-selected);
+  }
+
+  .ut-button[data-variant="ghost"] {
+    --ut-button-background: transparent;
+    --ut-button-background-hover: var(--ut-color-background-hover);
+    --ut-button-border: transparent;
+    --ut-button-color: var(--ut-color-text-secondary);
+  }
+
+  .ut-button[data-variant="danger"] {
+    --ut-button-background: var(--ut-color-danger-action-background);
+    --ut-button-background-hover: var(
+      --ut-color-danger-action-background-hover
+    );
+    --ut-button-border: transparent;
+    --ut-button-color: var(--ut-color-danger-action-foreground);
+    --ut-button-font-weight: var(--ut-font-weight-medium);
+  }
+
+  .ut-button[data-tone="danger"] {
+    --ut-button-color: var(--ut-color-action-danger);
+  }
+
+  .ut-button:is(
+      [data-variant="primary"],
+      [data-variant="secondary"],
+      [data-variant="danger"]
+    ):not([data-size]) {
+    --ut-button-min-height: 0px;
+    --ut-button-padding-block: 10px;
+    --ut-button-padding-inline: 15px;
+  }
+
+  .ut-button[data-variant="ghost"][data-tone="danger"] {
+    --ut-button-background-hover: var(--ut-color-action-danger-subtle);
+  }
+
+  .ut-button[aria-pressed="true"] {
+    --ut-button-background: var(--ut-color-action-primary);
+    --ut-button-background-image: var(--ut-action-primary-gradient);
+    --ut-button-background-hover: var(--ut-color-action-primary);
+    --ut-button-background-image-hover: var(--ut-action-primary-gradient-hover);
+    --ut-button-border: var(--ut-action-primary-border);
+    --ut-button-color: var(--ut-color-action-primary-foreground);
+    --ut-button-shadow: var(--ut-shadow-control);
+    --ut-button-shadow-hover: var(--ut-shadow-control-hover);
+  }
+
+  .ut-button[data-variant="ghost"][aria-expanded="true"] {
+    --ut-button-background: var(--ut-color-background-hover);
+    --ut-button-background-hover: var(--ut-color-background-pressed);
+    --ut-button-color: var(--ut-color-text-primary);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .ut-button:not(:disabled):not([aria-disabled="true"]):hover::before {
+      opacity: 1;
+    }
+
+    .ut-button:not(:disabled):not([aria-disabled="true"]):hover {
+      box-shadow: var(--ut-button-shadow-hover);
+      transform: none;
+    }
+
+    .ut-button[data-variant="secondary"]:not(:disabled):not(
+        [aria-disabled="true"]
+      ):hover {
+      color: var(--ut-color-neutral-action-foreground-hover);
+    }
+
+    .ut-button[data-variant="danger"]:not(:disabled):not(
+        [aria-disabled="true"]
+      ):hover {
+      color: var(--ut-color-danger-action-foreground-hover);
+    }
+  }
+
+  .ut-button[data-appearance="text"] {
+    --ut-button-background: transparent;
+    --ut-button-background-hover: transparent;
+    --ut-button-background-image: none;
+    --ut-button-background-image-hover: none;
+    --ut-button-border: transparent;
+    --ut-button-shadow: none;
+    --ut-button-shadow-hover: none;
+    transition: color var(--ut-motion-duration-fast) ease;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .ut-button[data-appearance="text"]:not(:disabled):not([aria-disabled="true"]):hover {
+      color: var(--ut-color-text-primary);
+      transform: none;
+    }
+  }
+
+  .ut-button:not(:disabled):not([aria-disabled="true"]):active {
+    transform: none;
+  }
+
+  .ut-button:disabled,
+  .ut-button[aria-disabled="true"] {
+    --ut-button-background: var(--ut-color-control-disabled-background);
+    --ut-button-background-image: none;
+    --ut-button-border: transparent;
+    --ut-button-color: var(--ut-color-control-disabled-foreground);
+    --ut-button-shadow: none;
+    opacity: 1;
+    cursor: not-allowed;
+  }
+
+  .ut-button:disabled::before,
+  .ut-button[aria-disabled="true"]::before {
+    display: none;
+  }
+
+  .ut-button[data-loading="true"] {
+    cursor: wait;
+  }
+
+  .ut-button[data-state="success"] {
+    --ut-button-color: var(--ut-color-feedback-success);
+  }
+
+  .ut-button[data-state="error"] {
+    --ut-button-color: var(--ut-color-feedback-error);
+  }
+
+  .ut-button[data-loading="true"] .ut-button__label {
+    opacity: 0;
+  }
+
+  .ut-button__spinner {
+    position: absolute;
+    inset: 50% auto auto 50%;
+    width: 1em;
+    height: 1em;
+    border: 2px solid currentColor;
+    border-inline-end-color: transparent;
+    border-radius: var(--ut-radius-full);
+    opacity: 0;
+    transform: translate(-50%, -50%);
+    animation: ut-spin 700ms linear infinite;
+  }
+
+  .ut-button[data-loading="true"] .ut-button__spinner {
+    opacity: 1;
+  }
+
+  .ut-link-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--ut-space-1);
+    padding: 0;
+    border: 0;
+    border-radius: var(--ut-radius-xs);
+    appearance: none;
+    background: transparent;
+    color: var(--ut-color-action-primary);
+    font: inherit;
+    font-size: var(--ut-font-size-md);
+    line-height: var(--ut-line-height-normal);
+    text-decoration: none;
+    cursor: pointer;
+    transition:
+      color var(--ut-motion-duration-fast) ease,
+      background-color var(--ut-motion-duration-fast) ease,
+      transform var(--ut-motion-duration-fast) var(--ut-motion-easing-standard);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .ut-link-button:not(:disabled):hover {
+      color: var(--ut-color-action-primary-hover);
+    }
+  }
+
+  .ut-link-button:not(:disabled):active {
+    transform: none;
+  }
+
+  .ut-link-button:focus-visible {
+    outline: none;
+  }
+
+  .ut-link-button[data-appearance="inline"] {
+    min-height: 32px;
+    gap: 8px;
+    color: var(--ut-color-accent);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    transition: color var(--ut-motion-duration-fast) ease;
+  }
+
+  .ut-link-button[data-appearance="inline"]:active {
+    transform: none;
+  }
+
+  .ut-link-button[data-appearance="inline"]:focus-visible {
+    outline: 2px solid var(--ut-color-focus-ring);
+    outline-offset: 2px;
+  }
+
+  .ut-link-button:disabled {
+    color: var(--ut-color-text-disabled);
+    cursor: not-allowed;
+  }
+}
+
+/* Content pages ship unlayered button resets. Reapply the shared component's
+   resolved metrics without duplicating product-specific typography. */
+[data-ut-surface="summary"] .ut-button:not([data-ut-button]) {
+  min-height: var(--ut-button-min-height);
+  padding: var(--ut-button-padding-block) var(--ut-button-padding-inline);
+  font-family: var(--ut-button-font-family);
+  font-size: var(--ut-button-font-size);
+  font-weight: var(--ut-button-font-weight);
+  line-height: var(--ut-button-line-height);
+  text-transform: var(--ut-button-text-transform);
+}

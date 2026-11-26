@@ -1,0 +1,4 @@
+ERROR: Exception occurred: com.sun.star.deployment.DeploymentException: Document is empty
+Line: 1
+Column: 1
+ERROR: unopkg failed.

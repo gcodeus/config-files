@@ -1,0 +1,47 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/* Product tokens adapt the shared renderer without forking its behavior. */
+.managedOptionsV3Category,
+.managedOptionsRuntimeStatus {
+  --managed-options-title-color: var(--ut-color-text-primary);
+  --managed-options-font-size: var(--ut-font-size-sm);
+  --managed-options-input-background: var(--ut-color-background-surface);
+  --managed-options-border: var(--ut-color-border-control);
+  --managed-options-input-radius: var(--ut-radius-compact-surface);
+  --managed-options-error-color: var(--ut-color-feedback-error);
+  --managed-options-group-background: var(--ut-color-background-surface);
+  --managed-options-group-radius: var(--ut-radius-card);
+}
+
+.managedOptionsV3Category[data-source="managed"] > .managedOptionsCategoryTitle {
+  display: none;
+}
+
+#mainScreen[data-home-mode="category"]
+  .managedOptionsV3Group
+  + .managedOptionsV3Group {
+  margin-top: var(--ut-space-4);
+}
+
+/* Keep depth inside the common row; shared list pseudo-elements own dividers. */
+.ut-options-screen .managedOptionsV3Control {
+  padding-inline-start: 0;
+}
+
+:is(#mainScreen, .ut-options-screen) .settingsGroup .ut-option-row.managedOptionsV3Control .ut-control-label.managedOptionsControlLabel {
+  min-height: 52px;
+  padding: 12px 16px;
+  padding-inline-start: calc(16px + var(--managed-option-depth, 0) * 14px);
+  border-bottom: 0;
+}
+
+.ut-options-screen :is(.managedOptionsScalar, .managedOptionsColor):focus-visible {
+  /* Form controls and their settings rows keep focus without a visible ring. */
+  outline: none;
+}

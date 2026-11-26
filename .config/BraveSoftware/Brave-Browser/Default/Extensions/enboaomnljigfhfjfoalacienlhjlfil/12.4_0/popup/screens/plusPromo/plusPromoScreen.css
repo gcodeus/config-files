@@ -1,0 +1,127 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+#plusPromoScreen .featuresList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#plusPromoScreen .featureRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#plusPromoScreen .featureIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 35px;
+  height: 35px;
+  border-radius: var(--ut-radius-md);
+  color: var(--ut-color-text-primary);
+  font-size: var(--ut-font-size-lg);
+  background-color: var(--ut-color-background-hover);
+}
+
+#plusPromoScreen #plusPromoError {
+  margin: 0 0 10px;
+  line-height: var(--ut-line-height-control);
+}
+
+#plusPromoScreen .plus-promo-screen-try-to-plus {
+  font-weight: 500;
+}
+
+#plusPromoScreen .featureRow .ut-section-title {
+  color: var(--ut-color-text-primary);
+}
+
+#plusPromoScreen .featureText {
+  min-width: 0;
+}
+
+#plusAccessPromoDialog > .plusAccessPromoDialog {
+  --ut-overlay-surface-width: min(100%, 360px);
+}
+
+.plusAccessPromoDialog .ut-surface__header {
+  min-height: 0;
+  padding: 24px 24px 10px;
+  border-block-end: 0;
+}
+
+.plusAccessPromoDialog .ut-surface__heading {
+  gap: 8px;
+}
+
+.plusAccessPromoEyebrow {
+  margin: 0;
+  color: var(--ut-color-action-primary);
+  font-size: 10px;
+  font-weight: var(--ut-font-weight-bold);
+  line-height: 14px;
+  letter-spacing: 0.11em;
+}
+
+.plusAccessPromoDialog .ut-surface__title {
+  font-size: 22px;
+  line-height: 1.18;
+}
+
+.plusAccessPromoDialog .ut-surface__description {
+  font-size: var(--ut-font-size-md);
+  line-height: var(--ut-line-height-relaxed);
+}
+
+.plusAccessPromoDialog .ut-surface__description strong {
+  color: var(--ut-color-text-primary);
+  font-weight: var(--ut-font-weight-semibold);
+}
+
+.plusAccessPromoDialog .ut-surface__footer {
+  padding: 10px 24px 20px;
+  border-block-start: 0;
+  background: transparent;
+}
+
+.plusAccessPromoDialog .plusAccessPromoCta { flex: 1; min-width: 0; }
+.plusAccessPromoDialog .plusAccessPromoClose { flex: 0 0 auto; }
+
+/* Keep the explanation label and arrow together at normal popup widths. */
+[data-plus-promo-context="launch_explanation"] .plusAccessPromoCta {
+  /* The shared Button geometry is unlayered; limit this override to this CTA. */
+  padding-inline: 12px !important;
+}
+
+/* Long announcements use the shell's existing scroll body; actions stay visible. */
+.plusAccessPromoDialog[data-scroll-description="true"] .ut-surface__body {
+  padding: 0 24px;
+}
+
+/* Announcement rhythm is independent of translated text line height. */
+.plusAccessPromoDialog .plusAnnouncementContent {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.plusAnnouncementContent > .ut-link-button {
+  align-self: flex-start;
+}
+
+.plusAnnouncementContent .plusAnnouncementBlock {
+  display: block;
+}
+
+[data-plus-promo-context="launch_announcement"] .ut-surface__footer,
+[data-plus-promo-context="launch_explanation"] .ut-surface__footer {
+  padding-block-start: 20px;
+}

@@ -1,0 +1,116 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/* Shared schedule time range */
+
+.intervalRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 44px;
+  gap: 8px;
+}
+
+.intervalRow.singleRange {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.intervalItem .ut-select-wrap {
+  min-width: 0;
+}
+
+/* Preserve readable controls beside the delete action on narrow surfaces. */
+.intervalWrapper {
+  container-type: inline-size;
+}
+
+@container (max-width: 307px) {
+  .ut-time-range-field {
+    padding-inline: 8px;
+    gap: 4px;
+  }
+
+  .intervalRow:not(.singleRange) {
+    grid-template-columns: minmax(120px, 1fr) 44px;
+  }
+
+  .intervalRow:not(.singleRange) > .intervalItem {
+    grid-column: 1;
+  }
+
+  .intervalRow:not(.singleRange) > .scheduleRangeDelete {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+}
+
+/* Shared Monday-to-Sunday picker */
+
+.scheduleGroupTime,
+.scheduleGroupDays {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.scheduleGroupTime > .ut-section-title,
+.scheduleGroupDays > .ut-section-title {
+  padding: 0;
+}
+
+.scheduleDaysWrapper {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(44px, 1fr));
+  overflow-x: auto;
+  width: calc(100% + 2px);
+  margin-inline: -1px;
+}
+
+/* Keep the day controls directly on the canvas in both themes. */
+.scheduleDaysWrapper {
+  padding: 2px 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.scheduleDay {
+  flex: 1 1 0;
+  position: relative;
+  overflow: visible;
+  min-width: 44px;
+  height: 40px;
+  margin: 0;
+  /* 40px visual surface with a 44px transparent interaction target. */
+  padding: 0;
+  border-radius: var(--ut-radius-day);
+  font-size: var(--ut-font-size-md);
+  font-weight: 600;
+  line-height: 18px;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scheduleDay {
+    transition-duration: 0.01ms;
+  }
+}
+
+.scheduleDay::before {
+  content: "";
+  display: block;
+  position: absolute;
+  inset: -3px -1px;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  box-shadow: none;
+  opacity: 1;
+  pointer-events: auto;
+  z-index: 0;
+}

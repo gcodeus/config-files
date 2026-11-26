@@ -1,0 +1,9 @@
+[notification.filter.all]
+enabled = true
+match = "udiskie"
+allow_permanent = false
+override_duration = 3000
+
+[theme]
+source         = "custom"
+custom_palette = "GitHub Dark" 

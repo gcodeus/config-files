@@ -1,0 +1,76 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.components {
+  .ut-list-row[data-appearance="navigation"] {
+    --ut-navigation-background: transparent;
+    --ut-navigation-pressed-background: var(--ut-interaction-quiet-pressed);
+    --ut-navigation-hover-background: var(--ut-interaction-quiet-hover);
+    --ut-navigation-icon-background: transparent;
+    box-sizing: border-box;
+    min-height: 44px;
+    padding: 4px 12px;
+    gap: 8px;
+    border-radius: var(--ut-radius-state);
+    background: var(--ut-navigation-background);
+    transition: background-color var(--ut-motion-duration-fast) ease;
+  }
+
+  .ut-list-row[data-appearance="navigation"] .ut-list-row__icon {
+    width: 36px;
+    height: 36px;
+    flex: 0 0 36px;
+    border-radius: var(--ut-radius-state);
+    background: var(--ut-navigation-icon-background);
+    color: var(--ut-color-text-primary);
+    font-size: 18px;
+  }
+
+  .ut-list-row[data-appearance="navigation"] .ut-list-row__icon > :is(i, svg) {
+    width: 18px;
+    height: 18px;
+    line-height: 18px;
+    text-align: center;
+  }
+
+  .ut-list-row[data-appearance="navigation"] .ut-list-row__title {
+    min-width: 0;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 20px;
+    overflow-wrap: anywhere;
+  }
+
+  .ut-list-row[data-appearance="navigation"][aria-current="page"] {
+    border-radius: var(--ut-radius-compact-surface);
+    --ut-navigation-background: var(--ut-interaction-soft-l1);
+    --ut-navigation-hover-background: var(--ut-interaction-soft-l1-hover);
+    --ut-navigation-pressed-background: var(--ut-interaction-soft-l1-pressed);
+    --ut-navigation-icon-background: var(--ut-color-selected-surface-overlay);
+  }
+
+  .ut-list-row[data-appearance="navigation"]:is(:disabled, [aria-disabled="true"], [aria-busy="true"]) {
+    background: var(--ut-navigation-background);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .ut-list-row[data-appearance="navigation"]:not(:disabled, [aria-disabled="true"], [aria-busy="true"]):not(:active):hover {
+      background: var(--ut-navigation-hover-background);
+    }
+  }
+
+  .ut-list-row[data-appearance="navigation"]:not(:disabled, [aria-disabled="true"], [aria-busy="true"]):active {
+    background: var(--ut-navigation-pressed-background);
+    transform: none;
+  }
+
+  .ut-list-row[data-appearance="navigation"]:focus-visible {
+    outline: 2px solid var(--ut-color-focus-ring);
+    outline-offset: 2px;
+  }
+}

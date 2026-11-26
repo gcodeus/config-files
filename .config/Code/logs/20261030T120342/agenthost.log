@@ -1,0 +1,65 @@
+2026-10-30 12:03:44.418 [info] Agent Host process started successfully
+2026-10-30 12:03:44.497 [info] AgentService initialized
+2026-10-30 12:03:44.526 [info] Registering agent provider: copilotcli
+2026-10-30 12:03:44.534 [info] Registering agent provider: claude
+2026-10-30 12:03:44.541 [info] Registering agent provider: codex
+2026-10-30 12:03:44.551 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-10-30 12:03:44.552 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-10-30 12:03:44.612 [info] [Claude] Models refreshed (merged). Count: 0, 
+2026-10-30 12:03:44.627 [info] [Claude] SDK not downloaded yet; deferring the migratable chat list
+2026-10-30 12:03:44.632 [info] [WebSocketProtocol] Server listening on socket /tmp/vscode-ah-d99b00b0554d/uWO8ZT_Oivfh_4TRPHLebQ.sock
+2026-10-30 12:03:44.639 [info] [CopilotDiscovery] Started: maxCandidateWatches=32, maxConcurrentStats=4, coalesceMs=500
+2026-10-30 12:03:44.640 [info] [AgentService] sessions_v2 import for provider copilotcli: 0 synchronized, 0 current, 0 excluded, 0 stale exclusions, 0 incomplete, 0 failed, marker set in 84ms (0 db opens, 0 db stats)
+2026-10-30 12:03:44.646 [info] [CommandAutoApprover] Tree-sitter initialized (bash=available, powershell=available)
+2026-10-30 12:03:44.647 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-10-30 12:03:44.651 [info] [CopilotDiscovery] Scan 1 started: initial=true, candidates=0, reasons={}, watched=0, pending=0, ignoredHostEvents=0
+2026-10-30 12:03:44.652 [info] [Copilot] Listing discoverable chats...
+2026-10-30 12:03:44.653 [info] [Copilot] Starting CopilotClient...
+2026-10-30 12:03:44.655 [info] [Copilot] Set CLI env: GITHUB_COPILOT_INTEGRATION_ID=vscode-chat
+2026-10-30 12:03:44.655 [info] [Copilot] Enabled repository-size-gated tgrep indexed search
+2026-10-30 12:03:44.665 [info] [Copilot] Using bundled runtime path: /usr/share/code/resources/app/node_modules.asar.unpacked/@github/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime
+2026-10-30 12:03:44.684 [info] [node-compile-cache] agent-host: packaged cache inactive (status: disabled, configured: /usr/share/code/resources/app/node-compile-cache/agent-host, active: none)
+2026-10-30 12:03:44.712 [info] [ProtocolServer] Initialize: clientId=8966408b-b20f-42c4-8c2a-e06e9bf23d08, protocolVersions=[1.0.0, 0.10.0, 0.9.0]
+2026-10-30 12:03:44.774 [info] [Copilot] CopilotClient started successfully
+2026-10-30 12:03:44.781 [info] [Copilot] Listed 0 SDK session(s) for discoverable chats
+2026-10-30 12:03:44.788 [info] [CopilotDiscovery] Scan 1 catalog: sdkSessions=0, candidates=0, listMs=130, classifyMs=6, published=0, external=0, legacy=0, known=0, disabledLegacy=0, archivedLegacy=0, missingCwd=0, unsupportedClient=0, stale=0, failed=0
+2026-10-30 12:03:44.789 [info] [CopilotDiscovery] Scan 1 finished: elapsedMs=138, completed=0, pending=0, watched=0, overflow=0, ignoredHostEvents=0
+2026-10-30 12:03:45.783 [info] [AgentService] pruned 0 stale external session row(s) older than 30 days
+2026-10-30 12:03:45.788 [info] [Claude] SDK not downloaded yet; deferring chat discovery
+2026-10-30 12:03:45.854 [info] [Copilot] Auth token updated
+2026-10-30 12:03:45.889 [info] [ClaudeProxyService] listening on http://127.0.0.1:37931
+2026-10-30 12:03:45.889 [info] [Claude] Auth token updated
+2026-10-30 12:03:48.088 [info] [Copilot] Enhanced (restricted) telemetry enabled for this account
+2026-10-30 12:03:48.092 [info] [Codex] Auth token updated
+2026-10-30 12:03:48.098 [info] [Copilot] Listing models...
+2026-10-30 12:03:48.935 [warning] [Copilot] Failed to refresh models (attempt 1), retrying in 661ms Request models.list failed with message: GenericFailure, {"kind":"http","status":403,"statusText":"Forbidden","body":"forbidden: access denied\n","hasRequestId":true,"headers":[{"name":"content-security-policy","value":"default-src 'none'; sandbox"},{"name":"content-type","value":"text/plain; charset=utf-8"},{"name":"strict-transport-security","value":"max-age=31536000"},{"name":"x-content-type-options","value":"nosniff"},{"name":"x-copilot-service-request-id","value":"31006902-476a-4485-847f-ad4487c59c32"},{"name":"date","value":"Fri, 30 Oct 2026 09:03:48 GMT"},{"name":"content-length","value":"25"},{"name":"x-github-backend","value":"Kubernetes"},{"name":"server","value":"github.com"},{"name":"x-github-request-id","value":"E32E:11BBF4:A82083:B5F38F:6AE45D74"},{"name":"x-github-edge-region","value":"iad"}],"capturedAssignmentContext":null}
+2026-10-30 12:03:49.597 [info] [Copilot] Listing models...
+2026-10-30 12:03:49.641 [error] [Claude] All attempted model sources failed (merged refresh); keeping last known-good catalog
+2026-10-30 12:03:49.669 [warning] [Codex] Failed to refresh models (attempt 1), retrying in 798ms: CAPI models request failed: 403 Forbidden — forbidden: access denied
+
+2026-10-30 12:03:49.758 [warning] [Copilot] Failed to refresh models (attempt 2), retrying in 1407ms Request models.list failed with message: GenericFailure, {"kind":"http","status":403,"statusText":"Forbidden","body":"forbidden: access denied\n","hasRequestId":true,"headers":[{"name":"content-security-policy","value":"default-src 'none'; sandbox"},{"name":"content-type","value":"text/plain; charset=utf-8"},{"name":"strict-transport-security","value":"max-age=31536000"},{"name":"x-content-type-options","value":"nosniff"},{"name":"x-copilot-service-request-id","value":"fe29e037-f780-49b9-b7bb-b910a485af32"},{"name":"date","value":"Fri, 30 Oct 2026 09:03:49 GMT"},{"name":"content-length","value":"25"},{"name":"x-github-backend","value":"Kubernetes"},{"name":"server","value":"github.com"},{"name":"x-github-request-id","value":"E32E:11BBF4:A8268E:B5F9EB:6AE45D74"},{"name":"x-github-edge-region","value":"iad"}],"capturedAssignmentContext":null}
+2026-10-30 12:03:51.008 [warning] [Codex] Failed to refresh models (attempt 2), retrying in 1677ms: CAPI models request failed: 403 Forbidden — forbidden: access denied
+
+2026-10-30 12:03:51.166 [info] [Copilot] Listing models...
+2026-10-30 12:03:51.322 [warning] [Copilot] Failed to refresh models (attempt 3), retrying in 2361ms Request models.list failed with message: GenericFailure, {"kind":"http","status":403,"statusText":"Forbidden","body":"forbidden: access denied\n","hasRequestId":true,"headers":[{"name":"content-security-policy","value":"default-src 'none'; sandbox"},{"name":"content-type","value":"text/plain; charset=utf-8"},{"name":"strict-transport-security","value":"max-age=31536000"},{"name":"x-content-type-options","value":"nosniff"},{"name":"x-copilot-service-request-id","value":"fbe4ce9e-e230-4307-a3c6-94de013e4cda"},{"name":"date","value":"Fri, 30 Oct 2026 09:03:51 GMT"},{"name":"content-length","value":"25"},{"name":"x-github-backend","value":"Kubernetes"},{"name":"server","value":"github.com"},{"name":"x-github-request-id","value":"E32E:11BBF4:A8313E:B60582:6AE45D75"},{"name":"x-github-edge-region","value":"iad"}],"capturedAssignmentContext":null}
+2026-10-30 12:03:53.254 [warning] [Codex] Failed to refresh models (attempt 3), retrying in 2618ms: CAPI models request failed: 403 Forbidden — forbidden: access denied
+
+2026-10-30 12:03:53.686 [info] [Copilot] Listing models...
+2026-10-30 12:03:53.843 [warning] [Copilot] Failed to refresh models (attempt 4), retrying in 5289ms Request models.list failed with message: GenericFailure, {"kind":"http","status":403,"statusText":"Forbidden","body":"forbidden: access denied\n","hasRequestId":true,"headers":[{"name":"content-security-policy","value":"default-src 'none'; sandbox"},{"name":"content-type","value":"text/plain; charset=utf-8"},{"name":"strict-transport-security","value":"max-age=31536000"},{"name":"x-content-type-options","value":"nosniff"},{"name":"x-copilot-service-request-id","value":"6531ef83-e614-4134-8c29-86cec7b68347"},{"name":"date","value":"Fri, 30 Oct 2026 09:03:53 GMT"},{"name":"content-length","value":"25"},{"name":"x-github-backend","value":"Kubernetes"},{"name":"server","value":"github.com"},{"name":"x-github-request-id","value":"E32E:11BBF4:A842E2:B61840:6AE45D77"},{"name":"x-github-edge-region","value":"iad"}],"capturedAssignmentContext":null}
+2026-10-30 12:03:56.562 [warning] [Codex] Failed to refresh models (attempt 4), retrying in 7299ms: CAPI models request failed: 403 Forbidden — forbidden: access denied
+
+2026-10-30 12:03:59.134 [info] [Copilot] Listing models...
+2026-10-30 12:03:59.804 [error] Error: Request models.list failed with message: GenericFailure, {"kind":"http","status":403,"statusText":"Forbidden","body":"forbidden: access denied\n","hasRequestId":true,"headers":[{"name":"content-security-policy","value":"default-src 'none'; sandbox"},{"name":"content-type","value":"text/plain; charset=utf-8"},{"name":"strict-transport-security","value":"max-age=31536000"},{"name":"x-content-type-options","value":"nosniff"},{"name":"x-copilot-service-request-id","value":"32995a65-5a2a-4bf4-be92-39f0d088be53"},{"name":"date","value":"Fri, 30 Oct 2026 09:03:59 GMT"},{"name":"content-length","value":"25"},{"name":"x-github-backend","value":"Kubernetes"},{"name":"server","value":"github.com"},{"name":"x-github-request-id","value":"BE42:256146:B3F614:C1C26C:6AE45D7F"},{"name":"x-github-edge-region","value":"iad"}],"capturedAssignmentContext":null}
+    at handleResponse (/usr/share/code/resources/app/node_modules.asar/vscode-jsonrpc/lib/common/connection.js:565:48)
+    at handleMessage (/usr/share/code/resources/app/node_modules.asar/vscode-jsonrpc/lib/common/connection.js:345:13)
+    at Object.handleMessage (file:///usr/share/code/resources/app/node_modules.asar/@github/copilot-sdk/dist/client.js:61:13)
+    at processMessageQueue (/usr/share/code/resources/app/node_modules.asar/vscode-jsonrpc/lib/common/connection.js:359:33)
+    at Immediate.<anonymous> (/usr/share/code/resources/app/node_modules.asar/vscode-jsonrpc/lib/common/connection.js:334:13)
+    at process.processImmediate (node:internal/timers:574:21) [Copilot] Failed to refresh models
+2026-10-30 12:04:05.095 [warning] [Codex] Failed to refresh models after 5 attempts: CAPI models request failed: 403 Forbidden — forbidden: access denied
+
+2026-10-30 12:06:36.534 [info] [ProtocolServer] Client disconnected: 8966408b-b20f-42c4-8c2a-e06e9bf23d08, subscriptions=1
+2026-10-30 12:06:36.536 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-10-30 12:06:36.537 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-10-30 12:06:36.541 [info] AgentService: shutting down all providers...
+2026-10-30 12:06:36.543 [info] [Copilot] Shutting down...

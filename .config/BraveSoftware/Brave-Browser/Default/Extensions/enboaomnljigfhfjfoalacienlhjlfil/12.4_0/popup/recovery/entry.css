@@ -1,0 +1,15 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+#untrap-recovery-entry[hidden] { display: none; }
+#untrap-recovery-entry { margin: 12px; font: 14px/1.5 system-ui, sans-serif; }
+#untrap-recovery-entry p { margin: 0 0 12px; overflow-wrap: anywhere; }
+#untrap-recovery-entry .ut-dialog__actions { display: flex; flex-wrap: wrap; gap: 8px; }
+#untrap-recovery-entry .ut-button { flex: 1 1 auto; min-width: 0; white-space: normal; }
+/* A failed module must not leave an empty popup-height spacer above recovery. */
+body:has(#untrap-recovery-entry:not([hidden])) > #app:empty { display: none; }

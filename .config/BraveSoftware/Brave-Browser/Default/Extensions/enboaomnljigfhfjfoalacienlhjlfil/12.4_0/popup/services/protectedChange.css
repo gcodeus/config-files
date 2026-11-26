@@ -1,0 +1,30 @@
+/* The shared dialog controller owns dismissal, focus and overlay treatment. */
+.settingsProtectionConfirmDialog .ut-surface__header,
+.settingsProtectionConfirmDialog .ut-surface__footer { border: 0; }
+.settingsProtectionConfirmDialog .ut-surface__header { padding-bottom: 12px; }
+.settingsProtectionConfirmDialog .ut-surface__body { padding-top: 0; }
+.settingsProtectionConfirmDialog .ut-dialog__body-stack { gap: 10px; }
+.settingsProtectionConfirmDialog .ut-dialog__prompt {
+  min-height: 56px;
+  max-height: 180px;
+  color: var(--ut-color-text-primary);
+  user-select: text;
+}
+.settingsProtectionConfirmDialog .settingsProtectionConfirmInput {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 56px;
+  max-height: 180px;
+  resize: none;
+}
+.settingsProtectionConfirmDialog .ut-field__control:has(textarea) { border: 0; padding: 0; }
+.settingsProtectionConfirmDialog .ut-field__control > .ut-textarea-field {
+  flex: 1;
+  width: 100%;
+}
+.settingsProtectionConfirmDialog .settingsProtectionConfirm:disabled:not([data-loading="true"]) {
+  --ut-button-disabled-opacity: 0.4;
+  --ut-button-disabled-cursor: default;
+}
+.settingsProtectionConfirmDialog .ut-surface__footer { padding-top: 12px; }
+#moreScreen .disableExtensionInfo:has(.disableExtensionInfoCardSlot:empty) { display: none; }

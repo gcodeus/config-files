@@ -1,0 +1,107 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/*
+ * Final isolation boundary for the injected Summary product surface. Device
+ * adapters may describe geometry, but shared component state belongs to the
+ * design system and every product selector must remain under this root.
+ */
+
+@layer ut.surfaces {
+  [data-ut-surface="summary"] {
+    isolation: isolate;
+    color: var(--ut-color-text-primary);
+    font-family: var(--ut-font-family-sans);
+    line-height: var(--ut-line-height-normal);
+  }
+
+  [data-ut-surface="summary"],
+  [data-ut-surface="summary"] *,
+  [data-ut-surface="summary"] *::before,
+  [data-ut-surface="summary"] *::after {
+    box-sizing: border-box;
+  }
+
+  [data-ut-surface="summary"] .summary-load-more-action {
+    width: 100%;
+  }
+
+  [data-ut-surface="summary"] .summarize-centered-action-button {
+    width: calc(100% - 30px);
+  }
+
+  [data-ut-surface="summary"] .loginFormContainer {
+    align-items: center;
+    justify-content: center;
+    padding: var(--ut-space-6);
+  }
+
+  [data-ut-surface="summary"] .loginFormContainer .ut-screen__body {
+    width: min(calc(100% - 48px), 520px);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+
+  [data-ut-surface="summary"] .loginFormContainer h3 {
+    margin: 0;
+  }
+
+  [data-ut-surface="summary"] .loginFormContainer .ut-section-description {
+    margin: var(--ut-space-3) 0 var(--ut-space-6);
+    padding: 0;
+    color: var(--ut-color-text-secondary);
+  }
+
+  [data-ut-surface="summary"] .loginFormContainer .ut-field__error {
+    width: 100%;
+    justify-content: center;
+    margin: 0 0 var(--ut-space-6);
+    text-align: center;
+  }
+
+  [data-ut-surface="summary"]
+    .loginFormContainer
+    #summaryOpenExtensionAuth {
+    width: min(100%, 345px);
+    margin-inline: auto;
+  }
+
+  [data-ut-surface="summary"] :where(button, input, select, textarea) {
+    font: inherit;
+  }
+}
+
+/*
+ * YouTube ships an unlayered element reset, so declarations inside our design
+ * system layers cannot win for the properties that reset touches. Keep this
+ * bridge unlayered and narrowly scoped to the affected injected Summary
+ * controls so their geometry and type scale match the popup primitives.
+ */
+[data-ut-surface="summary"] .summary-settings-button {
+  font-size: var(--ut-font-size-lg);
+  line-height: 1;
+}
+
+[data-ut-surface="summary"] #videoSummarizeContainer
+  .settings-container.summary-settings-surface {
+  padding: var(--ut-space-5) 15px;
+}
+
+[data-ut-surface="summary"] #videoSummarizeContainer
+  .summary-state__action {
+  width: min(calc(100% - 48px), 345px);
+  margin-inline: auto;
+}
+
+
+
+[data-ut-surface="summary"] .load-more-translate-container {
+  padding-bottom: var(--ut-space-3);
+}

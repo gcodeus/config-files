@@ -1,0 +1,203 @@
+{
+  "_legal": {
+    "copyright": "Copyright © 2026 Yevhen Tretiakov. All rights reserved.",
+    "notice": "This configuration contains proprietary information and is protected by copyright law. Unauthorized reproduction, redistribution, modification, or incorporation into third-party products is prohibited.",
+    "owner": "Yevhen Tretiakov",
+    "product": "UnTrap"
+  },
+  "artifacts": [
+    {
+      "bytes": 1181346,
+      "path": "core.json",
+      "sha256": "bdf271e5bd76d3956a7eb95c0b8e1bf4e8a6eaba3e35111ceb306b34297345b2"
+    },
+    {
+      "bytes": 493,
+      "path": "effects/all.json",
+      "sha256": "295150a620cda497763ae486649bd7e9a2bdeb5ede6b0ba0860cdc9c8f8bda20"
+    },
+    {
+      "bytes": 172928,
+      "path": "effects/desktop.json",
+      "sha256": "a9a92ec29e9d463681cb90941def9884bd65ba19eb3e0259588542267c77baf8"
+    },
+    {
+      "bytes": 61334,
+      "path": "effects/mobile.json",
+      "sha256": "f8391afcff8495d0ecf2d97c692aabc8c6f8f5d4d5fb0db39a4635a70b7b2f7a"
+    },
+    {
+      "bytes": 147621,
+      "path": "locales/ar.json",
+      "sha256": "009ebd77f91ce83c4abdcfe66b13607c6b5141b5c27d42eb8a4c298f5e31e32c"
+    },
+    {
+      "bytes": 139508,
+      "path": "locales/ca.json",
+      "sha256": "0135244d6787e49d14a4b1ebfe62054da370255c768a72e998873b4574c5837a"
+    },
+    {
+      "bytes": 144030,
+      "path": "locales/cs.json",
+      "sha256": "f2075e1a0de7afd63a1212bc5288f031fd988f5a5ec10885450bcd73aebde98a"
+    },
+    {
+      "bytes": 146792,
+      "path": "locales/da.json",
+      "sha256": "555a7e8d94548c05ee722cafb57be25be6f053ce01a0bdf278ac6a88465cba77"
+    },
+    {
+      "bytes": 150612,
+      "path": "locales/de.json",
+      "sha256": "d524c4f5c6d5a4a9989c585a415fe976246fb4eede6fa1712ee2fcc90cbe0f12"
+    },
+    {
+      "bytes": 170725,
+      "path": "locales/el.json",
+      "sha256": "325544077828ac7ad854709ae535fe87c3bb5d1b29f6621e59e67621879504f1"
+    },
+    {
+      "bytes": 150467,
+      "path": "locales/en.json",
+      "sha256": "20e377f2ee0f22e7bbbebf9a9b9db31bc9d926b820aa167d940b2cebd3ba5a9d"
+    },
+    {
+      "bytes": 147080,
+      "path": "locales/es.json",
+      "sha256": "2625c5132acdc05c09a83e90ceb9a25b55914f5cd8294eb10fcf98cc5694e518"
+    },
+    {
+      "bytes": 142092,
+      "path": "locales/fi.json",
+      "sha256": "b15b9a89f415d36b59794461b941b2da70aaddf4dccc84768d846d81ed035598"
+    },
+    {
+      "bytes": 150895,
+      "path": "locales/fr.json",
+      "sha256": "b1e9b3cb5d94bb5e17d19c5db277e7be9c70060eb2898fc345cd4661c3b5784a"
+    },
+    {
+      "bytes": 146460,
+      "path": "locales/he.json",
+      "sha256": "6809aa71e0fcb4895413c3a3c73bc1d7db2bb31d866b360d899ac46935361c76"
+    },
+    {
+      "bytes": 175287,
+      "path": "locales/hi.json",
+      "sha256": "066806365ba0ef159d12e83959f1a8ff2a42b9701adc1dccb02909db439ad5db"
+    },
+    {
+      "bytes": 137884,
+      "path": "locales/hr.json",
+      "sha256": "d86539898aa4d5640daf03935464b30eac22987188c7625e99e7256844a19df4"
+    },
+    {
+      "bytes": 145579,
+      "path": "locales/hu.json",
+      "sha256": "080edd279f48902ae794465f717a78bad305db3a6d5bc7dde127ede1cb7d0b24"
+    },
+    {
+      "bytes": 136313,
+      "path": "locales/id.json",
+      "sha256": "c2c87e1cd8f20d72bbb347f298704cf1cc4658f9c2afc1fe50b95520caf63690"
+    },
+    {
+      "bytes": 141138,
+      "path": "locales/it.json",
+      "sha256": "2b0467e902a4bcb45841c38bc0117e72e111c44bc7bb00255661f88f38c48507"
+    },
+    {
+      "bytes": 154597,
+      "path": "locales/ja.json",
+      "sha256": "50ece7904358823b1bbf5b5d9311c1bd230a5648d560cec5868666746d12f855"
+    },
+    {
+      "bytes": 142393,
+      "path": "locales/ko.json",
+      "sha256": "4bcfb2f36390b90d8e5c3869ef0ec784aab3cb5ca31b9e0e0936accce461e02c"
+    },
+    {
+      "bytes": 140928,
+      "path": "locales/ms.json",
+      "sha256": "33a6018e089a299f5f5063cc809d1cc7cc33d726b30d3fa62c200a29f6fe5f17"
+    },
+    {
+      "bytes": 144211,
+      "path": "locales/nl.json",
+      "sha256": "34738caa45242de2f1cfc329562a38455cff4df25a1914ffa19129ecc6709b7c"
+    },
+    {
+      "bytes": 139558,
+      "path": "locales/no.json",
+      "sha256": "f3190badf6240df8108328a88eb127eeac987650152ec9b31c400f2ad5f5ede4"
+    },
+    {
+      "bytes": 146475,
+      "path": "locales/pl.json",
+      "sha256": "334cdf5aff2e804ead4262e02f968ae74d23a644f8e7e9930cd0ce4a9216ccbd"
+    },
+    {
+      "bytes": 146632,
+      "path": "locales/pt.json",
+      "sha256": "721995b845fc3a7cd3bdced6eae34310143ac0f2c07695c0ca193b1379f43bd5"
+    },
+    {
+      "bytes": 145338,
+      "path": "locales/ro.json",
+      "sha256": "64bbfe7ea58d41969ca1ef6993b92bcd5788aa0dea41db0bbaf954fc71eb7330"
+    },
+    {
+      "bytes": 161321,
+      "path": "locales/ru.json",
+      "sha256": "390fb09b7bff14f49987d1a2d4797b0447ae3a8109f91c612357ef8f77fa09a0"
+    },
+    {
+      "bytes": 145562,
+      "path": "locales/sk.json",
+      "sha256": "508254ff8affeaf87a428e279aa323169b8e2a34eb87731fd60dcbbfe50e087f"
+    },
+    {
+      "bytes": 138461,
+      "path": "locales/sv.json",
+      "sha256": "502c0d3952624387a86eb24b65cc009b2b54af68fe6ce52b9fdf729648990001"
+    },
+    {
+      "bytes": 173810,
+      "path": "locales/th.json",
+      "sha256": "e47b8c070965cb50d87a2a61f18a0dd3cdb9222133b333b4ff9cb3210084c9f0"
+    },
+    {
+      "bytes": 147430,
+      "path": "locales/tr.json",
+      "sha256": "069164b48578cbf5593da3a55c524112e5036081fb9aa3941cbf2394682509c3"
+    },
+    {
+      "bytes": 164782,
+      "path": "locales/uk.json",
+      "sha256": "cd1337aa38b6def4ff74914c94261a56965df254513d4be8c8fccc62a010898c"
+    },
+    {
+      "bytes": 148238,
+      "path": "locales/vi.json",
+      "sha256": "03f15ccfbad78ea537b557d3a0204acedc9ce662d448ec5c404d0baa824558fe"
+    },
+    {
+      "bytes": 127376,
+      "path": "locales/zh-CN.json",
+      "sha256": "923e88f6cf421f76087bdafcdab1a84f8d3ba28ac835b1c1869680fde851a44a"
+    },
+    {
+      "bytes": 135338,
+      "path": "locales/zh-TW.json",
+      "sha256": "0d5ab56aad97853e8b9a61c858e549b2b7a7977409253fdcafc614ec8cb05a9f"
+    }
+  ],
+  "contentHash": "a11d10bcf10d69637ee86efe1f304344a8f08edd11e43c89f4b0ae76c6fe93f8",
+  "product": {
+    "catalogVersion": "1.0.27",
+    "id": "untrap",
+    "sourceFormat": "untrap-legacy-array-v1+capability-registry-v1+managed-runtime-root-v1"
+  },
+  "releaseId": "untrap-1.0.27-a11d10bcf10d",
+  "schemaVersion": 1
+}

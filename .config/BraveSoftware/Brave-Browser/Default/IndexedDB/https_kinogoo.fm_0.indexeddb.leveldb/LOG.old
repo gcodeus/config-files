@@ -1,0 +1,16 @@
+2026/11/19-07:39:53.516 c6d Reusing MANIFEST /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_kinogoo.fm_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/19-07:39:53.517 c6d Recovering log #9
+2026/11/19-07:39:53.517 c6d Reusing old log /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_kinogoo.fm_0.indexeddb.leveldb/000009.log 
+2026/11/19-07:39:54.627 c5e Level-0 table #14: started
+2026/11/19-07:39:54.638 c5e Level-0 table #14: 234003 bytes OK
+2026/11/19-07:39:54.644 c5e Delete type=0 #9
+2026/11/19-07:39:54.865 c5b Level-0 table #16: started
+2026/11/19-07:39:54.869 c5b Level-0 table #16: 199669 bytes OK
+2026/11/19-07:39:54.871 c5b Delete type=0 #13
+2026/11/19-07:39:54.872 c5b Manual compaction at level-0 from '\x00\x02\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x03\x00\x00\x00' @ 0 : 0; will stop at '\x00\x02\x01\x02\x03\x00\x00\x00\x00\x00\x00,@' @ 4633 : 1
+2026/11/19-07:39:54.872 c5b Compacting 1@0 + 1@1 files
+2026/11/19-07:39:54.882 c5b Generated table #17@0: 4 keys, 262 bytes
+2026/11/19-07:39:54.882 c5b Compacted 1@0 + 1@1 files => 262 bytes
+2026/11/19-07:39:54.884 c5b compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/19-07:39:54.884 c5b Delete type=2 #16
+2026/11/19-07:39:54.884 c5b Manual compaction at level-0 from '\x00\x02\x01\x02\x03\x00\x00\x00\x00\x00\x00,@' @ 4633 : 1 .. '\x00\x03\x00\x00\x00' @ 0 : 0; will stop at (end)

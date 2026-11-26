@@ -1,0 +1,15 @@
+2026/11/25-11:50:50.732 add Reusing MANIFEST /home/kirill/.config/BraveSoftware/Brave-Browser/Default/Extension State/MANIFEST-000001
+2026/11/25-11:50:50.733 add Recovering log #49
+2026/11/25-11:50:50.741 add Reusing old log /home/kirill/.config/BraveSoftware/Brave-Browser/Default/Extension State/000049.log 
+2026/11/25-12:17:37.689 ac9 Level-0 table #53: started
+2026/11/25-12:17:37.701 ac9 Level-0 table #53: 545082 bytes OK
+2026/11/25-12:17:37.708 ac9 Delete type=0 #49
+2026/11/25-12:17:37.709 ac9 Compacting 4@0 + 1@1 files
+2026/11/25-12:17:37.725 ac9 Generated table #54@0: 5 keys, 2044 bytes
+2026/11/25-12:17:37.725 ac9 Compacted 4@0 + 1@1 files => 2044 bytes
+2026/11/25-12:17:37.727 ac9 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/25-12:17:37.727 ac9 Delete type=2 #48
+2026/11/25-12:17:37.727 ac9 Delete type=2 #53
+2026/11/25-12:17:37.727 ac9 Delete type=2 #45
+2026/11/25-12:17:37.727 ac9 Delete type=2 #50
+2026/11/25-12:17:37.727 ac9 Delete type=2 #42

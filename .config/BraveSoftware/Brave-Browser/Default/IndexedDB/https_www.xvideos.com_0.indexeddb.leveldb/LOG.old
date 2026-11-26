@@ -1,0 +1,19 @@
+2026/11/19-23:00:15.619 c7f Reusing MANIFEST /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.xvideos.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/19-23:00:15.620 c7f Recovering log #24
+2026/11/19-23:00:15.620 c7f Reusing old log /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.xvideos.com_0.indexeddb.leveldb/000024.log 
+2026/11/19-23:00:15.620 c7f Delete type=2 #21
+2026/11/19-23:00:15.620 c7f Delete type=2 #23
+2026/11/19-23:00:15.620 c7f Delete type=2 #19
+2026/11/19-23:00:16.426 c7f Level-0 table #29: started
+2026/11/19-23:00:16.431 c7f Level-0 table #29: 234827 bytes OK
+2026/11/19-23:00:16.434 c7f Delete type=0 #24
+2026/11/19-23:00:16.727 c7f Level-0 table #31: started
+2026/11/19-23:00:16.733 c7f Level-0 table #31: 199741 bytes OK
+2026/11/19-23:00:16.736 c7f Delete type=0 #28
+2026/11/19-23:00:16.737 c7f Manual compaction at level-0 from '\x00\x04\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at '\x00\x04\x01\x02\x03\x00\x00\x00\x00\x00\x00,@' @ 12994 : 1
+2026/11/19-23:00:16.737 c7f Compacting 2@0 + 1@1 files
+2026/11/19-23:00:16.750 c7f Generated table #32@0: 1726 keys, 16137 bytes
+2026/11/19-23:00:16.750 c7f Compacted 2@0 + 1@1 files => 16137 bytes
+2026/11/19-23:00:16.752 c7f compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/19-23:00:16.752 c7f Delete type=2 #31
+2026/11/19-23:00:16.752 c7f Manual compaction at level-0 from '\x00\x04\x01\x02\x03\x00\x00\x00\x00\x00\x00,@' @ 12994 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at (end)

@@ -1,0 +1,170 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.components {
+  .ut-form-section[hidden] { display: none !important; }
+
+  .ut-form-alternate-action {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--ut-space-1);
+    margin-block-start: 10px;
+    color: var(--ut-color-text-primary);
+    font-size: var(--ut-font-size-md);
+    font-weight: 300;
+    line-height: var(--ut-line-height-control);
+    text-align: center;
+  }
+
+  .ut-inline-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--ut-space-2);
+  }
+
+  .ut-form-surface {
+    box-sizing: border-box;
+    margin-block-end: 15px;
+    border-radius: var(--ut-radius-xl);
+  }
+
+  .ut-form-surface--flush {
+    margin-block-end: 0;
+  }
+
+  .ut-form-section {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .ut-option-group {
+    box-sizing: border-box;
+    overflow: hidden;
+    border-radius: var(--ut-radius-xl);
+  }
+
+  .ut-form-surface:has(select) {
+    cursor: pointer;
+  }
+
+  .ut-form-surface:has(.ut-menu-list__wrapper) {
+    padding: 5px var(--ut-space-4);
+  }
+
+  .ut-form-row,
+  .ut-option-row,
+  .ut-menu-list__item {
+    position: relative;
+  }
+
+  .ut-control-label {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--ut-color-text-primary);
+    font-size: var(--ut-font-size-md);
+    text-align: start;
+    cursor: pointer;
+    transition: 0.15s;
+  }
+
+  .ut-option-row {
+    cursor: pointer;
+  }
+
+  .ut-option-row__label {
+    color: var(--ut-color-text-primary);
+    cursor: inherit;
+    text-transform: capitalize;
+    transition: color var(--ut-motion-duration-fast) ease;
+  }
+
+  .ut-switch-row,
+  .ut-menu-list__item,
+  .ut-row__leading,
+  .ut-row__trailing {
+    display: flex;
+    align-items: center;
+  }
+
+  .ut-icon-tile {
+    width: 20px;
+    flex: 0 0 20px;
+    text-align: center;
+  }
+
+  .ut-switch-row,
+  .ut-menu-list__item {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .ut-menu-list {
+    overflow: hidden;
+    border-radius: var(--ut-radius-xl);
+  }
+
+  .ut-menu-list__wrapper {
+    box-sizing: border-box;
+    padding: var(--ut-space-2) 0;
+  }
+
+  .ut-menu-list__item {
+    color: var(--ut-color-text-primary);
+    text-decoration: none;
+    cursor: pointer;
+    transition:
+      background-color var(--ut-motion-duration-fast) ease,
+      color var(--ut-motion-duration-fast) ease;
+  }
+
+  .ut-row__leading,
+  .ut-row__trailing {
+    min-width: 0;
+    justify-content: flex-start;
+  }
+
+  .ut-row__trailing {
+    margin-inline-start: auto;
+    gap: 10px;
+    color: var(--ut-color-text-secondary);
+  }
+
+  .ut-menu-list__item select {
+    border: 0;
+    outline: 0;
+    appearance: none;
+    background: transparent;
+    box-shadow: none;
+    color: var(--ut-color-text-secondary);
+    font: inherit;
+    text-align-last: end;
+    cursor: pointer;
+  }
+
+
+  .ut-menu-list__item i,
+  .ut-menu-list__item .ut-row__leading > span,
+  .ut-menu-list__item .ut-row__trailing > span,
+  .ut-menu-list__item select {
+    font-size: var(--ut-font-size-md);
+  }
+
+  .ut-menu-list__item .ut-row__leading > span {
+    text-align: start;
+  }
+
+  .ut-menu-list__item .ut-row__trailing > span {
+    margin-inline-end: 5px;
+    text-align: end;
+  }
+}

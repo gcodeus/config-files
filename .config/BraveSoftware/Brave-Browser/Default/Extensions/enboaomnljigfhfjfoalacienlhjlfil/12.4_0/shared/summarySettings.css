@@ -1,0 +1,230 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/* Host-isolation bridge for the injected Summary settings surface. These
+ * declarations mirror the popup's shared option-group composition exactly;
+ * they exist only because YouTube's unlayered reset outranks layered
+ * design-system component rules. */
+
+[data-ut-surface="summary"] .settings-group-header {
+  display: flex;
+  align-items: center;
+  gap: var(--ut-space-2);
+  padding: 10px 15px;
+  box-sizing: border-box;
+}
+
+[data-ut-surface="summary"] .settings-group-title {
+  min-width: 0;
+  margin: 0;
+  color: var(--ut-color-text-secondary);
+  font-size: var(--ut-font-size-md);
+  font-weight: var(--ut-font-weight-medium);
+  line-height: var(--ut-line-height-control);
+  overflow-wrap: anywhere;
+}
+
+[data-ut-surface="summary"] .summary-settings-surface {
+  color: var(--ut-color-text-primary);
+}
+
+[data-ut-surface="summary"] .summary-settings-section {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+[data-ut-surface="summary"] .summary-settings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--ut-color-border-subtle);
+  border-radius: var(--ut-radius-card);
+  background: var(--ut-color-background-surface);
+  box-shadow: none;
+  list-style: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+[data-ut-surface="summary"] .summary-settings-row {
+  position: relative;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  color: var(--ut-color-text-primary);
+  font-size: 14px;
+  font-weight: var(--ut-font-weight-regular);
+  line-height: 20px;
+}
+
+[data-ut-surface="summary"] .summary-settings-row::after {
+  content: none;
+}
+
+[data-ut-surface="summary"]
+  .summary-settings-row
+  > .ut-control-label {
+  position: relative;
+  width: 100%;
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 16px;
+  color: var(--ut-color-text-primary);
+  font-size: 14px;
+  line-height: 20px;
+  text-align: start;
+  cursor: pointer;
+}
+
+[data-ut-surface="summary"]
+  .summary-settings-row
+  > .ut-control-label::after {
+  content: "";
+  position: absolute;
+  inset: auto 16px 0;
+  height: 1px;
+  background: var(--ut-color-divider-subtle);
+}
+
+[data-ut-surface="summary"]
+  .summary-settings-row:last-child
+  > .ut-control-label::after {
+  display: none;
+}
+
+[data-ut-surface="summary"] .summary-settings-row > :first-child {
+  min-width: 0;
+}
+
+[data-ut-surface="summary"] .summary-settings-select-container {
+  max-width: 50%;
+  display: inline-flex;
+  flex: 0 1 auto;
+  align-items: center;
+  justify-content: flex-end;
+  color: var(--ut-color-text-secondary);
+}
+
+[data-ut-surface="summary"] .summary-settings-select-caret {
+  display: none;
+}
+
+html[data-browser="safari"]
+  [data-ut-surface="summary"]
+  .summary-settings-list {
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+/* YouTube's unlayered span reset otherwise clears the shared switch track. */
+[data-ut-surface="summary"] .summary-settings-toggle .ut-switch__track {
+  background: var(--ut-switch-off);
+  border-radius: var(--ut-radius-full);
+  box-shadow: none;
+}
+
+[data-ut-surface="summary"] .summary-settings-toggle input:checked + .ut-switch__track {
+  background: var(--ut-switch-on);
+}
+
+[data-ut-surface="summary"] .summary-settings-toggle input:disabled + .ut-switch__track {
+  background: var(--ut-switch-disabled);
+}
+
+[data-ut-surface="summary"] .summary-settings-toggle .ut-switch__track::after {
+  background: var(--ut-switch-knob);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  [data-ut-surface="summary"] .summary-settings-toggle:hover input:not(:disabled) + .ut-switch__track {
+    box-shadow: inset 0 0 0 24px var(--ut-switch-hover);
+  }
+}
+
+[data-ut-surface="summary"] .summary-settings-toggle:active input:not(:disabled) + .ut-switch__track {
+  box-shadow: inset 0 0 0 24px var(--ut-switch-pressed);
+}
+
+/* A real native select covers the label too: Safari does not need showPicker(). */
+[data-ut-surface="summary"] .summary-settings-row:has(select) > .ut-control-label {
+  box-shadow: none;
+}
+[data-ut-surface="summary"] .summary-settings-row:has(select),
+[data-ut-surface="summary"] .summary-settings-row:has(select) :is(select, .ut-select-wrap) {
+  box-shadow: none;
+}
+[data-ut-surface="summary"] .summary-settings-select-container {
+  position: static;
+  gap: 8px;
+}
+[data-ut-surface="summary"] .ut-select-value {
+  font: var(--ut-inline-select-font);
+  color: var(--ut-color-text-secondary);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  pointer-events: none;
+}
+[data-ut-surface="summary"] .summary-settings-select-container::after { content: none; }
+[data-ut-surface="summary"] .ut-select-chevron {
+  display: block;
+  flex: 0 0 6px;
+  width: 6px;
+  height: 6px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-25%) rotate(45deg);
+  pointer-events: none;
+}
+[data-ut-surface="summary"] .summary-settings-row:has(select:focus-visible) > .ut-control-label {
+  outline: 2px solid var(--ut-color-focus-ring);
+  outline-offset: -2px;
+}
+[data-ut-surface="summary"] .summary-settings-row:has(select:disabled) :is(.ut-select-value, .ut-select-chevron) {
+  color: var(--ut-color-text-disabled);
+}
+[data-ut-surface="summary"] .summary-settings-select-container > select {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+[data-ut-surface="summary"] .summary-settings-select-container > select:disabled {
+  opacity: 0;
+  cursor: not-allowed;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  [data-ut-surface="summary"] .summary-settings-row:has(select:not(:disabled)):hover > .ut-control-label {
+    background: var(--ut-form-control-hover-background);
+  }
+}
+[data-ut-surface="summary"] .summary-settings-row:has(select:not(:disabled)):active > .ut-control-label {
+  background: var(--ut-form-control-pressed-background);
+}

@@ -1,0 +1,32 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+#scheduleLockedScreen #scheduleLockedMessage {
+  padding: 20px 0 20px 0;
+  font-size: var(--ut-font-size-lg);
+  line-height: var(--ut-line-height-medium);
+  color: var(--ut-color-text-secondary);
+}
+
+#scheduleLockedScreen #scheduleLockedMessage .scheduleLockedIcon {
+  color: var(--ut-color-text-secondary);
+  margin-bottom: 10px;
+  font-size: 42px;
+}
+
+#scheduleLockedScreen #scheduleLockedMessage .scheduleLockedHeadline {
+  font-size: var(--ut-font-size-xl);
+  color: var(--ut-color-text-secondary);
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+#scheduleLockedScreen #scheduleLockedMessage .scheduleLockedSubhedline {
+  font-size: var(--ut-font-size-md);
+  white-space: pre-line;
+}

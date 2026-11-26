@@ -1,0 +1,21 @@
+2026/11/25-23:12:20.266 a7a Reusing MANIFEST /home/kirill/.config/BraveSoftware/Brave-Browser/Default/Local Extension Settings/enboaomnljigfhfjfoalacienlhjlfil/MANIFEST-000001
+2026/11/25-23:12:20.266 a7a Recovering log #15
+2026/11/25-23:12:20.274 a7a Reusing old log /home/kirill/.config/BraveSoftware/Brave-Browser/Default/Local Extension Settings/enboaomnljigfhfjfoalacienlhjlfil/000015.log 
+2026/11/26-05:31:28.141 a7d Level-0 table #20: started
+2026/11/26-05:31:28.154 a7d Level-0 table #20: 705774 bytes OK
+2026/11/26-05:31:28.160 a7d Delete type=0 #15
+2026/11/26-05:35:49.647 a7d Compacting 1@1 + 1@2 files
+2026/11/26-05:35:49.656 a7d Generated table #21@1: 19 keys, 70529 bytes
+2026/11/26-05:35:49.656 a7d Compacted 1@1 + 1@2 files => 70529 bytes
+2026/11/26-05:35:49.660 a7d compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/11/26-05:35:49.660 a7d Delete type=2 #20
+2026/11/26-05:35:49.660 a7d Delete type=2 #17
+2026/11/26-08:55:05.750 a7d Level-0 table #23: started
+2026/11/26-08:55:05.759 a7d Level-0 table #23: 819976 bytes OK
+2026/11/26-08:55:05.763 a7d Delete type=0 #19
+2026/11/26-08:55:17.610 a7d Compacting 1@1 + 1@2 files
+2026/11/26-08:55:17.616 a7d Generated table #24@1: 20 keys, 78092 bytes
+2026/11/26-08:55:17.616 a7d Compacted 1@1 + 1@2 files => 78092 bytes
+2026/11/26-08:55:17.619 a7d compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/11/26-08:55:17.619 a7d Delete type=2 #21
+2026/11/26-08:55:17.619 a7d Delete type=2 #23

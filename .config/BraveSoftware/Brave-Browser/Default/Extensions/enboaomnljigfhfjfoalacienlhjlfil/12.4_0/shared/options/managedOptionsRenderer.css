@@ -1,0 +1,80 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+.managedOptionsV3Category {
+  box-sizing: border-box;
+}
+
+.managedOptionsV3Category.managedOptionsExternalCategory > .managedOptionsCategoryTitle {
+  display: none;
+}
+
+.managedOptionsCategoryTitle {
+  color: var(--managed-options-title-color, var(--primary-text-color, currentColor));
+  font-size: var(--managed-options-font-size, var(--text-size-label, 13px));
+  margin: 12px 0 6px;
+  padding: 0 15px;
+}
+
+.managedOptionsV3Group + .managedOptionsV3Group {
+  margin-top: 8px;
+}
+
+.managedOptionsV3Control {
+  padding-inline-start: calc(var(--managed-option-depth, 0) * 14px);
+}
+
+.managedOptionsV3Control[hidden] {
+  display: none !important;
+}
+
+.managedOptionsV3Control[aria-disabled="true"] {
+  opacity: 0.55;
+}
+
+.managedOptionsScalar {
+  background: var(--managed-options-input-background, var(--input-background, transparent));
+  border: 1px solid var(--managed-options-border, var(--separator-color, currentColor));
+  border-radius: var(--managed-options-input-radius, var(--border-radius-input, 6px));
+  box-sizing: border-box;
+  color: inherit;
+  max-width: 132px;
+  padding: 5px 8px;
+}
+
+.managedOptionsColor {
+  background: transparent;
+  border: 0;
+  height: 28px;
+  padding: 0;
+  width: 38px;
+}
+
+.managedOptionsRuntimeStatus {
+  color: var(--managed-options-error-color, var(--error-color, currentColor));
+  font-size: var(--managed-options-font-size, 11px);
+  margin: 6px 15px;
+  min-height: 1em;
+}
+
+#mainScreen .managedOptionsV3Group .managedOptionsGroupBody {
+  background: var(--managed-options-group-background, var(--elements-underlay-background, var(--color-5, transparent)));
+  border-radius: var(--managed-options-group-radius, var(--border-radius-sections, var(--border-radius-default, 8px)));
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+#mainScreen .managedOptionsV3Control .managedOptionsControlLabel {
+  border-bottom: 1px solid var(--managed-options-border, var(--separator-color, var(--color-10, transparent)));
+  box-sizing: border-box;
+  padding: 10px 15px;
+}
+
+#mainScreen .managedOptionsV3Control:last-child .managedOptionsControlLabel {
+  border-bottom: 0;
+}

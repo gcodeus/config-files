@@ -1,0 +1,29 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.foundations {
+  :where([class^="ut-"], [class*=" ut-"]),
+  :where([class^="ut-"], [class*=" ut-"])::before,
+  :where([class^="ut-"], [class*=" ut-"])::after {
+    box-sizing: border-box;
+  }
+
+  :where(.ut-button, .ut-icon-button, .ut-input, .ut-select) {
+    font: inherit;
+  }
+}
+
+/* A product surface injected into a third-party page must not inherit that
+   page's unlayered element resets. Roll those declarations back to the shared
+   design-system layers instead of copying component rules into content code. */
+[data-ut-environment="host-page"],
+[data-ut-environment="host-page"] *,
+[data-ut-environment="host-page"] *::before,
+[data-ut-environment="host-page"] *::after {
+  all: revert-layer;
+}

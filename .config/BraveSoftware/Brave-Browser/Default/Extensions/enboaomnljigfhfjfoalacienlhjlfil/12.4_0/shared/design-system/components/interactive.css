@@ -1,0 +1,31 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.components {
+  .ut-interactive {
+    cursor: pointer;
+    transition:
+      background-color var(--ut-motion-duration-fast) ease,
+      color var(--ut-motion-duration-fast) ease,
+      transform var(--ut-motion-duration-fast) var(--ut-motion-easing-standard);
+  }
+
+  .ut-interactive:active {
+    transform: none;
+  }
+
+  .ut-interactive:focus-visible {
+    outline: none;
+  }
+
+  .ut-interactive:is([aria-disabled="true"], :disabled) {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+  }
+}

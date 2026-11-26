@@ -1,0 +1,161 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.components {
+  .ut-select-wrap {
+    position: relative;
+    min-width: 0;
+    color: var(--ut-color-text-secondary);
+  }
+
+  .ut-select-wrap::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    inset-inline-end: var(--ut-space-4);
+    width: 7px;
+    height: 7px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: translateY(-70%) rotate(45deg);
+    pointer-events: none;
+  }
+
+  .ut-select {
+    width: 100%;
+    min-height: var(--ut-control-height-lg);
+    padding: 0 calc(var(--ut-space-8) + var(--ut-space-1)) 0 var(--ut-space-4);
+    border: 1px solid var(--ut-color-border-control, var(--ut-color-border-subtle));
+    border-radius: var(--ut-radius-lg);
+    appearance: none;
+    background: var(--ut-color-background-muted);
+    color: var(--ut-color-text-primary);
+    font-size: var(--ut-font-size-md);
+    cursor: pointer;
+    transition:
+      border-color var(--ut-motion-duration-fast) ease,
+      background-color var(--ut-motion-duration-fast) ease;
+  }
+
+  .ut-select:focus-visible {
+    border-color: var(--ut-color-border-control, var(--ut-color-border-subtle));
+    background: var(--ut-color-background-surface);
+    outline: none;
+  }
+
+  .ut-select:disabled {
+    color: var(--ut-color-text-disabled);
+    cursor: not-allowed;
+    opacity: 0.72;
+  }
+
+  .ut-select-wrap:has(.ut-select[data-variant="compact"])::after {
+    inset-inline-end: 2px;
+    width: 6px;
+    height: 6px;
+  }
+
+  .ut-select[data-variant="compact"] {
+    width: auto;
+    min-width: 0;
+    min-height: 0;
+    max-width: 100%;
+    padding: 0 var(--ut-space-5) 0 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-align: end;
+    text-align-last: end;
+    text-overflow: ellipsis;
+  }
+
+  [dir="rtl"] .ut-select[data-variant="compact"] {
+    padding: 0 0 0 var(--ut-space-5);
+  }
+
+  /* Interactive rows render their value and chevron as ordinary siblings.
+     The native select remains a transparent full-row hit target. */
+  .ut-select-row {
+    position: relative;
+  }
+
+  .ut-select-row .ut-select-wrap--row {
+    position: static;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--ut-space-2);
+  }
+
+  .ut-select-row .ut-select-wrap--row::after {
+    content: none;
+  }
+
+  .ut-select-row .ut-select-value {
+    min-width: 0;
+    overflow: hidden;
+    color: inherit;
+    font: inherit;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    pointer-events: none;
+  }
+
+  .ut-select-row .ut-select-chevron {
+    flex: 0 0 auto;
+    pointer-events: none;
+  }
+
+  .ut-select-row .ut-select-chevron:not(i) {
+    width: 6px;
+    height: 6px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: translateY(-25%) rotate(45deg);
+  }
+
+  .ut-select-row .ut-select-wrap--row > select {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: inherit;
+    background: transparent;
+    box-sizing: border-box;
+    opacity: 0;
+  }
+}
+
+/* Row values must not inherit screen-specific label typography. Time controls
+   retain their tabular, emphasized value variant. */
+@layer ut.surfaces {
+  .ut-select-row:not(.ut-time-range-field) .ut-select-value {
+    font: var(--ut-inline-select-font);
+    color: var(--ut-color-text-secondary);
+  }
+  .ut-select-row:not(.ut-time-range-field) .ut-select-wrap--row {
+    gap: 8px;
+    min-width: 0;
+  }
+  .ut-select-row .ut-select-wrap--row > select {
+    cursor: pointer;
+  }
+  .ut-select-row:not(.ut-time-range-field):has(select:disabled) :is(.ut-select-value, .ut-select-chevron) {
+    color: var(--ut-color-text-disabled);
+  }
+  .ut-select-row .ut-select-wrap--row > select:disabled {
+    opacity: 0;
+    cursor: not-allowed;
+  }
+}

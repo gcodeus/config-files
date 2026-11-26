@@ -1,0 +1,52 @@
+[[plugin.deps]]
+use = "TKperson/yazip"
+rev = "2aca650"
+hash = "7c2adf394b5d2e1d984a7293148ea3c5"
+
+[[plugin.deps]]
+use = "CColombus/bat"
+rev = "f45ad7d"
+hash = "15328554de94d674330a6d164ed2085d"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:toggle-pane"
+rev = "e0bbd20"
+hash = "5b2fbef7d1513ce38ff72623a071a5e"
+
+[[plugin.deps]]
+use = "lpnh/fr"
+rev = "aa88cd4"
+hash = "8b0e87c3176e0d44f79a8656f79f0fa"
+
+[[plugin.deps]]
+use = "Rolv-Apneseth/starship"
+rev = "ea92cf4"
+hash = "9776f378459072b6c2875eae5addc49d"
+
+[[plugin.deps]]
+use = "ndtoan96/ouch"
+rev = "596b666"
+hash = "c2f4f4aca257dcceafa9e3b828dbf1c9"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:chmod"
+rev = "c0529fc"
+hash = "87472b05a8c420100f6a2b9cde1e7746"
+
+[[plugin.deps]]
+use = "tr1v3r/epub-preview"
+rev = "a85920b"
+hash = "586c5c8c13a6cb89cd66713f65ec7c31"
+
+[[plugin.deps]]
+use = "AnirudhG07/plugins-yazi:copy-file-contents"
+rev = "3f4f1a3"
+hash = "421263a8558fbd2fdb07a75f074cc6e3"
+
+[[plugin.deps]]
+use = "skylightlim/omniconvert"
+rev = "98f2555"
+hash = "fddcd13831c734521e22e6c83214b6f6"
+
+[flavor]
+deps = []

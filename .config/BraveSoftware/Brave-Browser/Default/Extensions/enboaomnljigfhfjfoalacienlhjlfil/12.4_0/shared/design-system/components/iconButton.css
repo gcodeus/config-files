@@ -1,0 +1,167 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.components {
+  .ut-icon-button {
+    --ut-icon-button-size: var(--ut-icon-control-md);
+    --ut-icon-button-radius: var(--ut-radius-md);
+    --ut-icon-button-background: transparent;
+    --ut-icon-button-background-hover: var(--ut-color-background-hover);
+    --ut-icon-button-color: var(--ut-color-text-secondary);
+
+    width: var(--ut-icon-button-size);
+    height: var(--ut-icon-button-size);
+    display: inline-grid;
+    flex: 0 0 var(--ut-icon-button-size);
+    place-items: center;
+    padding: 0;
+    border: 1px solid transparent;
+    border-radius: var(--ut-icon-button-radius);
+    appearance: none;
+    background: var(--ut-icon-button-background);
+    color: var(--ut-icon-button-color);
+    cursor: pointer;
+    touch-action: manipulation;
+    transition:
+      color var(--ut-motion-duration-fast) ease,
+      background-color var(--ut-motion-duration-fast) ease,
+      border-color var(--ut-motion-duration-fast) ease,
+      transform var(--ut-motion-duration-fast) var(--ut-motion-easing-standard);
+  }
+
+  .ut-icon-button[data-size="sm"] {
+    --ut-icon-button-size: var(--ut-icon-control-sm);
+    --ut-icon-button-radius: var(--ut-radius-sm);
+  }
+
+  .ut-icon-button[data-size="lg"] {
+    --ut-icon-button-size: var(--ut-icon-control-lg);
+    --ut-icon-button-radius: var(--ut-radius-lg);
+  }
+
+  .ut-icon-button[data-variant="surface"] {
+    --ut-icon-button-background: var(--ut-color-background-muted);
+    border-color: var(--ut-color-border-control, var(--ut-color-border-subtle));
+  }
+
+  .ut-icon-button[data-variant="strong"] {
+    --ut-icon-button-background: var(--ut-color-background-raised);
+    --ut-icon-button-color: var(--ut-color-text-primary);
+    border-color: var(--ut-color-border-strong);
+  }
+
+  .ut-icon-button[data-purpose="back"] {
+    --ut-icon-button-size: 32px;
+    --ut-icon-button-radius: var(--ut-radius-full);
+    --ut-icon-button-background: var(--ut-color-glass-background);
+    --ut-icon-button-background-hover: var(--ut-color-glass-background);
+    --ut-icon-button-color: var(--ut-color-text-primary);
+    border-color: transparent;
+    box-shadow: var(--ut-shadow-glass);
+  }
+
+  .ut-icon-button[data-tone="danger"] {
+    --ut-icon-button-color: var(--ut-color-action-danger);
+    --ut-icon-button-background-hover: var(--ut-color-action-danger-subtle);
+  }
+
+  .ut-icon-button__icon,
+  .ut-icon-button__icon svg,
+  .ut-icon-button > svg {
+    width: 1em;
+    height: 1em;
+    display: block;
+    pointer-events: none;
+  }
+
+  .ut-icon-button svg path {
+    fill: currentColor;
+  }
+
+  .ut-icon-button[data-purpose="close"] > svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .ut-icon-button:not(:disabled):not([aria-disabled="true"]):hover {
+      background: var(--ut-icon-button-background-hover);
+      color: var(--ut-color-text-primary);
+      transform: none;
+    }
+
+    .ut-icon-button[data-purpose="settings"]:not(:disabled):not(
+        [aria-disabled="true"]
+      ):hover {
+      transform: none;
+    }
+
+    .ut-icon-button[data-purpose="back"]:not(:disabled):not(
+        [aria-disabled="true"]
+      ):hover {
+      transform: none;
+    }
+  }
+
+  .ut-icon-button:not(:disabled):not([aria-disabled="true"]):active {
+    background: var(--ut-color-background-pressed);
+    color: var(--ut-color-text-primary);
+    transform: none;
+  }
+
+  .ut-icon-button:focus-visible {
+    outline: none;
+  }
+
+  .ut-icon-button[data-purpose="close"] {
+    border: 0;
+    box-shadow: none;
+  }
+
+  /* Quiet icon actions keep a touch target without a permanent surface. */
+  .ut-icon-button:is([data-appearance="quiet"], [data-purpose="close"]) {
+    --ut-icon-button-size: 40px;
+    --ut-icon-button-radius: 10px;
+    --ut-icon-button-background: transparent;
+    --ut-icon-button-background-hover: var(--ut-form-control-hover-background);
+    --ut-icon-button-color: var(--ut-color-text-secondary);
+    font-size: 18px;
+    transition: background-color var(--ut-motion-duration-fast) ease,
+      color var(--ut-motion-duration-fast) ease;
+  }
+
+  .ut-icon-button:is([data-appearance="quiet"], [data-purpose="close"]):not(:disabled):not([aria-disabled="true"]):active {
+    background: var(--ut-form-control-pressed-background);
+    transform: none;
+  }
+
+  .ut-icon-button:is([data-appearance="quiet"], [data-purpose="close"]):focus-visible {
+    background: transparent;
+    color: var(--ut-icon-button-color);
+    outline: 2px solid var(--ut-color-focus-ring);
+    outline-offset: 2px;
+  }
+
+  /* Same Font Awesome Free geometry as the navigation drawer; no font dependency. */
+  .ut-close-icon {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    flex: 0 0 18px;
+    background-color: currentColor;
+    mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20384%20512%22%3E%3Cpath%20d%3D%22M342.6%20150.6c12.5-12.5%2012.5-32.8%200-45.3s-32.8-12.5-45.3%200L192%20210.7%2086.6%20105.4c-12.5-12.5-32.8-12.5-45.3%200s-12.5%2032.8%200%2045.3L146.7%20256%2041.4%20361.4c-12.5%2012.5-12.5%2032.8%200%2045.3s32.8%2012.5%2045.3%200L192%20301.3%20297.4%20406.6c12.5%2012.5%2032.8%2012.5%2045.3%200s12.5-32.8%200-45.3L237.3%20256%20342.6%20150.6z%22%2F%3E%3C%2Fsvg%3E") center / contain no-repeat;
+    pointer-events: none;
+  }
+
+  .ut-icon-button:disabled,
+  .ut-icon-button[aria-disabled="true"] {
+    color: var(--ut-color-text-disabled);
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}

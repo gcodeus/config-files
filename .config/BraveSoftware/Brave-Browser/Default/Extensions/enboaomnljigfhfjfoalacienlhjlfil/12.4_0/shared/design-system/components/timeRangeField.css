@@ -1,0 +1,106 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.components {
+  .ut-time-range-field {
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    min-width: 120px;
+    min-height: 44px;
+    box-sizing: border-box;
+    padding: 0 16px;
+    border: 1px solid var(--ut-color-border-control);
+    border-radius: var(--ut-radius-compact-surface);
+    background: var(--ut-color-background-surface);
+    color: var(--ut-time-field-text);
+    box-shadow: none;
+    transition: background-color var(--ut-motion-duration-fast) ease,
+      border-color var(--ut-motion-duration-fast) ease;
+  }
+
+  .ut-time-range-field .ut-row__leading {
+    display: flex;
+    min-width: 0;
+    color: var(--ut-color-text-secondary);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 20px;
+  }
+
+  .ut-time-range-field .ut-row__leading span {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+
+  .ut-time-range-field .ut-row__trailing {
+    display: flex;
+    flex: 0 0 auto;
+  }
+
+  .ut-time-range-field .ut-select-wrap {
+    color: var(--ut-time-field-text);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 20px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .ut-time-range-field .ut-select-wrap::after,
+  .ut-time-range-field .ut-select-chevron {
+    color: var(--ut-color-text-secondary);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .ut-time-range-field:not(:has(select:disabled)):hover {
+      background: var(--ut-schedule-hover);
+      opacity: 1;
+    }
+  }
+
+  .ut-time-range-field:not(:has(select:disabled)):active {
+    background: var(--ut-schedule-pressed);
+    transform: none;
+    opacity: 1;
+  }
+
+  .ut-time-range-field:focus-within {
+    border-color: var(--ut-time-field-focus);
+  }
+
+  .ut-time-range-field:has(select[aria-invalid="true"]) {
+    border-color: var(--ut-time-field-error);
+    background: var(--ut-time-field-error-background);
+  }
+
+  .ut-time-range-field:has(select:disabled) {
+    background: var(--ut-schedule-disabled);
+    border-color: var(--ut-schedule-disabled-border);
+    cursor: not-allowed;
+    opacity: 1;
+    transform: none;
+  }
+
+  .ut-time-range-field:has(select:disabled) :is(.ut-row__leading, .ut-select-wrap, .ut-select-chevron),
+  .ut-time-range-field:has(select:disabled) .ut-select-wrap::after {
+    color: var(--ut-schedule-disabled-text);
+  }
+
+  .ut-time-range-field .ut-select[data-variant="compact"]:disabled {
+    opacity: 1;
+    color: var(--ut-schedule-disabled-text);
+  }
+
+  /* A full-row native select must remain invisible over the visible value. */
+  .ut-time-range-field.ut-select-row .ut-select-wrap--row > select:disabled {
+    opacity: 0;
+  }
+}

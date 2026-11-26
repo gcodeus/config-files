@@ -1,0 +1,28 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/*
+ * Shared composition root for every extension-owned iframe document.
+ */
+
+@layer ut.reset, ut.vendor, ut.tokens, ut.foundations, ut.components, ut.patterns, ut.surfaces, ut.compatibility;
+
+@import url("../../popup/css/reset.css") layer(ut.reset);
+@import url("../../popup/css/fa/fontawesome.css") layer(ut.vendor);
+@import url("../../popup/css/fa/solid.css") layer(ut.vendor);
+@import url("../../popup/css/fa/brands.css") layer(ut.vendor);
+@import url("../../popup/css/fa/regular.css") layer(ut.vendor);
+
+@import url("./index.css");
+
+/* Document defaults stay below components; no popup geometry or legacy resets. */
+@layer ut.foundations {
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui; color: var(--ut-color-text-primary); background: var(--ut-color-background-canvas); }
+  button, input, textarea, select { font: inherit; }
+}

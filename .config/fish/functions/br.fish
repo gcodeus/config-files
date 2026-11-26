@@ -1,0 +1,1 @@
+/home/kirill/.local/share/broot/launcher/fish/br.fish

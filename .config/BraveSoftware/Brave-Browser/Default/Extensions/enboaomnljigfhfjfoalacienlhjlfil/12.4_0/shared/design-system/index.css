@@ -1,0 +1,39 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.reset, ut.vendor, ut.tokens, ut.foundations, ut.components, ut.patterns, ut.surfaces, ut.compatibility;
+
+@import url("./tokens/primitives.css");
+@import url("./tokens/semantic.css");
+@import url("./foundations/base.css");
+@import url("./foundations/accessibility.css");
+@import url("./foundations/layout.css");
+@import url("./components/button.css");
+@import url("./components/iconButton.css");
+@import url("./components/headerNavigation.css");
+@import url("./components/field.css");
+@import url("./components/formLayout.css");
+@import url("./components/interactive.css");
+@import url("./components/select.css");
+@import url("./components/switch.css");
+@import url("./components/card.css");
+@import url("./components/surface.css");
+@import url("./components/radio.css");
+@import url("./components/segmentedControl.css");
+@import url("./components/actionCard.css");
+@import url("./components/tabs.css");
+@import url("./components/badge.css");
+@import url("./components/feedback.css");
+@import url("./components/overlay.css");
+@import url("./components/dialog.css");
+@import url("./patterns/stickyActions.css");
+@import url("./patterns/screen.css");
+
+@import url("./components/dependentSettingsGroup.css");
+
+@import url("./components/passwordField.css");

@@ -1,0 +1,322 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.tokens {
+  :where(:root[data-ut-design-system], [data-ut-surface]), [data-ut-theme] {
+    --ut-list-divider-inset: 16px;
+    --ut-settings-input-font-size: 15px;
+  }
+
+  @media (pointer: coarse) {
+    :where(:root[data-ut-design-system], [data-ut-surface]), [data-ut-theme] {
+      /* Keep editable settings legible without WebKit's focus enlargement. */
+      --ut-settings-input-font-size: 16px;
+    }
+  }
+
+  :where(:root[data-ut-design-system], [data-ut-surface]),
+  :where(:root[data-ut-design-system], [data-ut-surface])[data-theme="dark"],
+  [data-ut-theme="dark"] {
+    color-scheme: dark;
+    --ut-color-background-canvas: var(--ut-color-slate-900);
+    --ut-color-background-surface: #151a24;
+    --ut-color-background-raised: #1b2234;
+    --ut-color-background-muted: #ffffff0a;
+    --ut-color-background-hover: #ffffff0d;
+    --ut-color-background-pressed: #ffffff14;
+    --ut-color-text-primary: #ffffff;
+    --ut-color-text-secondary: #b9b9bd;
+    --ut-color-text-tertiary: #a4a4aa;
+    --ut-color-text-disabled: #a4a4aa;
+    --ut-color-border-subtle: #ffffff14;
+    --ut-color-border-strong: #ffffff29;
+    --ut-color-focus-ring: var(--ut-color-blue-300);
+    --ut-color-action-primary: var(--ut-color-blue-600);
+    --ut-color-action-primary-hover: var(--ut-color-blue-700);
+    --ut-color-action-primary-foreground: var(--ut-color-white);
+    --ut-color-action-danger: var(--ut-color-red-500);
+    --ut-color-action-danger-hover: var(--ut-color-red-400);
+    --ut-color-action-danger-subtle: #ef6a5e1f;
+    --ut-color-action-danger-foreground: var(--ut-color-white);
+    --ut-color-success: var(--ut-color-green-500);
+    --ut-color-success-hover: #299447;
+    --ut-background-success: linear-gradient(180deg, #22c55e 0%, #16a34a 100%);
+    --ut-shadow-success: 0 0 8px #22c55e40;
+    --ut-color-warning: var(--ut-color-amber-500);
+    --ut-color-feedback-error: var(--ut-color-action-danger);
+    --ut-color-feedback-success: var(--ut-color-success);
+    --ut-color-feedback-warning: var(--ut-color-warning);
+    --ut-divider-gradient: linear-gradient(
+      90deg,
+      transparent,
+      #94a3b82e,
+      transparent
+    );
+    --ut-background-extension:
+      radial-gradient(600px at 80% -15%, #94a3b81a, transparent),
+      linear-gradient(#1a202e, #0a101b);
+    --ut-color-navigation-selected-background: linear-gradient(
+      var(--ut-color-white),
+      var(--ut-color-slate-200)
+    );
+    --ut-color-navigation-selected-foreground: var(--ut-color-black);
+    --ut-color-overlay: #03070f9e;
+    --ut-shadow-control: var(--ut-effect-primary-shadow);
+    --ut-shadow-control-hover: var(--ut-effect-primary-shadow-hover);
+    --ut-shadow-raised: 0 18px 50px #00000057;
+    --ut-shadow-overlay: 0 26px 80px #0000007a;
+    --ut-action-primary-gradient: var(--ut-effect-primary-gradient);
+    --ut-action-primary-gradient-hover: var(
+      --ut-effect-primary-gradient-hover
+    );
+    --ut-action-primary-border: var(--ut-effect-primary-border);
+    --ut-color-glass-background: #ffffff0a;
+    --ut-color-glass-background-active: #ffffff0d;
+    --ut-shadow-glass: inset 0 1px 0 #ffffff0a;
+    --ut-shadow-glass-active: inset 0 1px 0 #ffffff0d;
+    --ut-color-switch-track-off-start: #3a4152;
+    --ut-color-switch-track-off-end: #2a3140;
+    --ut-color-switch-thumb-start: #f9fafb;
+    --ut-color-switch-thumb-end: #e5e7eb;
+    --ut-color-switch-track-on-start: #22c55e;
+    --ut-color-switch-track-on-end: #16a34a;
+    --ut-shadow-switch-track-off: inset 0 1px 2px #00000066;
+    --ut-shadow-switch-track-on: 0 0 8px #22c55e40;
+    --ut-shadow-switch-thumb:
+      0 2px 4px #00000040,
+      inset 0 1px 0 #ffffff99;
+    --ut-color-control-disabled-background: #3c3d41;
+    --ut-color-control-disabled-foreground: #a4a4aa;
+    --ut-color-danger-action-background: #ff5a5a1a;
+    --ut-color-danger-action-background-hover: #ff5a5a29;
+    --ut-color-danger-action-foreground: #ff8b80;
+    --ut-color-danger-action-foreground-hover: #ffa095;
+    --ut-color-neutral-action-background: #ffffff0b;
+    --ut-color-neutral-action-background-hover: #ffffff14;
+    --ut-color-neutral-action-foreground: #a2baebeb;
+    --ut-color-neutral-action-foreground-hover: #bacef5;
+    --ut-color-subscreen-title: #ffffffe6;
+    --ut-color-subscreen-description: #ffffff8c;
+    --ut-color-header-navigation-icon: #ffffff;
+    --ut-color-header-navigation-hover: color(srgb 0.1783 0.2298 0.31);
+    --ut-color-header-action: #a4a4aa;
+    --ut-color-header-action-active-background: #ffffff14;
+    --ut-color-header-action-active: #ffffff;
+    --ut-color-tooltip-border: #ffffff24;
+    --ut-shadow-tooltip: 0 6px 18px #0000005c;
+    --ut-color-segment-background: #202837;
+    --ut-color-segment-border: #ffffff0a;
+    --ut-color-segment-foreground: #8993a4;
+    --ut-color-segment-background-hover: #252e3e;
+    --ut-color-segment-border-hover: #7da3dc17;
+    --ut-color-segment-foreground-hover: #b8c1cf;
+    --ut-color-segment-selected-background: #2b3545;
+    --ut-color-segment-selected-border: #7da3dc47;
+    --ut-color-segment-selected-foreground: var(--ut-color-ice-300);
+    --ut-shadow-segment-selected: inset 0 0 12px #6491dc0a;
+    --ut-background-segment-selected:
+      linear-gradient(180deg, #8cafeb0d 0%, #8cafeb04 100%),
+      var(--ut-color-segment-selected-background);
+    --ut-color-screen-info-background: #1d1d20;
+    --ut-shadow-screen-info: 0 4px 12px #1d1d20;
+    --ut-color-panel-border: #ffffff1a;
+    --ut-shadow-drawer: 18px 0 48px #00000061;
+    --ut-shadow-drawer-rtl: -18px 0 48px #00000061;
+    --ut-color-overlay-drawer: #05091094;
+    --ut-color-list-row-hover: #8d93a10a;
+    --ut-color-list-row-selected: #8d93a114;
+    --ut-color-feature-highlight-background: #8d93a10d;
+    --ut-shadow-feature-highlight: 0 0 0 1px #8d93a133;
+    --ut-color-accent-subtle-border: #5c7eca3d;
+    --ut-color-accent-subtle-background: #5c7eca1f;
+    --ut-color-action-primary-subtle: #1e64cf38;
+    --ut-color-premium-foreground-muted: #ffffffad;
+    --ut-color-premium-foreground-secondary: #ffffffc2;
+    --ut-color-premium-foreground-strong: #ffffffe6;
+    --ut-color-premium-glass-border: #ffffff2e;
+    --ut-color-premium-glass-background: #ffffff1f;
+    --ut-shadow-premium-glass: inset 0 1px 0 #ffffff1f;
+  }
+
+  :where(:root[data-ut-design-system], [data-ut-surface])[data-theme="light"],
+  [data-ut-theme="light"] {
+    color-scheme: light;
+    --ut-color-background-canvas: #f0f2f8;
+    --ut-color-background-surface: #f0f2f8;
+    --ut-color-background-raised: var(--ut-color-white);
+    --ut-color-background-muted: #0000001f;
+    --ut-color-background-hover: #ffffff9e;
+    --ut-color-background-pressed: #00000024;
+    --ut-color-text-primary: #000000;
+    --ut-color-text-secondary: #6f6f79;
+    --ut-color-text-tertiary: #878790;
+    --ut-color-text-disabled: #878790;
+    --ut-color-border-subtle: #17245f12;
+    --ut-color-border-strong: #17245f24;
+    --ut-color-focus-ring: var(--ut-color-blue-600);
+    --ut-color-action-danger: var(--ut-color-red-600);
+    --ut-color-action-danger-hover: var(--ut-color-red-500);
+    --ut-color-action-danger-subtle: #de46391f;
+    --ut-color-success-hover: #2a963f;
+    --ut-divider-gradient: linear-gradient(
+      90deg,
+      transparent,
+      #64748b24,
+      transparent
+    );
+    --ut-background-extension:
+      radial-gradient(700px at 80% -20%, #94a3b81f, transparent),
+      linear-gradient(#ffffff, #f3f6fa 45%, #e4eaf2);
+    --ut-color-navigation-selected-background: linear-gradient(
+      var(--ut-color-slate-700),
+      var(--ut-color-blue-800)
+    );
+    --ut-color-navigation-selected-foreground: var(--ut-color-white);
+    --ut-color-overlay: #03070f7a;
+    --ut-shadow-raised: 0 18px 50px #17245f24;
+    --ut-shadow-overlay: 0 26px 80px #17245f38;
+    --ut-color-glass-background: #ffffff85;
+    --ut-color-glass-background-active: #ffffff9e;
+    --ut-shadow-glass:
+      inset 0 1px 0 #ffffffa6,
+      0 8px 24px #0f172a0f;
+    --ut-shadow-glass-active:
+      inset 0 1px 0 #ffffffb3,
+      0 10px 28px #0f172a12;
+    --ut-color-control-disabled-background: #4b5675;
+    --ut-color-control-disabled-foreground: #ffffffb3;
+    --ut-color-danger-action-background: #ff5a5a1a;
+    --ut-color-danger-action-background-hover: #ff5a5a29;
+    --ut-color-danger-action-foreground: #ff8b80;
+    --ut-color-danger-action-foreground-hover: #ffa095;
+    --ut-color-neutral-action-background: #00000017;
+    --ut-color-neutral-action-background-hover: #00000024;
+    --ut-color-neutral-action-foreground: #345eb2;
+    --ut-color-neutral-action-foreground-hover: #28488c;
+    --ut-color-subscreen-title: #1f2937;
+    --ut-color-subscreen-description: #6b7280;
+    --ut-color-header-navigation-icon: #000000;
+    --ut-color-header-navigation-hover: color(srgb 0.7013 0.7605 0.845);
+    --ut-color-header-action: #878790;
+    --ut-color-header-action-active-background: #00000024;
+    --ut-color-header-action-active: #000000;
+    --ut-color-tooltip-border: #ffffff29;
+    --ut-shadow-tooltip: 0 6px 18px #0f172a3d;
+    --ut-color-segment-background: #e3e7ed;
+    --ut-color-segment-border: #37465e24;
+    --ut-color-segment-foreground: #687486;
+    --ut-color-segment-background-hover: #d9dfe7;
+    --ut-color-segment-border-hover: #3d577c38;
+    --ut-color-segment-foreground-hover: #374357;
+    --ut-color-segment-selected-background: #2b3545;
+    --ut-color-segment-selected-border: #7da3dc47;
+    --ut-color-segment-selected-foreground: var(--ut-color-ice-300);
+    --ut-shadow-segment-selected: inset 0 0 12px #6491dc0a;
+    --ut-background-segment-selected:
+      linear-gradient(180deg, #8cafeb0d 0%, #8cafeb04 100%),
+      var(--ut-color-segment-selected-background);
+    --ut-color-screen-info-background: #1d1d20;
+    --ut-shadow-screen-info: 0 4px 12px #1d1d20;
+    --ut-color-panel-border: #315b952e;
+    --ut-shadow-drawer: 18px 0 48px #00000061;
+    --ut-shadow-drawer-rtl: -18px 0 48px #00000061;
+    --ut-color-overlay-drawer: #05091094;
+    --ut-color-list-row-hover: #76869e0a;
+    --ut-color-list-row-selected: #76869e14;
+    --ut-color-feature-highlight-background: #76869e0d;
+    --ut-shadow-feature-highlight: 0 0 0 1px #76869e33;
+    --ut-color-accent-subtle-border: #5c7eca3d;
+    --ut-color-accent-subtle-background: #5c7eca1f;
+    --ut-color-action-primary-subtle: #1e64cf38;
+    --ut-color-premium-foreground-muted: #ffffffad;
+    --ut-color-premium-foreground-secondary: #ffffffc2;
+    --ut-color-premium-foreground-strong: #ffffffe6;
+    --ut-color-premium-glass-border: #ffffff2e;
+    --ut-color-premium-glass-background: #ffffff1f;
+    --ut-shadow-premium-glass: inset 0 1px 0 #ffffff1f;
+  }
+}
+
+@layer ut.tokens {
+  :where(:root, [data-ut-surface], [data-ut-theme]) {
+    --ut-badge-height: 20px;
+    --ut-badge-padding-x: 8px;
+    --ut-badge-radius: 999px;
+    --ut-badge-font-size: 12px;
+    --ut-badge-font-weight: 500;
+    --ut-badge-line-height: 16px;
+    --ut-badge-gap: 8px;
+    --ut-badge-recommended-bg: rgba(245,247,250,.05);
+    --ut-badge-recommended-text: #a5aebb;
+    --ut-badge-active-bg: rgba(245,247,250,.08);
+    --ut-badge-active-text: #b9c0cb;
+    --ut-badge-experimental-bg: rgba(245,247,250,.10);
+    --ut-badge-experimental-text: #d0d5dc;
+    --ut-badge-plus-bg: rgba(63,101,207,.18);
+    --ut-badge-plus-text: #afc6ff;
+  }
+  :where(:root, [data-ut-surface])[data-theme="light"], [data-ut-theme="light"] {
+    --ut-badge-recommended-bg: rgba(52,61,75,.035);
+    --ut-badge-recommended-text: #626975;
+    --ut-badge-active-bg: rgba(52,61,75,.05);
+    --ut-badge-active-text: #5f6773;
+    --ut-badge-experimental-bg: rgba(52,61,75,.07);
+    --ut-badge-experimental-text: #4f5663;
+    --ut-badge-plus-bg: rgba(63,101,207,.08);
+    --ut-badge-plus-text: #365bc2;
+  }
+}
+
+/* Button v1 palettes retain their opt-in selectors and cascade. */
+.ut-button[data-ut-button] {
+  --button-primary-bg: #3f65cf;
+  --button-primary-hover: #456cd6;
+  --button-primary-pressed: #365bc2;
+  --button-secondary-bg: rgba(52, 61, 75, .04);
+  --button-secondary-hover: rgba(52, 61, 75, .08);
+  --button-secondary-pressed: rgba(52, 61, 75, .12);
+  --button-secondary-border: rgba(52, 61, 75, .08);
+  --button-protective-bg: #343d4b;
+  --button-protective-hover: #3a4452;
+  --button-protective-pressed: #2d3541;
+  --button-destructive-bg: rgba(190, 36, 36, .07);
+  --button-destructive-hover: rgba(190, 36, 36, .12);
+  --button-destructive-pressed: rgba(190, 36, 36, .18);
+  --button-destructive-border: rgba(190, 36, 36, .12);
+  --button-destructive-text: #b42323;
+  --button-disabled-bg: #e4e7ec;
+  --button-disabled-border: #dce0e6;
+  --button-disabled-text: #737b87;
+}
+
+:is([data-theme="dark"], [data-ut-theme="dark"]) .ut-button[data-ut-button],
+html:is([dark], [yt-dark-theme]) [data-ut-surface="summary-trigger"] .ut-button[data-ut-button] {
+  --button-secondary-bg: rgba(255, 255, 255, .04);
+  --button-secondary-hover: rgba(255, 255, 255, .08);
+  --button-secondary-pressed: rgba(255, 255, 255, .12);
+  --button-secondary-border: rgba(255, 255, 255, .08);
+  --button-protective-bg: #404b5b;
+  --button-protective-hover: #4a5769;
+  --button-protective-pressed: #354050;
+  --button-destructive-bg: rgba(248, 113, 113, .08);
+  --button-destructive-hover: rgba(248, 113, 113, .14);
+  --button-destructive-pressed: rgba(248, 113, 113, .20);
+  --button-destructive-border: rgba(248, 113, 113, .16);
+  --button-destructive-text: #fca5a5;
+  --button-disabled-bg: #2a313b;
+  --button-disabled-border: #323b48;
+  --button-disabled-text: #8993a2;
+}
+
+.ut-button[data-ut-button][data-variant="primary"] {
+  --button-text: #fff;
+}
+
+.ut-button[data-ut-button][data-variant="protective"] {
+  --button-text: #f5f7fa;
+}

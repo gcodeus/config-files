@@ -1,0 +1,54 @@
+html[data-surface="app"], html[data-surface="app"] body {
+  width: 100%; max-width: none; height: auto; min-height: 100%; max-height: none;
+}
+html[data-surface="app"][data-device] body { width: 100%; max-width: none; height: auto; max-height: none; overflow: auto; }
+.layout--app { min-height: 100vh; --app-content-max-width: 960px; }
+.layout--app[data-content-width="wide"] { --app-content-max-width: 1120px; }
+.layout--app[data-content-width="reading"] { --app-content-max-width: 800px; }
+.layout--app > .outlet > .ut-screen { max-width: none; }
+.app-sidebar, .app-page-header { display: none; }
+@media (min-width: 900px) {
+  .layout--app { padding-block: 40px 48px; padding-inline: 300px 48px; box-sizing: border-box; }
+  .layout--app .app-sidebar {
+    display: flex; flex-direction: column; position: fixed; inset-block: 0; inset-inline-start: 0;
+    width: 252px; padding: 24px 16px; box-sizing: border-box; overflow-y: auto;
+    border-inline-end: 1px solid var(--ut-color-border-subtle);
+    background: var(--ut-color-background-canvas);
+  }
+  .app-brand img { width: 28px; height: 28px; }
+  .app-brand { color: var(--ut-color-text-primary); display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 700; padding: 10px 14px; margin-block-end: 14px; }
+  .app-sidebar .header-drawer-body { padding: 0; }
+  .app-sidebar .header-drawer-item { min-height: 48px; border-radius: var(--ut-radius-compact-surface); }
+  .app-sidebar .header-drawer-item-label { font-size: 15px; }
+  .app-sidebar .header-drawer-item[aria-current="page"] {
+    /* Canvas-context current surface stays opaque. Modifiers tint that base. */
+    --ut-navigation-background: var(--ut-color-background-surface);
+    --ut-navigation-hover-background: linear-gradient(var(--ut-interaction-quiet-hover), var(--ut-interaction-quiet-hover)), var(--ut-color-background-surface);
+    --ut-navigation-pressed-background: linear-gradient(var(--ut-interaction-quiet-pressed), var(--ut-interaction-quiet-pressed)), var(--ut-color-background-surface);
+  }
+  .layout--app .app-page-header { display: block; margin-block-end: 24px; }
+  .app-page-header p { margin: 8px 0 0; color: var(--ut-color-text-secondary); font-size: 16px; }
+  .app-page-header h1 { margin: 0; font-size: 32px; line-height: 1.2; }
+  .layout--app > .header, .layout--app > .outlet, .app-page-header { width: 100%; max-width: var(--app-content-max-width); }
+  .layout--app > .header { margin: 0 0 24px; }
+  .layout--app > .outlet { padding: 0; }
+  /* Only Focus and Summary retain controls below the desktop PageHeader. */
+  .layout--app > .header:has(.header-container[data-section="focus"]:not([data-route="mainScreen"])) { margin: 0; }
+  .layout--app .header-container > .ut-header-nav--menu, .layout--app .header-screen-title-slot { display: none; }
+  .layout--app .header-container { display: block; }
+  .layout--app .header-home-controls-slot { max-width: 640px; }
+  .layout--app .header-home-controls-slot > * { grid-template-columns: 270px minmax(0, 350px); }
+}
+@media (max-width: 899px) {
+  .layout--app { max-width: 640px; margin-inline: auto; }
+}
+
+@media (min-width: 900px) {
+  .layout--app .homeModeSelector { display: flex; gap: 16px; }
+  .layout--app .homeModeSelector > .environmentControl { flex: 0 1 270px; }
+  .layout--app .homeModeSelector > .optionCategorySelector { flex: 0 1 350px; }
+}
+
+
+/* The owner requested no focus outlines; keyboard navigation remains native. */
+.layout--app :focus { outline: none; }

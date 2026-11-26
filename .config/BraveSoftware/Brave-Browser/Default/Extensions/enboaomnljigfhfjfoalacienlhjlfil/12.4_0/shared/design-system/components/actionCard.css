@@ -1,0 +1,149 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.components {
+  .ut-action-card {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 16px;
+    border: 0;
+    border-radius: var(--ut-radius-xl);
+    background-color: var(--ut-color-glass-background);
+    box-shadow: var(--ut-shadow-glass);
+    color: var(--ut-color-text-primary);
+    text-decoration: none;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    cursor: pointer;
+    transition:
+      background-color 0.085s ease,
+      box-shadow 0.085s ease;
+  }
+
+  button.ut-action-card,
+  a.ut-action-card {
+    width: 100%;
+    font: inherit;
+    text-align: start;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .ut-action-card:not(:disabled):not([aria-disabled="true"]):hover {
+      background-color: var(--ut-color-glass-background-active);
+      box-shadow: var(--ut-shadow-glass-active);
+    }
+  }
+
+  button.ut-action-card:focus-visible,
+  a.ut-action-card:focus-visible {
+    outline: none;
+  }
+
+  .ut-action-card:not(:disabled):not([aria-disabled="true"]):active {
+    background-color: var(--ut-color-glass-background-active);
+  }
+
+  .ut-action-card:is([aria-current="page"], [aria-selected="true"], [aria-checked="true"]) {
+    background-color: var(--ut-color-glass-background-active);
+  }
+
+  .ut-action-card:is(:disabled, [aria-disabled="true"]) {
+    cursor: not-allowed;
+    opacity: 0.55;
+    transform: none;
+  }
+
+  .ut-action-card__leading {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .ut-action-card__content {
+    min-width: 0;
+    display: grid;
+    gap: var(--ut-space-1);
+  }
+
+  .ut-action-card__title-row {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px var(--ut-badge-gap, 8px);
+  }
+
+  .ut-action-card__title {
+    min-width: 0;
+    margin: 0;
+    color: var(--ut-color-text-primary);
+    font-size: var(--ut-font-size-lg);
+    font-weight: var(--ut-font-weight-regular);
+    line-height: var(--ut-line-height-medium);
+  }
+
+  .ut-action-card__description {
+    min-width: 0;
+    margin: 0;
+    color: var(--ut-color-subscreen-description);
+    font-size: var(--ut-font-size-sm-plus);
+    line-height: var(--ut-line-height-control);
+    overflow-wrap: anywhere;
+  }
+
+  .ut-action-card__trailing {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: var(--ut-space-2);
+    color: var(--ut-color-text-secondary);
+  }
+
+  .ut-action-card__platforms {
+    display: flex;
+    gap: 12px;
+  }
+
+  .ut-action-card__platform {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--ut-color-subscreen-description);
+    font-size: var(--ut-font-size-sm-plus);
+  }
+
+  .ut-action-card__chevron {
+    transition: transform var(--ut-motion-duration-standard) var(--ut-motion-easing-standard);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .ut-action-card:hover .ut-action-card__chevron {
+      transform: translateX(2px);
+    }
+
+    [dir="rtl"] .ut-action-card:hover .ut-action-card__chevron {
+      transform: translateX(-2px) rotate(180deg);
+    }
+  }
+
+  html[data-browser="safari"] .ut-action-card {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}
+
+/* Feature entitlement markers share one live visibility policy. Keep this
+ * outside layers so legacy option-row display rules cannot reveal a lock. */
+html[data-plus-state="active"] :is(.ut-action-card__badge, .optionPlusLock),
+html[data-browser="safari"]:not([data-local-access="free"]) :is(.ut-action-card__badge, .optionPlusLock) {
+  display: none;
+}

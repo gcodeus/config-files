@@ -1,0 +1,24 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/* Screen-specific composition only; shared forms own surfaces and spacing. */
+#contentFilterScreen .filterAddWrapper { margin: 0; }
+#contentFilterScreen .filterAddWrapper > input { flex: 1; min-width: 0; }
+#contentFilterScreen #contentFilterFieldAddButton { flex-shrink: 0; }
+#contentFilterScreen .textAreaWrapper { position: relative; }
+#contentFilterScreen .filterRulesWrapper { height: var(--ut-textarea-min-height); }
+#contentFilterScreen .contentFilterBulkAdd {
+  position: absolute; right: var(--ut-space-3); top: var(--ut-space-3); max-width: calc(100% - 2 * var(--ut-space-3));
+}
+#contentFilterScreen .contentFilterLimitStatus {
+  display: flex; align-items: center; flex-wrap: wrap; gap: var(--ut-space-2);
+  color: var(--ut-color-text-secondary); font-size: var(--ut-font-size-sm-plus); line-height: 1.35;
+}
+#contentFilterScreen .contentFilterLimitCta { font-weight: 650; }
+#contentFilterScreen [hidden] { display: none; }
+#contentFilterScreen .contentFilterRulesField:not(:has(> :not([hidden]))) { display: none; }

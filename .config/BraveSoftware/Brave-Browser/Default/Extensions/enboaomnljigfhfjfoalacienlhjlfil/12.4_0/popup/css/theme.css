@@ -1,0 +1,86 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/* Popup-only composition around shared design-system primitives. */
+.ut-form-section .ut-section-header:not(:has(.ut-section-title[data-emphasis="strong"])) {
+  padding: 0px 15px;
+}
+
+.ut-screen__actions .ut-screen__actions-active {
+  display: none;
+}
+
+.ut-screen__actions[data-state="active"] .ut-screen__actions-active {
+  display: flex;
+}
+
+.ut-screen__actions[data-state="active"] .ut-screen__actions-inactive {
+  display: none;
+}
+
+.tabMenuGradient {
+  background-image: var(--ut-color-navigation-selected-background);
+}
+
+/* ── Countdown dots ── */
+
+#countdown-indicator {
+  margin-bottom: 32px;
+}
+
+.dots-container {
+  display: flex;
+  gap: 8px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background-color: var(--ut-color-slate-700);
+  border-radius: var(--ut-radius-full);
+}
+
+/* ── Countdown timer ── */
+
+#countdown-timer {
+  position: relative;
+  display: inline-flex;
+}
+
+.countdown-svg {
+  width: 3rem;
+  height: 3rem;
+  opacity: 0.3;
+  transition: opacity 300ms;
+}
+
+
+.countdown-track {
+  stroke: var(--ut-color-slate-600);
+}
+
+.countdown-ring {
+  stroke: var(--ut-color-slate-300);
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: rotate(-90deg);
+}
+
+.countdown-text-wrapper {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#countdown-text {
+  font-size: var(--ut-font-size-sm);
+  font-weight: 500;
+  color: var(--ut-color-slate-600);
+}

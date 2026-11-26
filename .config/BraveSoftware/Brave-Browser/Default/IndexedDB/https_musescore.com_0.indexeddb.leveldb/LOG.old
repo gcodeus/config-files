@@ -1,0 +1,7 @@
+2026/11/17-21:38:04.206 ae1 Reusing MANIFEST /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_musescore.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/17-21:38:04.206 ae1 Recovering log #3
+2026/11/17-21:38:04.213 ae1 Reusing old log /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_musescore.com_0.indexeddb.leveldb/000003.log 
+2026/11/17-21:38:45.259 ae4 Level-0 table #5: started
+2026/11/17-21:38:45.264 ae4 Level-0 table #5: 365039 bytes OK
+2026/11/17-21:38:45.266 ae4 Delete type=0 #3
+2026/11/17-21:38:45.267 ae4 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

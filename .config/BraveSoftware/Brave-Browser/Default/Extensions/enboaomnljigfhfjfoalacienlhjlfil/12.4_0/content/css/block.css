@@ -1,0 +1,90 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/* Styles For Context Buttons on Desktop */
+
+.untrapContextMenuButtonWrapper {
+  min-height: 36px;
+  padding: 0 12px 0 16px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  color: var(--tffc2fd3a644f6275);
+}
+
+.untrapContextMenuButtonWrapper:hover {
+  background-color: var(--t7f4f2c6d54836ce0);
+}
+
+.untrapContextMenuButtonWrapper .formattedString {
+  color: var(--tffc2fd3a644f6275);
+  white-space: nowrap;
+  margin-right: 24px;
+  flex: 1;
+  flex-basis: 1e-9px;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 1.4rem;
+  line-height: 2rem;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+}
+
+.untrapContextMenuButtonWrapper .formattedIcon {
+  margin-right: 16px;
+  width: 24px;
+  height: 24px;
+  fill: currentcolor;
+}
+
+.ytb-dropdown-container {
+  max-width: 100% !important;
+  max-height: 100% !important;
+}
+
+/* Styles For Context Buttons on Mobile */
+
+/* Center Type */
+#menu > .menu-content .untrapContextMenuButtonWrapper {
+  padding: 0;
+  min-height: inherit;
+}
+
+#menu > .menu-content .untrapContextMenuButtonWrapper .formattedIcon {
+  display: none !important;
+}
+
+#menu > .menu-content .untrapContextMenuButtonWrapper .formattedString {
+  padding: 9px 12px;
+  font-size: 1.6rem !important;
+  margin-right: 0px;
+}
+
+/* Bottom Type */
+
+bottom-sheet-layout
+  .bottom-sheet-media-menu-item
+  .untrapContextMenuButtonWrapper {
+  min-height: 48px;
+  padding-left: 0px;
+}
+
+bottom-sheet-layout
+  .bottom-sheet-media-menu-item
+  .untrapContextMenuButtonWrapper
+  .formattedIcon {
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+bottom-sheet-layout
+  .bottom-sheet-media-menu-item
+  .untrapContextMenuButtonWrapper
+  .formattedString {
+  font-size: 1.6rem;
+}

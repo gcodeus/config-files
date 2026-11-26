@@ -1,0 +1,187 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/* Settings groups reuse the compact Surface/row language without changing bindings. */
+@layer ut.surfaces {
+  .ut-panel,
+  .ut-settings-list {
+    box-sizing: border-box;
+    border: 1px solid var(--ut-color-border-subtle);
+    border-radius: var(--ut-radius-card);
+    background: var(--ut-color-background-surface);
+    box-shadow: none;
+    overflow: hidden;
+  }
+  .ut-panel { padding: 16px; color: var(--ut-color-text-primary); }
+  .ut-settings-list .ut-control-label {
+    box-sizing: border-box;
+    min-height: 52px;
+    padding: 12px 16px;
+    gap: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+  }
+  .ut-settings-list .ut-option-row__label {
+    min-width: 0;
+    flex: 1;
+    overflow-wrap: anywhere;
+    font-size: 14px;
+    line-height: 20px;
+    text-transform: none;
+  }
+  .ut-settings-list .ut-switch { flex-shrink: 0; }
+  .ut-settings-list .ut-option-row { border-radius: 0; transform: none; }
+  .ut-settings-list .ut-option-row:where(:not(:disabled, [aria-disabled="true"], [aria-busy="true"], :has(:is(input, select, textarea):disabled))):active { background: var(--ut-interaction-quiet-pressed); transform: none; }
+  @media (hover: hover) and (pointer: fine) {
+    .ut-settings-list .ut-option-row:where(:not(:disabled, [aria-disabled="true"], [aria-busy="true"], :has(:is(input, select, textarea):disabled))):where(:not(:active)):hover { background: var(--ut-interaction-quiet-hover); }
+  }
+  .ut-settings-list .ut-option-row:has(:focus-visible) {
+    outline: 2px solid var(--ut-color-focus-ring);
+    outline-offset: -2px;
+  }
+}
+
+@layer ut.surfaces {
+  .settingsGroup .ut-settings-list .ut-option-row .ut-control-label::after {
+    inset-inline: var(--ut-list-divider-inset);
+    background: var(--ut-color-divider-subtle);
+  }
+  .ut-settings-list .ut-select-wrap { flex: 0 1 auto; min-width: 0; max-width: 50%; }
+  .ut-settings-list .ut-select { max-width: 100%; }
+}
+
+@layer ut.surfaces {
+  .ut-form-surface.ut-settings-list { border-radius: var(--ut-radius-card); }
+  .ut-settings-list > .ut-menu-list__item,
+  .ut-settings-list > .ut-form-row {
+    min-height: 52px;
+    box-sizing: border-box;
+    border-radius: 0;
+  }
+  .ut-settings-list > .ut-menu-list__item { padding: 12px 16px; gap: 12px; }
+  .ut-settings-list .ut-menu-list__item :is(i, .ut-row__leading > span, .ut-row__trailing > span, select) {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .ut-settings-list .ut-menu-list__item::after {
+    inset-inline: var(--ut-list-divider-inset);
+    background: var(--ut-color-divider-subtle);
+  }
+  .ut-settings-list .ut-row__leading { min-width: 0; flex: 1; }
+  .ut-settings-list .ut-row__trailing { flex-shrink: 0; }
+  .ut-settings-list .ut-list-row:where(:not(:disabled, [aria-disabled="true"], [aria-busy="true"], :has(:is(input, select, textarea):disabled))):active,
+  .ut-settings-list .ut-menu-list__item:where(:not(:disabled, [aria-disabled="true"], [aria-busy="true"], :has(:is(input, select, textarea):disabled))):active { background: var(--ut-interaction-quiet-pressed); transform: none; }
+  @media (hover: hover) and (pointer: fine) {
+    .ut-settings-list .ut-list-row:where(:not(:disabled, [aria-disabled="true"], [aria-busy="true"], :has(:is(input, select, textarea):disabled))):where(:not(:active)):hover,
+    .ut-settings-list .ut-menu-list__item:where(:not(:disabled, [aria-disabled="true"], [aria-busy="true"], :has(:is(input, select, textarea):disabled))):where(:not(:active)):hover { background: var(--ut-interaction-quiet-hover); }
+  }
+  .ut-settings-list .ut-list-row:focus-visible,
+  .ut-settings-list .ut-menu-list__item:focus-visible {
+    outline: 2px solid var(--ut-color-focus-ring);
+    outline-offset: -2px;
+  }
+}
+
+@layer ut.surfaces {
+  button.ut-menu-list__item { appearance: none; border: 0; background: transparent; text-align: start; font: inherit; }
+  .ut-navigation-card.ut-action-card {
+    border: 1px solid var(--ut-color-border-subtle);
+    border-radius: var(--ut-radius-card);
+    background: var(--ut-color-background-surface);
+    padding: 14px 16px;
+    min-height: 76px;
+    box-sizing: border-box;
+    box-shadow: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    gap: 12px;
+  }
+  .ut-navigation-card .ut-action-card__title { font-size: 15px; font-weight: 600; line-height: 20px; }
+  .ut-navigation-card .ut-action-card__description { font-size: 13px; line-height: 20px; color: var(--ut-color-text-supporting); }
+  .ut-navigation-card .ut-action-card__chevron { color: var(--ut-color-text-tertiary); }
+  .ut-navigation-card:focus-visible { outline: 2px solid var(--ut-color-focus-ring); outline-offset: 2px; }
+  .ut-navigation-card:where(:not(:disabled, [aria-disabled="true"], [aria-busy="true"], :has(:is(input, select, textarea):disabled))):active { background: var(--ut-interaction-quiet-pressed); transform: none; }
+  @media (hover: hover) and (pointer: fine) {
+    .ut-navigation-card:where(:not(:disabled, [aria-disabled="true"], [aria-busy="true"], :has(:is(input, select, textarea):disabled))):where(:not(:active)):hover { background: var(--ut-interaction-quiet-hover); }
+  }
+}
+
+@layer ut.surfaces {
+  .ut-outline-icon { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; width: 22px; height: 22px; color: var(--ut-color-text-secondary); }
+  .ut-outline-icon::before { content: none; }
+  .ut-outline-icon svg { display: block; width: 22px; height: 22px; }
+  .ut-settings-list .ut-icon-tile { display: grid; place-items: center; width: 24px; flex-basis: 24px; }
+}
+
+@layer ut.surfaces {
+  /* A single select wrapper is a control, not a grouped content card. */
+  .ut-form-surface.ut-settings-list--control { border-radius: var(--ut-radius-compact-surface); }
+}
+
+/* Canonical setting row: padding and state fill span the whole card width.
+   Legacy inner wrappers remain for controller selectors only. */
+@layer ut.surfaces {
+  .ut-form-surface.ut-settings-list:has(.ut-menu-list__wrapper),
+  .ut-settings-list > .ut-menu-list__wrapper { padding: 0; }
+  .ut-settings-list .ut-setting-row,
+  .ut-settings-list.ut-setting-row {
+    display: flex;
+    position: relative;
+    align-items: center;
+    width: 100%;
+    min-height: 52px;
+    padding: 12px 16px;
+    box-sizing: border-box;
+    gap: 12px;
+    text-align: start;
+    transform: none;
+    cursor: pointer;
+  }
+  .ut-settings-list .ut-interactive:has(.ut-setting-row) { transform: none; }
+  .ut-setting-row > .ut-row__trailing { min-width: 0; max-width: 50%; }
+  .ut-setting-row > .ut-row__trailing .ut-select-wrap { max-width: 100%; }
+  .ut-setting-row > .ut-form-row { width: 100%; min-height: 0; padding: 0; }
+  .ut-setting-row :is(.ut-option-row, .ut-switch-row) { width: 100%; }
+  .ut-settings-list .ut-setting-row :is(.ut-option-row, .ut-interactive):is(:hover, :active, :focus-visible),
+  .ut-settings-list.ut-setting-row :is(.ut-option-row, .ut-interactive):is(:hover, :active, :focus-visible),
+  .ut-settings-list .ut-option-row:has(> .ut-setting-row):is(:hover, :active, :has(:focus-visible)) {
+    background: transparent;
+    transform: none;
+    outline: none;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .ut-settings-list .ut-setting-row:where(:not(:disabled, [aria-disabled="true"], [aria-busy="true"], :has(:is(input, select, textarea):disabled))):where(:not(:active)):hover,
+    .ut-settings-list.ut-setting-row:where(:not(:disabled, [aria-disabled="true"], [aria-busy="true"], :has(:is(input, select, textarea):disabled))):where(:not(:active)):hover {
+      background: var(--ut-interaction-quiet-hover);
+    }
+  }
+  .ut-settings-list .ut-setting-row:where(:not(:disabled, [aria-disabled="true"], [aria-busy="true"], :has(:is(input, select, textarea):disabled))):active,
+  .ut-settings-list.ut-setting-row:where(:not(:disabled, [aria-disabled="true"], [aria-busy="true"], :has(:is(input, select, textarea):disabled))):active {
+    background: var(--ut-interaction-quiet-pressed);
+    transform: none;
+  }
+  .ut-settings-list .ut-setting-row:has(:focus-visible),
+  .ut-settings-list.ut-setting-row:has(:focus-visible) {
+    outline: 2px solid var(--ut-color-focus-ring);
+    outline-offset: -2px;
+  }
+}
+
+/* Availability is independent of mounting: an undecorated native row must not
+ * inherit enabled feedback from the generic list/button layers. No new palette. */
+@layer ut.surfaces {
+  .ut-settings-list :is(.ut-menu-list__item, .ut-list-row, .ut-setting-row, .ut-option-row):is(:disabled, [aria-disabled="true"], [aria-busy="true"], :has(:is(input, select, textarea):disabled)),
+  .ut-settings-list.ut-setting-row:is(:disabled, [aria-disabled="true"], [aria-busy="true"], :has(:is(input, select, textarea):disabled)) {
+    background: transparent;
+    transform: none;
+  }
+  .ut-navigation-card:is(:disabled, [aria-disabled="true"], [aria-busy="true"]) {
+    background: var(--ut-color-background-surface);
+  }
+}

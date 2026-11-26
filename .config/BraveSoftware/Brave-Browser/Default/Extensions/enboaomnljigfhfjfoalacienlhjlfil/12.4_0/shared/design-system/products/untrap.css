@@ -1,0 +1,556 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@import url("../tokens/untrap.css");
+@import url("./untrapTextFieldFocus.css");
+@import url("../components/timeRangeField.css");
+@import url("../components/formControl.css");
+@import url("../components/textarea.css");
+@import url("../components/confirmationModal.css");
+@import url("../patterns/formActions.css");
+@import url("../components/settingsFormControls.css");
+@import url("../components/navigationList.css");
+@import url("../components/statusIndicator.css");
+@import url("../components/navigationItem.css");
+@import url("../components/quickControls.css");
+@import url("../components/settingsList.css");
+@import url("../components/menuOption.css");
+@import url("./untrapInteraction.css");
+
+@layer ut.components {
+  .ut-button[data-variant="primary"]:not(:disabled):not([aria-disabled="true"]) {
+    --ut-button-background-hover: var(--ut-color-action-primary-hover);
+  }
+
+  .ut-button:is(
+    [data-variant="primary"], [data-variant="secondary"], [data-variant="danger"]
+  ):not([data-size]) {
+    --ut-button-min-height: 44px;
+    --ut-button-padding-block: 12px;
+  }
+}
+
+@layer ut.components {
+  .ut-icon-button[data-tone="danger"]:not(:disabled):not([aria-disabled="true"]) {
+    --ut-icon-button-color: var(--ut-color-text-secondary);
+  }
+
+  .ut-button[data-tone="danger"]:not(:disabled):not([aria-disabled="true"]) {
+    --ut-button-color: var(--ut-color-text-secondary);
+  }
+
+  :is(.ut-button, .ut-icon-button):is([data-tone="danger"], [data-variant="danger"]):not(:disabled):not([aria-disabled="true"]):is(:focus-visible, :active) {
+    color: var(--ut-color-action-danger);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    :is(.ut-button, .ut-icon-button):is([data-tone="danger"], [data-variant="danger"]):not(:disabled):not([aria-disabled="true"]):hover {
+      color: var(--ut-color-action-danger);
+    }
+  }
+
+  :is(.ut-dialog__actions, [data-destructive-confirmation]) {
+    --ut-color-danger-action-foreground: var(--ut-color-action-danger);
+    --ut-color-danger-action-background: var(--ut-color-action-danger-subtle);
+  }
+}
+
+/* Destructive icon controls: compact by default, medium when requested. */
+@layer ut.components {
+  .ut-icon-button[data-tone="danger"] {
+    --ut-icon-button-size: 44px;
+    --ut-icon-button-radius: var(--ut-radius-compact-surface);
+    --ut-icon-button-background: var(--ut-trash-background);
+    border-color: var(--ut-trash-border);
+    font-size: 18px;
+  }
+
+  .ut-icon-button[data-tone="danger"][data-size="md"],
+  .ut-icon-button[data-tone="danger"][data-size="lg"] {
+    --ut-icon-button-size: 56px;
+    --ut-icon-button-radius: 14px;
+    font-size: 22px;
+  }
+
+  .ut-icon-button[data-tone="danger"]:not(:disabled):not([aria-disabled="true"]) {
+    --ut-icon-button-color: var(--ut-trash-foreground);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .ut-icon-button[data-tone="danger"]:not(:disabled):not([aria-disabled="true"]):hover {
+      background: var(--ut-trash-background-hover);
+      border-color: var(--ut-trash-border-active);
+      color: var(--ut-trash-hover);
+      transform: none;
+    }
+  }
+
+  .ut-icon-button[data-tone="danger"]:not(:disabled):not([aria-disabled="true"]):focus-visible {
+    background: var(--ut-trash-background-hover);
+    border-color: var(--ut-trash-border-active);
+    color: var(--ut-trash-hover);
+    outline: 2px solid var(--ut-color-focus-ring);
+    outline-offset: 2px;
+  }
+
+  .ut-icon-button[data-tone="danger"]:not(:disabled):not([aria-disabled="true"]):active {
+    background: var(--ut-trash-background-pressed);
+    border-color: var(--ut-trash-border-active);
+    color: var(--ut-trash-pressed);
+    transform: none;
+  }
+
+  .ut-icon-button[data-tone="danger"]:is(:disabled, [aria-disabled="true"]) {
+    background: var(--ut-color-background-canvas);
+    border-color: var(--ut-trash-border);
+    color: var(--ut-trash-disabled);
+    opacity: 1;
+  }
+
+  /* Only the Schedule range action changes its resting surface. Its danger
+   * interaction and disabled recipes remain owned by the rules above. */
+  .ut-icon-button[data-tone="danger"][data-schedule-action="remove-range"] {
+    --ut-icon-button-background: var(--ut-color-background-surface);
+  }
+
+  :is(.ut-dialog__actions, [data-destructive-confirmation]) {
+    --ut-color-danger-action-background: var(--ut-destructive-confirmation-background);
+    --ut-color-danger-action-background-hover: var(--ut-destructive-confirmation-hover);
+    --ut-color-danger-action-foreground: var(--ut-color-white);
+    --ut-color-danger-action-foreground-hover: var(--ut-color-white);
+  }
+
+  :is(.ut-dialog__actions .ut-button, .ut-button[data-destructive-confirmation])[data-variant="danger"]:not(:disabled):not([aria-disabled="true"]):is(:hover, :focus-visible, :active) {
+    color: var(--ut-color-white);
+  }
+
+  .ut-surface[data-appearance="destructive-confirmation"] {
+    background: var(--ut-color-background-raised);
+    border-color: var(--ut-color-border-subtle);
+  }
+
+  .ut-surface[data-appearance="destructive-confirmation"] .ut-surface__footer {
+    border: 0;
+    background: transparent;
+  }
+
+  .ut-surface[data-appearance="destructive-confirmation"] .ut-button[data-variant="secondary"] {
+    --ut-button-background: var(--ut-color-background-canvas);
+    --ut-button-background-hover: var(--ut-color-background-surface);
+  }
+
+  .ut-surface[data-appearance="destructive-confirmation"] .ut-surface__header {
+    border: 0;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .ut-surface[data-appearance="destructive-confirmation"] .ut-dialog__alert-icon {
+    width: 64px;
+    height: 64px;
+    border: 0;
+    border-radius: var(--ut-radius-full);
+    background: var(--ut-trash-background-hover);
+    color: var(--ut-trash-pressed);
+    font-size: 28px;
+  }
+
+  .ut-surface[data-appearance="destructive-confirmation"] .ut-button {
+    --ut-button-radius: var(--ut-radius-compact-surface);
+  }
+}
+
+/* Shared state model for multi-select days and single-select schedule tabs. */
+@layer ut.components {
+  .ut-segmented-control__option[data-appearance="schedule"] {
+    --ut-schedule-icon: var(--ut-schedule-icon-default);
+    background: var(--ut-schedule-background);
+    border-color: var(--ut-schedule-border);
+    color: var(--ut-schedule-text);
+    box-shadow: none;
+    filter: none;
+    transform: none;
+  }
+
+  .ut-segmented-control__option[data-appearance="schedule"]:is([aria-selected="true"], [aria-pressed="true"]) {
+    --ut-schedule-icon: var(--ut-interaction-strong-foreground);
+    background: var(--ut-interaction-strong-selected);
+    border-color: var(--ut-interaction-strong-selected);
+    color: var(--ut-interaction-strong-foreground);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .ut-segmented-control__option[data-appearance="schedule"]:not(:disabled):not([aria-disabled="true"]):is(:hover, .ut-segmented-control__radio > input:hover + *) {
+      --ut-schedule-icon: var(--ut-schedule-text);
+      background: var(--ut-schedule-hover);
+      border-color: var(--ut-schedule-border-active);
+      color: var(--ut-schedule-text-active);
+    }
+
+    .ut-segmented-control__option[data-appearance="schedule"]:is([aria-selected="true"], [aria-pressed="true"]):not(:disabled):not([aria-disabled="true"]):is(:hover, .ut-segmented-control__radio > input:hover + *) {
+      --ut-schedule-icon: var(--ut-interaction-strong-foreground);
+      background: var(--ut-interaction-strong-hover);
+      border-color: var(--ut-interaction-strong-hover);
+      color: var(--ut-interaction-strong-foreground);
+    }
+  }
+
+  .ut-segmented-control__option[data-appearance="schedule"]:not(:disabled):not([aria-disabled="true"]):is(:active, .ut-segmented-control__radio > input:active + *) {
+    --ut-schedule-icon: var(--ut-schedule-text);
+    background: var(--ut-schedule-pressed);
+    border-color: var(--ut-schedule-border-active);
+    color: var(--ut-schedule-text-active);
+    filter: none;
+  }
+
+  .ut-segmented-control__option[data-appearance="schedule"]:is([aria-selected="true"], [aria-pressed="true"]):not(:disabled):not([aria-disabled="true"]):is(:active, .ut-segmented-control__radio > input:active + *) {
+    --ut-schedule-icon: var(--ut-interaction-strong-foreground);
+    background: var(--ut-interaction-strong-pressed);
+    border-color: var(--ut-interaction-strong-pressed);
+    color: var(--ut-interaction-strong-foreground);
+  }
+
+  .ut-segmented-control__option[data-appearance="schedule"]:not(:disabled):not([aria-disabled="true"]):is(:focus-visible, .ut-segmented-control__radio > input:focus-visible + *) {
+    outline: 2px solid var(--ut-color-focus-ring);
+    outline-offset: -2px;
+  }
+
+  .ut-segmented-control__option[data-appearance="schedule"]:is(:disabled, [aria-disabled="true"]) {
+    --ut-schedule-icon: var(--ut-schedule-disabled-text);
+    background: var(--ut-schedule-disabled);
+    border-color: var(--ut-schedule-disabled-border);
+    color: var(--ut-schedule-disabled-text);
+    filter: none;
+    cursor: not-allowed;
+  }
+}
+
+@layer ut.components {
+  .ut-icon-button[data-appearance="compact-utility"] {
+    --ut-icon-button-size: 44px;
+    --ut-icon-button-radius: var(--ut-radius-compact-surface);
+    --ut-icon-button-background: var(--ut-color-background-surface);
+    --ut-icon-button-color: var(--ut-color-text-secondary);
+    --ut-icon-button-background-hover: var(--ut-color-background-surface);
+    border-color: var(--ut-color-border-control);
+    font-size: 18px;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .ut-icon-button[data-appearance="compact-utility"]:not(:disabled):not([aria-disabled="true"]):not(:active):hover {
+      background: linear-gradient(var(--ut-interaction-quiet-hover), var(--ut-interaction-quiet-hover)), var(--ut-color-background-surface);
+    }
+  }
+
+  .ut-icon-button[data-appearance="compact-utility"]:not(:disabled):not([aria-disabled="true"]):active {
+    background: linear-gradient(var(--ut-interaction-quiet-pressed), var(--ut-interaction-quiet-pressed)), var(--ut-color-background-surface);
+    color: var(--ut-color-text-primary);
+    transform: none;
+  }
+
+  .ut-button[data-appearance="text"][data-tone="danger"]:not(:disabled):not([aria-disabled="true"]):active {
+    color: var(--ut-trash-pressed);
+  }
+}
+
+/* Field-section headings use Scheduled Block's 14/600/20 reference component. */
+@layer ut.patterns {
+  .ut-form-section:has(> .ut-section-header [data-emphasis="strong"]) {
+    gap: var(--ut-space-2);
+  }
+
+  .ut-section-header:has(.ut-section-title[data-emphasis="strong"]) {
+    padding: 0;
+  }
+
+  .ut-section-title-inner:has(.ut-section-title[data-emphasis="strong"]) {
+    max-width: 100%;
+  }
+}
+
+/* Semantic form rhythm: field content 8px, sections 16px, primary action 24px. */
+@layer ut.patterns {
+  .ut-stack-lg:has(> .ut-form-section) {
+    gap: var(--ut-space-4);
+  }
+
+  .ut-stack-lg:has(> .ut-form-section) > .ut-screen__actions:not(.ut-sticky-actions) {
+    margin-block-start: var(--ut-space-2);
+  }
+}
+
+/* Context-independent settings RadioGroup; the page owns its section label. */
+@layer ut.patterns {
+  .ut-radio-group[data-appearance="settings"] {
+    border-radius: var(--ut-radius-card);
+    --ut-form-border: var(--ut-color-border-subtle);
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+  .ut-radio-group[data-appearance="settings"] .ut-radio-row {
+    box-sizing: border-box;
+    min-height: 64px;
+    padding: 12px 16px;
+    gap: 12px;
+    border-radius: 0;
+    --ut-form-background: transparent;
+    --ut-form-hover-background: var(--ut-form-control-hover-strong-background);
+    --ut-form-pressed-background: var(--ut-form-control-pressed-background);
+  }
+  .ut-radio-group[data-appearance="settings"] .ut-radio-row:has(input:focus-visible) {
+    outline-offset: -2px;
+  }
+  /* Label-only choices do not reserve a second line for a description. */
+  .ut-radio-group[data-appearance="settings"] .ut-radio-row:not(:has(.ut-section-description)) {
+    min-height: 52px;
+    align-items: center;
+  }
+  .ut-radio-group[data-appearance="settings"] .ut-radio-row:not(:has(.ut-section-description)) .ut-radio-row__indicator {
+    margin-top: 0;
+  }
+  .ut-radio-group[data-appearance="settings"] .ut-radio-row > .ut-stack-xs {
+    min-width: 0;
+    flex: 1;
+    gap: 4px;
+  }
+  .ut-radio-group[data-appearance="settings"] .ut-radio-row + .ut-radio-row::before {
+    inset-inline: 46px 16px;
+    background: var(--ut-radio-divider);
+  }
+  .ut-radio-group[data-appearance="settings"] .ut-radio-row__indicator {
+    box-sizing: border-box;
+    width: 18px;
+    height: 18px;
+    flex-basis: 18px;
+    margin-top: 1px;
+    border-color: var(--ut-radio-unselected);
+  }
+  .ut-radio-group[data-appearance="settings"] .ut-radio-row__indicator::after {
+    width: 8px;
+    height: 8px;
+    background: var(--ut-interaction-strong-foreground);
+  }
+  .ut-radio-group[data-appearance="settings"] input:checked ~ .ut-radio-row__indicator {
+    background: var(--ut-interaction-strong-selected);
+    border-color: var(--ut-interaction-strong-selected);
+  }
+  .ut-radio-group[data-appearance="settings"] .ut-radio-row__label {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+  }
+  .ut-radio-group[data-appearance="settings"] .ut-section-description {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 16px;
+    white-space: normal;
+  }
+  .ut-radio-group[data-appearance="settings"] .ut-radio-row__label-group {
+    flex-wrap: wrap;
+    gap: 4px 8px;
+  }
+  .ut-radio-group[data-appearance="settings"] .ut-radio-row__meta {
+    margin-inline-start: auto;
+    flex-shrink: 1;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 16px;
+    color: var(--ut-color-text-tertiary);
+    padding-inline: 4px;
+    border-radius: var(--ut-radius-metadata);
+    background: var(--ut-form-control-pressed-background);
+    border: 0;
+  }
+  .ut-radio-group[data-appearance="settings"] .ut-radio-row:has(input:checked) {
+    --ut-form-hover-background: transparent;
+  }
+}
+
+@layer ut.patterns {
+/* Text actions share a quiet default and explicit interaction states. */
+.ut-button[data-appearance="text"] {
+  --text-action-hover: var(--ut-text-action-hover);
+  --text-action-pressed: var(--ut-text-action-pressed);
+  --text-action-hover-background: var(--ut-text-action-hover-background);
+  --text-action-pressed-background: var(--ut-text-action-pressed-background);
+  min-height: 32px;
+  align-self: flex-start;
+  gap: var(--ut-space-2);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 16px;
+  padding: 0 var(--ut-space-2);
+  margin-inline-start: 0;
+  border-radius: var(--ut-radius-sm);
+  background: transparent;
+  color: var(--ut-color-text-secondary);
+  transition: color 150ms ease, background-color 150ms ease;
+}
+
+.ut-button[data-appearance="text"][data-tone="danger"] {
+  --text-action-hover: var(--ut-text-delete-hover);
+  --text-action-pressed: var(--ut-text-delete-pressed);
+  --text-action-hover-background: var(--ut-text-delete-hover-background);
+  --text-action-pressed-background: var(--ut-text-delete-pressed-background);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .ut-button[data-appearance="text"]:not(:disabled):not([aria-disabled="true"]):hover {
+    color: var(--text-action-hover);
+    background: var(--text-action-hover-background);
+  }
+}
+
+.ut-button[data-appearance="text"]:not(:disabled):not([aria-disabled="true"]):focus-visible {
+  outline: none;
+  outline-offset: 2px;
+  color: var(--ut-color-text-secondary);
+  background: transparent;
+}
+
+.ut-button[data-appearance="text"]:not([data-tone="danger"]):not(:disabled):not([aria-disabled="true"]):focus-visible {
+  color: var(--text-action-hover);
+  background: var(--text-action-hover-background);
+}
+
+.ut-button[data-appearance="text"]:not(:disabled):not([aria-disabled="true"]):active {
+  color: var(--text-action-pressed);
+  background: var(--text-action-pressed-background);
+}
+
+.ut-button[data-appearance="text"]:is(:disabled, [aria-disabled="true"]) {
+  color: var(--ut-text-action-disabled);
+  background: transparent;
+  opacity: 1;
+}
+
+/* Expand only the transparent hit area vertically. The visible surface and
+   horizontal bounds stay on the content grid, with no change to document flow. */
+.ut-button[data-appearance="text"]::before {
+  content: "";
+  display: block;
+  position: absolute;
+  inset: -7px -1px;
+  background: transparent;
+  background-image: none;
+  box-shadow: none;
+  pointer-events: auto;
+  z-index: 0;
+}
+
+
+.ut-button[data-appearance="text"] i { font-size: 12px; }
+.ut-button[data-appearance="text"][data-tone="danger"] { font-size: 14px; line-height: 20px; }
+.ut-button[data-appearance="text"][data-tone="danger"] i { font-size: 18px; }
+
+}
+
+/* Dark-only interaction refinements; preserve the approved light geometry. */
+@layer ut.patterns {
+  :is([data-theme="dark"], [data-ut-theme="dark"]) .ut-icon-button[data-purpose="back"] {
+    --ut-icon-button-background-hover: var(--ut-schedule-hover);
+    border-color: var(--ut-back-border);
+    box-shadow: none;
+  }
+  :is([data-theme="dark"], [data-ut-theme="dark"]) .ut-icon-button[data-purpose="back"]:active {
+    background: var(--ut-schedule-pressed);
+  }
+  :is([data-theme="dark"], [data-ut-theme="dark"]) .ut-icon-button[data-purpose="back"]:focus-visible {
+    outline: 2px solid var(--ut-text-action-focus);
+    outline-offset: 2px;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    :is([data-theme="dark"], [data-ut-theme="dark"]) .ut-icon-button[data-appearance="compact-utility"]:not(:disabled):not([aria-disabled="true"]):hover {
+      color: var(--ut-schedule-text-active);
+      border-color: var(--ut-color-border-hover);
+    }
+    :is([data-theme="dark"], [data-ut-theme="dark"]) .ut-time-range-field:not(:has(select:disabled)):not(:has(select[aria-invalid="true"])):not(:focus-within):hover {
+      border-color: var(--ut-color-border-hover);
+    }
+  }
+}
+
+@layer ut.patterns {
+  :is([data-theme="dark"], [data-ut-theme="dark"]) .ut-confirmation-modal > .ut-overlay__backdrop {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  :is([data-theme="dark"], [data-ut-theme="dark"]) .ut-confirmation-modal > .ut-surface {
+    box-shadow: none;
+  }
+}
+
+/* Dialog content follows the same flat Surface as the migrated controls. */
+@layer ut.surfaces {
+  .ut-overlay[data-presentation="dialog"] > .ut-surface {
+    background: var(--ut-color-background-surface);
+    border-color: var(--ut-color-border-subtle);
+    box-shadow: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}
+
+/* Secondary page actions use the same bordered, compact geometry as form controls. */
+@layer ut.patterns {
+  .ut-button[data-appearance="destructive-secondary"],
+  .ut-button[data-appearance="page-action"],
+  .ut-screen__actions > .ut-button:is([data-variant="secondary"], [data-variant="danger"]) {
+    --ut-button-radius: var(--ut-radius-compact-surface);
+    --ut-button-border: var(--ut-color-border-subtle);
+    --ut-button-shadow: none;
+    --ut-button-shadow-hover: none;
+    --ut-button-font-weight: 600;
+    --ut-button-line-height: 20px;
+  }
+  .ut-button[data-appearance="page-action"]:active,
+  .ut-screen__actions > .ut-button:is([data-variant="secondary"], [data-variant="danger"]):active {
+    transform: none;
+  }
+}
+
+@layer ut.patterns {
+  /* A radio collection is a grouped card, even when it reuses FormControl paint. */
+  .ut-radio-group.ut-form-control { border-radius: var(--ut-radius-card); }
+}
+
+/* Dialog actions stay within their layout in every interaction state. */
+@layer ut.patterns {
+  .ut-dialog__actions .ut-button {
+    --ut-button-shadow: none;
+    --ut-button-shadow-hover: none;
+    box-shadow: none;
+  }
+  .ut-dialog__actions .ut-button:is(:hover, :active, :focus-visible) {
+    transform: none;
+  }
+}
+
+@layer ut.patterns {
+  .ut-button[data-appearance="destructive-secondary"]:not(:disabled):is(:hover, :active) {
+    color: var(--ut-color-action-danger);
+    border-color: var(--ut-color-action-danger);
+    background: var(--ut-color-action-danger-subtle);
+  }
+}
+
+/* UnTrap keeps keyboard focus and interaction states without focus outlines.
+ * Cover both the focused element and wrappers/siblings that draw its ring. */
+@layer ut.compatibility {
+  :is(:root[data-ut-design-system], [data-ut-surface]) :focus,
+  :is(:root[data-ut-design-system], [data-ut-surface]) :has(:focus-visible),
+  :is(:root[data-ut-design-system], [data-ut-surface]) input:focus-visible + * {
+    outline: none;
+  }
+
+  .ut-time-range-field:focus-within:not(:has(select[aria-invalid="true"])) {
+    border-color: var(--ut-color-border-control);
+  }
+}

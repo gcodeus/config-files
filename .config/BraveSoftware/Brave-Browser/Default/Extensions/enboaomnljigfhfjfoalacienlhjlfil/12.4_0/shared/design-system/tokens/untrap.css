@@ -1,0 +1,302 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/* Opt-in UnTrap palette. Other products keep the shared defaults. */
+@layer ut.tokens {
+  /* Both themes share solid actions, three surface levels and state behavior. */
+  :where(:root[data-ut-design-system], [data-ut-surface]),
+  :where(:root[data-ut-design-system], [data-ut-surface])[data-theme],
+  [data-ut-theme] {
+    --ut-color-accent: #3f65cf;
+    /* Phase A: audited state recipes. Private hover variants preserve appearance
+     * until Phase B; they are not additional public Quiet Interaction concepts. */
+    --ut-interaction-soft-l1-hover: var(--ut-interaction-quiet-pressed);
+    --ut-interaction-soft-l1-pressed: var(--ut-interaction-quiet-pressed);
+    --_ut-interaction-tab-hover: rgba(243, 245, 247, 0.04);
+    --ut-interaction-soft-l2: rgba(243, 245, 247, 0.08);
+    --ut-interaction-soft-l2-hover: var(--ut-interaction-soft-l2);
+    --ut-interaction-soft-l2-pressed: rgba(243, 245, 247, 0.11);
+    --ut-interaction-focus-visible: var(--ut-color-focus-ring);
+    /* Phase B: one focus semantic, neutral edge + Graphite-compatible inverse. */
+    --ut-interaction-focus-edge: #77818f;
+    --ut-interaction-focus-edge-inverse: #98a2af;
+
+    /* Compatibility API. Values are owned above/by the theme, not by consumers. */
+    --ut-form-control-hover-background: var(--ut-interaction-quiet-hover);
+    --ut-form-control-hover-strong-background: var(--_ut-interaction-quiet-hover-strong);
+    --ut-form-control-pressed-background: var(--ut-interaction-quiet-pressed);
+    --ut-color-selected-surface: var(--ut-interaction-soft-l1);
+    --ut-color-state-selected: var(--ut-interaction-strong-selected);
+    --ut-color-state-selected-text: var(--ut-interaction-strong-foreground);
+    --ut-color-state-selected-hover: var(--ut-interaction-strong-hover);
+    --ut-color-state-selected-pressed: var(--ut-interaction-strong-pressed);
+    --ut-schedule-selected-hover: var(--ut-interaction-strong-hover);
+    --ut-schedule-selected-pressed: var(--ut-interaction-strong-pressed);
+    --ut-interaction-strong-selected: #343d4b;
+    --ut-interaction-strong-foreground: #f5f7fa;
+    --ut-color-status-active: var(--ut-color-text-secondary);
+    --ut-header-select-label-color: var(--ut-color-text-secondary);
+    --ut-color-text-supporting: var(--ut-color-text-secondary);
+    --ut-interaction-soft-l1: rgba(245, 247, 250, 0.05);
+    --ut-color-selected-surface-overlay: rgba(245, 247, 250, 0.02);
+    --ut-color-confirmation-action: #cf3838;
+    --ut-color-confirmation-action-hover: #d64242;
+    --ut-color-confirmation-action-pressed: #bb3030;
+    --ut-color-border-hover: #ffffff33;
+    --ut-form-control-height: 44px;
+    --ut-form-disabled-opacity: 0.5;
+    --ut-schedule-background: var(--ut-color-background-surface);
+    --ut-schedule-hover: #202837;
+    --ut-schedule-pressed: #252e3e;
+    --ut-schedule-border: var(--ut-color-border-control);
+    --ut-schedule-border-active: var(--ut-color-border-hover);
+    --ut-schedule-text: var(--ut-color-text-secondary);
+    --ut-schedule-text-active: var(--ut-color-text-primary);
+    --ut-schedule-icon-default: var(--ut-color-text-secondary);
+    --ut-schedule-selected: var(--ut-color-state-selected);
+    --ut-interaction-strong-hover: #3a4452;
+    --ut-interaction-strong-pressed: #2d3541;
+    --ut-schedule-selected-text: var(--ut-color-state-selected-text);
+    --ut-schedule-disabled: var(--ut-color-background-surface);
+    --ut-schedule-disabled-border: #ffffff12;
+    --ut-schedule-disabled-text: #687486;
+    --ut-trash-foreground: var(--ut-color-text-secondary);
+    --ut-trash-hover: #f08080;
+    --ut-trash-pressed: #ff9999;
+    --ut-trash-disabled: var(--ut-color-text-tertiary);
+    --ut-trash-background: var(--ut-color-background-raised);
+    --ut-trash-background-hover: rgba(220, 50, 50, 0.14);
+    --ut-trash-background-pressed: rgba(220, 50, 50, 0.24);
+    --ut-trash-border: var(--ut-color-border-subtle);
+    --ut-trash-border-active: rgba(220, 50, 50, 0.32);
+    --ut-destructive-confirmation-background: #c52e2e;
+    --ut-destructive-confirmation-hover: #b52626;
+    --ut-interaction-quiet-hover: rgba(245, 247, 250, 0.03);
+    --_ut-interaction-quiet-hover-strong: rgba(245, 247, 250, 0.035);
+    --ut-interaction-quiet-pressed: rgba(245, 247, 250, 0.06);
+    --ut-switch-off: #3e4856;
+    --ut-switch-on: var(--ut-cta-background);
+    --ut-switch-disabled: #394353;
+    --ut-switch-hover: rgba(245, 247, 250, 0.04);
+    --ut-switch-pressed: rgba(245, 247, 250, 0.08);
+    --ut-switch-knob: #f8f9fb;
+    --ut-color-divider-subtle: rgba(245, 247, 250, 0.06);
+    --ut-radio-divider: var(--ut-color-divider-subtle);
+    --ut-radio-unselected: var(--ut-color-text-tertiary);
+    --ut-radio-pressed-background: var(--ut-form-control-pressed-background);
+    --ut-validation-text: #f08080;
+    --ut-validation-field-background: rgba(210, 65, 65, 0.06);
+    --ut-validation-field-border: rgba(240, 128, 128, 0.40);
+    --ut-text-action-focus: var(--ut-color-focus-ring);
+    --ut-text-action-hover: var(--ut-color-text-primary);
+    --ut-text-action-pressed: var(--ut-color-text-primary);
+    --ut-text-action-hover-background: var(--ut-form-control-hover-strong-background);
+    --ut-text-action-pressed-background: rgba(245, 247, 250, 0.08);
+    --ut-text-action-disabled: var(--ut-color-text-tertiary);
+    --ut-text-delete-hover: var(--ut-trash-hover);
+    --ut-text-delete-pressed: var(--ut-trash-pressed);
+    --ut-text-delete-hover-background: var(--ut-trash-background-hover);
+    --ut-text-delete-pressed-background: var(--ut-trash-background-pressed);
+    --ut-time-field-text: var(--ut-color-text-primary);
+    --ut-time-field-focus: var(--ut-color-focus-ring);
+    --ut-time-field-error: #dc444a;
+    --ut-time-field-error-background: rgba(220, 68, 74, 0.07);
+    --ut-cta-background: var(--ut-color-accent);
+    --ut-cta-hover: #456cd6;
+    --ut-cta-pressed: #365bc2;
+    --ut-cta-focus: var(--ut-color-focus-ring);
+    --ut-cta-disabled: #303947;
+    --ut-cta-disabled-text: #9ca3ae;
+    --ut-color-action-primary: #3d68d8;
+    --ut-color-action-primary-hover: rgb(56, 94.9, 196);
+    --ut-action-primary-gradient: none;
+    --ut-action-primary-gradient-hover: none;
+    --ut-action-primary-border: transparent;
+    --ut-shadow-control: none;
+    --ut-shadow-control-hover: none;
+
+    /* Shared elevation and state behavior; each theme supplies its colors. */
+    --ut-color-background-muted: var(--ut-color-background-surface);
+    --ut-color-background-hover: var(--ut-color-background-raised);
+    --ut-color-background-pressed: var(--ut-color-background-raised);
+    --ut-color-text-disabled: var(--ut-color-text-tertiary);
+    --ut-color-glass-background: var(--ut-color-background-surface);
+    --ut-color-glass-background-active: var(--ut-color-background-raised);
+    --ut-color-neutral-action-background: var(--ut-color-background-surface);
+    --ut-color-neutral-action-background-hover: var(--ut-color-background-raised);
+    --ut-color-header-navigation-hover: var(--ut-color-background-raised);
+    --ut-color-header-action-active-background: var(--ut-color-background-raised);
+    --ut-color-control-disabled-background: var(--ut-color-background-surface);
+    --ut-color-control-disabled-foreground: var(--ut-color-text-tertiary);
+    --ut-color-danger-action-background: var(--ut-color-background-surface);
+    --ut-color-danger-action-background-hover: var(--ut-color-action-danger-subtle);
+    --ut-color-danger-action-foreground: var(--ut-color-text-secondary);
+    --ut-color-danger-action-foreground-hover: var(--ut-color-action-danger);
+    --ut-color-subscreen-title: var(--ut-color-text-primary);
+    --ut-color-subscreen-description: var(--ut-color-text-secondary);
+    --ut-color-header-navigation-icon: var(--ut-color-text-primary);
+    --ut-color-header-action: var(--ut-color-text-secondary);
+    --ut-color-header-action-active: var(--ut-color-text-primary);
+    --ut-color-segment-background-hover: var(--ut-color-background-raised);
+    --ut-color-segment-border-hover: var(--ut-color-segment-border);
+    --ut-color-navigation-selected-foreground: var(--ut-color-segment-selected-foreground);
+    --ut-background-extension: var(--ut-color-background-canvas);
+    --ut-shadow-glass: none;
+    --ut-shadow-glass-active: none;
+    --ut-shadow-segment-selected: none;
+    --ut-color-segment-background: var(--ut-color-background-surface);
+    --ut-color-border-control: #ffffff24;
+    --ut-color-segment-border: var(--ut-color-border-control);
+    --ut-color-segment-foreground: var(--ut-color-text-secondary);
+    --ut-color-segment-foreground-hover: var(--ut-color-text-primary);
+    --ut-background-segment-selected: var(--ut-color-segment-selected-background);
+    --ut-color-navigation-selected-background: linear-gradient(
+      var(--ut-color-segment-selected-background), var(--ut-color-segment-selected-background)
+    );
+  }
+
+  /* Same approved sRGB mix where supported; the base value remains valid
+   * when the browser cannot compute color mixing in custom properties. */
+  @supports (color: color-mix(in srgb, black, white)) {
+    :where(:root[data-ut-design-system], [data-ut-surface]),
+    :where(:root[data-ut-design-system], [data-ut-surface])[data-theme],
+    [data-ut-theme] {
+      --ut-color-action-primary-hover: color-mix(in srgb, #3d68d8 90%, #0b0d10);
+    }
+  }
+
+  :where(:root[data-ut-design-system], [data-ut-surface])[data-theme="light"],
+  [data-ut-theme="light"] {
+    --ut-color-status-active: var(--ut-color-state-selected);
+    /* Same primary-ink 4/8/11% tab recipes, with an iOS 15.4 rgba baseline. */
+    --_ut-interaction-tab-hover: rgba(11, 13, 16, 0.04);
+    --ut-interaction-soft-l2: rgba(11, 13, 16, 0.08);
+    --ut-interaction-soft-l2-pressed: rgba(11, 13, 16, 0.11);
+    --ut-header-select-label-color: #7a828e;
+    --ut-interaction-soft-l1: rgba(52, 61, 75, 0.05);
+    /* 2% over a 5–6% selected row produces a 6.9–7.9% visual tint. */
+    --ut-color-selected-surface-overlay: rgba(52, 61, 75, 0.02);
+    --ut-interaction-quiet-hover: rgba(52, 61, 75, 0.03);
+    --_ut-interaction-quiet-hover-strong: rgba(52, 61, 75, 0.035);
+    --ut-interaction-quiet-pressed: rgba(52, 61, 75, 0.06);
+    --ut-switch-off: #e5e7eb;
+    --ut-switch-on: #2d3748;
+    --ut-switch-disabled: #eef1f5;
+    --ut-switch-knob: #ffffff;
+    --ut-switch-hover: rgba(52, 61, 75, 0.04);
+    --ut-switch-pressed: rgba(52, 61, 75, 0.08);
+    --ut-color-divider-subtle: rgba(52, 61, 75, 0.06);
+    --ut-radio-divider: var(--ut-color-divider-subtle);
+    --ut-radio-unselected: #98A1AE;
+    --ut-radio-pressed-background: var(--ut-form-control-pressed-background);
+    --ut-validation-text: #c84b4b;
+    --ut-validation-field-background: rgba(210, 65, 65, 0.020);
+    --ut-validation-field-border: rgba(210, 65, 65, 0.28);
+    --ut-text-action-hover: #4f5663;
+    --ut-text-action-pressed: #343d4b;
+    --ut-text-action-hover-background: var(--ut-form-control-hover-strong-background);
+    --ut-text-action-pressed-background: rgba(52, 61, 75, 0.08);
+    --ut-text-action-disabled: #b5bbc4;
+    --ut-text-delete-hover: #c84b4b;
+    --ut-text-delete-pressed: #b83d3d;
+    --ut-text-delete-hover-background: rgba(210, 65, 65, 0.03);
+    --ut-text-delete-pressed-background: rgba(210, 65, 65, 0.06);
+
+    --ut-schedule-hover: #f1f3f6;
+    --ut-schedule-pressed: #e9edf1;
+    --ut-color-border-hover: rgba(52, 61, 75, 0.20);
+    --ut-schedule-text: #5f6875;
+    --ut-schedule-text-active: #343d4b;
+    --ut-schedule-icon-default: #6d7480;
+    --ut-schedule-disabled: #f3f4f6;
+    --ut-schedule-disabled-border: rgba(52, 61, 75, 0.07);
+    --ut-schedule-disabled-text: #a5abb4;
+    --ut-trash-foreground: #6d7480;
+    --ut-trash-hover: #d94a4a;
+    --ut-trash-pressed: #d02f2f;
+    --ut-trash-disabled: #c1c7d0;
+    --ut-trash-background-hover: rgba(220, 50, 50, 0.07);
+    --ut-trash-background-pressed: rgba(220, 50, 50, 0.14);
+    --ut-trash-border-active: rgba(220, 50, 50, 0.14);
+    --ut-cta-disabled: #dce2ec;
+    --ut-cta-disabled-text: #6d7480;
+    --ut-time-field-text: #111827;
+    --ut-color-background-canvas: #eef2f6;
+    --ut-color-background-surface: #f8f9fb;
+    --ut-color-background-raised: #fcfcfd;
+    --ut-color-text-primary: #0b0d10;
+    --ut-color-text-secondary: #6d7480;
+    --ut-color-text-supporting: #767e89;
+    --ut-color-text-tertiary: #9ca3ae;
+    --ut-color-graphite: #343d4b;
+    --ut-color-graphite-2: var(--ut-color-graphite);
+    --ut-color-focus-ring: #737373;
+    --ut-interaction-focus-edge: #8b939f;
+    --ut-color-border-subtle: rgba(52, 61, 75, 0.10);
+    --ut-color-border-control: rgba(52, 61, 75, 0.14);
+    --ut-color-neutral-action-foreground: var(--ut-color-graphite);
+    --ut-color-neutral-action-foreground-hover: var(--ut-color-graphite-2);
+    /* Unselected is a control state, not an additional elevation level. */
+    --ut-color-segment-background: #f7f8fa;
+    --ut-color-segment-border: var(--ut-color-border-control);
+    --ut-color-segment-foreground: #555e6b;
+    --ut-color-segment-foreground-hover: var(--ut-color-graphite-2);
+    --ut-color-segment-selected-background: var(--ut-color-graphite);
+    --ut-color-segment-selected-border: var(--ut-color-graphite-2);
+    --ut-color-segment-selected-foreground: #f5f7fa;
+    --ut-color-navigation-selected-foreground: var(--ut-color-segment-selected-foreground);
+    --ut-background-segment-selected: var(--ut-color-graphite);
+    /* This token also feeds background-image consumers. */
+    --ut-color-navigation-selected-background: linear-gradient(
+      var(--ut-color-graphite), var(--ut-color-graphite)
+    );
+  }
+}
+
+/* UnTrap dark palette; shared defaults and the light palette stay unchanged. */
+@layer ut.tokens {
+  :where(:root[data-ut-design-system], [data-ut-surface])[data-theme="dark"],
+  [data-ut-theme="dark"] {
+    --ut-color-background-canvas: #101419;
+    --ut-color-background-surface: #1a2028;
+    --ut-color-background-raised: #202731;
+    --ut-color-text-primary: #f3f5f7;
+    --ut-color-text-secondary: #929aa6;
+    --ut-color-text-tertiary: #6f7885;
+    --ut-color-border-subtle: rgba(255,255,255,.05);
+    --ut-color-border-control: rgba(255,255,255,.06);
+    --ut-color-border-hover: rgba(255,255,255,.11);
+    --ut-color-focus-ring: #a3a3a3;
+    --ut-interaction-focus-edge: #77818f;
+    --ut-interaction-strong-selected: #303845;
+    --ut-interaction-strong-hover: #37414f;
+    --ut-interaction-strong-pressed: #2a323e;
+    --ut-schedule-hover: var(--ut-color-background-raised);
+    --ut-schedule-pressed: #252d38;
+    --ut-schedule-text-active: #c9ced5;
+    --ut-schedule-selected-hover: var(--ut-color-state-selected-hover);
+    --ut-schedule-selected-pressed: var(--ut-color-state-selected-pressed);
+    --ut-schedule-disabled: #161b22;
+    --ut-schedule-disabled-border: rgba(255,255,255,.035);
+    --ut-text-action-hover: var(--ut-schedule-text-active);
+    --ut-text-action-disabled: var(--ut-schedule-disabled-text);
+    --ut-trash-disabled: var(--ut-schedule-disabled-text);
+    --ut-color-overlay: rgba(3,7,15,.68);
+    --ut-back-border: rgba(255,255,255,.04);
+  }
+}
+
+/* Quiet drawer CTA states; preserve the approved light/dark intensities. */
+:where(:root[data-ut-design-system], [data-ut-surface]) {
+  --ut-drawer-action-hover: rgba(52, 61, 75, 0.035);
+  --ut-drawer-action-pressed: rgba(52, 61, 75, 0.08);
+}
+:where([data-theme="dark"], [data-ut-theme="dark"]) {
+  --ut-drawer-action-hover: rgba(255, 255, 255, 0.06);
+  --ut-drawer-action-pressed: rgba(255, 255, 255, 0.1);
+}

@@ -1,0 +1,69 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.components {
+  .ut-tabs {
+    min-width: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--ut-space-1);
+    padding: var(--ut-space-1);
+    border: 1px solid var(--ut-color-border-subtle);
+    border-radius: var(--ut-radius-lg);
+    background: var(--ut-color-background-muted);
+  }
+
+  .ut-tabs__tab {
+    min-width: var(--ut-control-height-md);
+    min-height: var(--ut-control-height-md);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--ut-space-2);
+    padding: 0 var(--ut-space-3);
+    border: 0;
+    border-radius: var(--ut-radius-md);
+    appearance: none;
+    background: transparent;
+    color: var(--ut-color-text-secondary);
+    font: inherit;
+    font-size: var(--ut-font-size-md);
+    font-weight: var(--ut-font-weight-medium);
+    cursor: pointer;
+    transition:
+      color var(--ut-motion-duration-fast) ease,
+      background-color var(--ut-motion-duration-fast) ease,
+      transform var(--ut-motion-duration-fast) var(--ut-motion-easing-standard);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .ut-tabs__tab:not(:disabled):hover {
+      background: var(--ut-color-background-hover);
+      color: var(--ut-color-text-primary);
+    }
+  }
+
+  .ut-tabs__tab:focus-visible {
+    outline: none;
+  }
+
+  .ut-tabs__tab:active {
+    transform: none;
+  }
+
+  .ut-tabs__tab[aria-selected="true"] {
+    background: var(--ut-color-background-raised);
+    box-shadow: var(--ut-shadow-control);
+    color: var(--ut-color-text-primary);
+  }
+
+  .ut-tabs__tab:disabled {
+    color: var(--ut-color-text-disabled);
+    cursor: not-allowed;
+  }
+}

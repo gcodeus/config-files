@@ -1,0 +1,127 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.components {
+  .ut-card {
+    padding: var(--ut-space-4);
+    border: 1px solid var(--ut-color-border-subtle);
+    border-radius: var(--ut-radius-lg);
+    background: var(--ut-color-background-muted);
+    color: var(--ut-color-text-primary);
+  }
+
+  .ut-card[data-elevation="raised"] {
+    border-color: var(--ut-color-border-strong);
+    background: var(--ut-color-background-raised);
+    box-shadow: var(--ut-shadow-raised);
+  }
+
+  .ut-card__title {
+    margin: 0;
+    color: var(--ut-color-text-primary);
+    font-size: var(--ut-font-size-lg);
+    font-weight: var(--ut-font-weight-semibold);
+    line-height: var(--ut-line-height-normal);
+  }
+
+  .ut-card__description {
+    margin: var(--ut-space-1) 0 0;
+    color: var(--ut-color-text-secondary);
+    font-size: var(--ut-font-size-md);
+    line-height: var(--ut-line-height-normal);
+  }
+
+  .ut-list-row {
+    width: 100%;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    gap: var(--ut-space-3);
+    padding: var(--ut-space-2) var(--ut-space-3);
+    border: 0;
+    border-radius: var(--ut-radius-md);
+    appearance: none;
+    background: transparent;
+    color: var(--ut-color-text-primary);
+    font: inherit;
+    text-decoration: none;
+    text-align: start;
+    transition:
+      background-color var(--ut-motion-duration-fast) ease,
+      transform var(--ut-motion-duration-fast) var(--ut-motion-easing-standard);
+  }
+
+  button.ut-list-row,
+  a.ut-list-row {
+    cursor: pointer;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    button.ut-list-row:hover,
+    a.ut-list-row:hover {
+      background: var(--ut-color-list-row-hover);
+    }
+  }
+
+  button.ut-list-row:focus-visible,
+  a.ut-list-row:focus-visible {
+    outline: none;
+  }
+
+  button.ut-list-row:active,
+  a.ut-list-row:active {
+    background: var(--ut-color-neutral-action-background-hover);
+    transform: none;
+  }
+
+  .ut-list-row[aria-current="page"],
+  .ut-list-row[aria-selected="true"],
+  .ut-list-row[aria-checked="true"] {
+    background: var(--ut-color-list-row-selected);
+  }
+
+  .ut-list-row__icon {
+    width: var(--ut-icon-control-md);
+    height: var(--ut-icon-control-md);
+    display: grid;
+    flex: 0 0 var(--ut-icon-control-md);
+    place-items: center;
+    border-radius: var(--ut-radius-md);
+    background: var(--ut-color-background-muted);
+  }
+
+  .ut-list-row__content {
+    min-width: 0;
+    display: grid;
+    flex: 1 1 auto;
+    gap: var(--ut-space-1);
+  }
+
+  .ut-list-row__title {
+    overflow: hidden;
+    font-size: var(--ut-font-size-md);
+    font-weight: var(--ut-font-weight-semibold);
+    line-height: var(--ut-line-height-normal);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .ut-list-row__description {
+    overflow: hidden;
+    color: var(--ut-color-text-secondary);
+    font-size: var(--ut-font-size-sm);
+    line-height: var(--ut-line-height-normal);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .ut-list-row__meta {
+    flex: 0 0 auto;
+    color: var(--ut-color-text-secondary);
+  }
+}

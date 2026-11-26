@@ -1,0 +1,1364 @@
+{
+  "_legal": {
+    "copyright": "Copyright © 2026 Yevhen Tretiakov. All rights reserved.",
+    "notice": "This configuration contains proprietary information and is protected by copyright law. Unauthorized reproduction, redistribution, modification, or incorporation into third-party products is prohibited.",
+    "owner": "Yevhen Tretiakov",
+    "product": "UnTrap"
+  },
+  "catalogVersion": "1.0.27",
+  "effectSets": [
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_grayscale_channel_banner.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-app) yt-page-header-view-model .ytPageHeaderViewModelBannerContainer { filter: grayscale(1) !important; }"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_button_subscribe.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-app) yt-page-header-view-model yt-flexible-actions-view-model button-view-model:has(button[aria-label^=\"Subscrib\"])"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_channel_banner.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-app) yt-page-header-view-model .ytPageHeaderViewModelBannerContainer"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_channel_id.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-app) yt-page-header-view-model yt-content-metadata-view-model > .ytContentMetadataViewModelMetadataRow:nth-child(1)",
+        "html:has(ytm-app) yt-page-header-view-model yt-content-metadata-view-model > .ytContentMetadataViewModelDelimiter"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_channel_menu_button_search.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-app) yt-tab-group-shape yt-tab-shape.ytTabShapeLastTab"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_channel_menu_buttons_row.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-single-column-browse-results-renderer .single-column-browse-results-tab-bar"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_channel_name.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "yt-page-header-view-model yt-dynamic-text-view-model"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_channel_name_badge.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "yt-page-header-view-model yt-dynamic-text-view-model svg"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_channel_subscribers_counter.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-app) yt-page-header-view-model yt-content-metadata-view-model .ytContentMetadataViewModelMetadataRow:last-child .ytContentMetadataViewModelMetadataText:first-child",
+        "html:has(ytm-app) yt-page-header-view-model yt-content-metadata-view-model .ytContentMetadataViewModelMetadataRow:last-child .ytContentMetadataViewModelMetadataText:first-child + .ytContentMetadataViewModelDelimiter"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_channel_videos_counter.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-app) yt-page-header-view-model yt-content-metadata-view-model .ytContentMetadataViewModelMetadataRow:last-child .ytContentMetadataViewModelMetadataText:last-child",
+        "html:has(ytm-app) yt-page-header-view-model yt-content-metadata-view-model .ytContentMetadataViewModelMetadataRow:last-child .ytContentMetadataViewModelMetadataText:first-child + .ytContentMetadataViewModelDelimiter"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_home_tab_section_featured_channels.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-shelf-renderer:has(a.YtmCompactMediaItemImage[href*='/@'])"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_home_tab_section_for_you.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-item-section-renderer:has(ytm-horizontal-card-list-renderer)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_home_tab_section_live.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-shelf-renderer:has(a[href*=\"live_view=\"].shelf-header-endpoint)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_home_tab_section_playlist.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-app) ytm-shelf-renderer:has(ytm-compact-playlist-renderer)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_home_tab_section_popular_videos.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-shelf-renderer:has(a[href*=\"/videos?view=0&sort=p\"].shelf-header-endpoint)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_home_tab_section_releases.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-shelf-renderer:has(a[href*=\"/releases\"].shelf-header-endpoint)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_home_tab_section_shorts.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-reel-shelf-renderer"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_home_tab_section_videos.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-shelf-renderer:has(a[href*=\"/videos?view=0&sort=dd\"].shelf-header-endpoint)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_links.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "yt-page-header-view-model yt-attribution-view-model"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_tagline.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "yt-page-header-view-model yt-description-preview-view-model"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_page_grayscale_channel_avatar.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "yt-page-header-renderer yt-decorated-avatar-view-model { filter: grayscale(1) !important; }"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_page_hide_channel_avatar.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "yt-page-header-renderer yt-decorated-avatar-view-model"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_global_add_summarize_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-app) #summarizeButtonContainer { display: flex !important; width: auto !important; justify-content: flex-end !important; margin: 8px 16px 12px !important; }"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_global_hide_all_ads.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "yt-mealbar-promo-renderer",
+        "ad-slot-renderer",
+        "ytm-promoted-video-renderer"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_global_hide_all_shorts.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-rich-section-renderer:has(a[href^=\"/shorts/\"])",
+        "ytm-rich-item-renderer:has(a[href^=\"/shorts/\"])",
+        "ytm-shorts-lockup-view-model-v2:has(a[href^=\"/shorts/\"])",
+        "ytm-shorts-lockup-view-model:has(a[href^=\"/shorts/\"])"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_global_hide_pop_ups.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-paper-dialog"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_global_show_native_video_player.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-custom-control",
+        ".html5-video-player div:not(:empty):not(.html5-video-container):not(.html5-video-player) { z-index: auto !important; }",
+        ".html5-video-player div:empty { transform: none !important; z-index: -1 !important; }",
+        ".html5-video-container div:empty { transform: none !important; z-index: -1 !important; }",
+        "video { cursor: auto !important; pointer-events: auto !important; z-index: 2000 !important; }",
+        "video::-webkit-media-controls { display: revert !important; -webkit-appearance: revert !important; }",
+        "video::-webkit-media-controls-panel { display: revert !important; -webkit-appearance: revert !important; }",
+        "video::-webkit-media-controls-panel-container { display: revert !important; -webkit-appearance: revert !important; }",
+        "video::-webkit-media-controls-start-playback-button { display: revert !important; -webkit-appearance: revert !important; }",
+        ".html5-video-container div:not(:empty):not(.html5-video-container):not(.html5-video-player) { transform: none !important; z-index: -1 !important; }",
+        ".html5-video-player { cursor: auto !important; pointer-events: auto !important; z-index: 2147483645 !important; }",
+        ".html5-video-container { cursor: auto !important; pointer-events: auto !important; z-index: 2147483646 !important; }",
+        "video { cursor: auto !important; pointer-events: auto !important; z-index: 2147483647 !important; }",
+        "yt-progress-bar"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_disable_logo_link.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-mobile-topbar-renderer#header-bar button[aria-label=\"YouTube Home\"] { pointer-events: none !important; }"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_grayscale_logo.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-mobile-topbar-renderer#header-bar ytm-home-logo { filter: grayscale(1) !important; }"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_hide_filter_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-mobile-topbar-renderer .search-filter-icon"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_hide_logo.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-mobile-topbar-renderer#header-bar ytm-home-logo"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_hide_logo_wordmark.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-mobile-topbar-renderer#header-bar ytm-home-logo svg g[id*=\"youtube-paths_yt\"]"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_hide_menu_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-mobile-topbar-renderer button[aria-label=\"More options\"]",
+        ".mobile-topbar-header-voice-search-button { margin-right: 12px !important; }"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_hide_top_header.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-mobile-topbar-renderer#header-bar"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_hide_voice_search_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".mobile-topbar-header-voice-search-button"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_mobile_hide_search_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-mobile-topbar-renderer button:has(path[d*=\"M11 2a9 9 0 105.641 16.01.966.966 0 00.152.197l3.5 3.5a1 1 0 101.414-1.414l-3.5-3.5a1 1 0 00-.197-.153A8.96 8.96 0 0020 11a9 9 0 00-9-9Zm0 2a7 7 0 110 14 7 7 0 010-14Z\"])"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_hide_video_card_author_name.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-badge-and-byline-renderer .YtmBadgeAndBylineRendererItemByline:first-child",
+        "ytm-badge-and-byline-renderer .YtmBadgeAndBylineRendererSeparator:nth-child(2)",
+        "ytm-app yt-lockup-metadata-view-model .ytContentMetadataViewModelMetadataRow > span:first-child",
+        "ytm-app yt-lockup-metadata-view-model .ytContentMetadataViewModelMetadataRow > span:first-child + .ytContentMetadataViewModelDelimiter"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_hide_video_card_badges.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-app yt-closed-captions-toggle-button",
+        "ytm-video-with-context-renderer ytm-badge-and-byline-renderer ytm-badge-supported-renderer"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_hide_video_card_grayscale_author_avatar.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-video-with-context-renderer ytm-channel-thumbnail-with-link-renderer { filter: grayscale(1) !important; }",
+        "ytm-video-with-context-renderer ytw-channel-thumbnail-with-link-renderer { filter: grayscale(1) !important; }",
+        "ytm-compact-playlist-renderer ytm-channel-thumbnail-with-link-renderer { filter: grayscale(1) !important; }",
+        "ytm-rich-item-renderer .ytLockupMetadataViewModelAvatar { filter: grayscale(1) !important; }"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_hide_video_card_hide_author_avatar.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-video-with-context-renderer ytm-channel-thumbnail-with-link-renderer",
+        "ytm-video-with-context-renderer ytw-channel-thumbnail-with-link-renderer",
+        "ytm-compact-playlist-renderer ytm-channel-thumbnail-with-link-renderer",
+        "ytm-media-item .media-item-info { margin-left: 0px !important; }",
+        ".video-thumbnail-overlay-bottom-icon-text c3-icon { margin-left: 0px !important; }",
+        "ytm-rich-item-renderer .ytLockupMetadataViewModelAvatar"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_hide_video_card_live_badges.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-thumbnail-overlay-time-status-renderer[data-style=\"LIVE\"]",
+        "yt-thumbnail-overlay-badge-view-model:has(.ytBadgeShapeThumbnailLive)",
+        "badge-shape.ytBadgeShapeLive"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_home_disable_infinity_scroll.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-app ytm-continuation-item-renderer"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_home_hide_banners_ads_with_close.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FEwhat_to_watch\"]) ytm-browse ytm-rich-grid-renderer ytm-rich-item-renderer:has(ytm-feed-nudge-renderer)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_home_hide_header_with_categories.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FEwhat_to_watch\"]) .rich-grid-renderer-header.rich-grid-sticky-header"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_home_hide_shorts_trending_etc.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FEwhat_to_watch\"]) ytm-browse:not(:has(.feed-nudge-wrapper)) ytm-rich-grid-renderer .rich-grid-renderer-contents ytm-rich-section-renderer"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_home_hide_suggestion_mixes.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FEwhat_to_watch\"]) ytm-browse ytm-rich-item-renderer:has(a[href*=\"list\"])"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_home_hide_suggestions.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FEwhat_to_watch\"]) .rich-grid-renderer-contents",
+        "html:has(div[tab-identifier=\"FEwhat_to_watch\"]) .rich-grid-renderer-header.rich-grid-sticky-header"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_home_hide_watched_videos.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FEwhat_to_watch\"]) ytm-browse ytm-rich-item-renderer:has(.ytThumbnailOverlayProgressBarHostWatchedProgressBarSegment)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_home_mobile_hide_explore_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FEwhat_to_watch\"]) ytm-chip-cloud-chip-renderer[chip-style=\"STYLE_EXPLORE_LAUNCHER_CHIP\"]"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_metrics_hide_comments_count.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-comments-entry-point-header-renderer .comments-entry-point-header-count",
+        "html:has(ytm-watch) ytm-engagement-panel-section-list-renderer .engagement-panel-section-list-title-and-context-wrapper .engagement-panel-section-list-header-context",
+        "html:has(ytm-watch) .ytCarouselTitleViewModelHost .ytCarouselTitleViewModelSubtitle"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_metrics_hide_time_since_video_published.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-badge-and-byline-renderer .YtmBadgeAndBylineRendererItemByline:last-child",
+        "ytm-badge-and-byline-renderer .YtmBadgeAndBylineRendererItemByline:nth-child(3) + .YtmBadgeAndBylineRendererSeparator",
+        "ytm-app yt-lockup-metadata-view-model .ytContentMetadataViewModelMetadataRow > span:last-child"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_metrics_hide_views.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-badge-and-byline-renderer .YtmBadgeAndBylineRendererItemByline:nth-child(3)",
+        "ytm-badge-and-byline-renderer .YtmBadgeAndBylineRendererSeparator:nth-child(2)",
+        "ytm-app yt-lockup-metadata-view-model .ytContentMetadataViewModelMetadataRow > span:nth-child(3)",
+        "ytm-app yt-lockup-metadata-view-model .ytContentMetadataViewModelMetadataRow > span:nth-child(3) + .ytContentMetadataViewModelDelimiter"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_bar_hide_previous_searches.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-app yt-searchbox .ytSuggestionComponentSuggestion:has(a.ytSuggestionComponentRemoveLink)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_bar_hide_suggestions.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-app yt-searchbox .ytSuggestionComponentSuggestion:has(.ytSuggestionComponentQueryBuilderButton)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_hide_ads_promoted_websites.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-search ad-slot-renderer"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_hide_results_channels.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-search ytm-compact-channel-renderer"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_hide_results_playlists.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-search ytm-compact-radio-renderer:has(a[href*=\"list\"])",
+        "ytm-search ytm-compact-playlist-renderer:has(a[href*=\"list\"])"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_hide_results_shorts.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-search ytm-reel-shelf-renderer",
+        "ytm-search ytm-video-with-context-renderer:has(a[href*=\"shorts\"])",
+        "ytm-search ytm-shorts-lockup-view-model:has(a[href*=\"/shorts/\"])",
+        "ytm-search grid-shelf-view-model:has(ytm-shorts-lockup-view-model a[href*=\"/shorts/\"])"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_hide_watched_videos.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-search ytm-video-with-context-renderer:has(.YtmThumbnailOverlayResumePlaybackRendererThumbnailOverlayResumePlaybackProgress)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_channel_exclude_avatar.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(shorts-page) yt-decorated-avatar-view-model"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_channel_user_exclude_name.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(shorts-page) .ytReelChannelBarViewModelChannelName a"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_comments_exclude_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(shorts-page) reel-action-bar-view-model button-view-model:has(button[aria-label*=' comments'])"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_comments_exclude_count.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(shorts-page) reel-action-bar-view-model button-view-model:has(button[aria-label*=' comments']) .ytSpecButtonShapeWithLabelLabel"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_dislike_exclude_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(shorts-page) reel-action-bar-view-model dislike-button-view-model"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_dislike_share_exclude_labels.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(shorts-page) reel-action-bar-view-model dislike-button-view-model .ytSpecButtonShapeWithLabelLabel",
+        "html:has(shorts-page) reel-action-bar-view-model button-view-model:has(button[aria-label^='Share']) .ytSpecButtonShapeWithLabelLabel"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_exclude_description.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(shorts-page) yt-shorts-video-title-view-model"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_like_exclude_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(shorts-page) reel-action-bar-view-model like-button-view-model"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_likes_exclude_count.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(shorts-page) shorts-video like-button-view-model .ytSpecButtonShapeWithLabelLabel"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_more_exclude_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(shorts-page) ytm-reel-player-overlay-renderer .reel-player-overlay-top-bar button[aria-label='More actions']"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_share_exclude_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(shorts-page) reel-action-bar-view-model button-view-model:has(button[aria-label^='Share'])"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_sound_exclude_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(shorts-page) reel-action-bar-view-model pivot-button-view-model"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_subscribe_exclude_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(shorts-page) .ytReelChannelBarViewModelReelSubscribeButton"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_button_home.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-pivot-bar-renderer ytm-pivot-bar-item-renderer:has(.pivot-bar-item-tab.pivot-w2w)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_button_library.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-pivot-bar-renderer ytm-pivot-bar-item-renderer:has(.pivot-bar-item-tab.pivot-you)",
+        "ytm-pivot-bar-renderer ytm-pivot-bar-item-renderer:has(.pivot-bar-item-tab.pivot-library)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_button_shorts.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-pivot-bar-renderer ytm-pivot-bar-item-renderer:has(.pivot-bar-item-tab.pivot-shorts)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_button_subscriptions.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-pivot-bar-renderer ytm-pivot-bar-item-renderer:has(.pivot-bar-item-tab.pivot-subs)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_entire_sidebar.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-pivot-bar-renderer:has(.pivot-bar-item-tab)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_subscriptions_grayscale_channels_list.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-browse:has(div[tab-identifier=\"FEsubscriptions\"]) ytm-channel-list-sub-menu-renderer { filter: grayscale(1) !important; }"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_subscriptions_hide_channels_list.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-browse:has(div[tab-identifier=\"FEsubscriptions\"]) ytm-channel-list-sub-menu-renderer"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_subscriptions_hide_live_videos.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-browse:has(div[tab-identifier=\"FEsubscriptions\"]) ytm-rich-item-renderer:has(ytm-thumbnail-overlay-time-status-renderer[data-style=\"LIVE\"])"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_subscriptions_hide_shorts.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-browse:has(div[tab-identifier=\"FEsubscriptions\"]) ytm-item-section-renderer:has(a[href*=\"shorts\"])",
+        "ytm-browse:has(div[tab-identifier=\"FEsubscriptions\"]) ytm-reel-shelf-renderer"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_subscriptions_hide_subscriptions_live_dots.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-browse:has(div[tab-identifier=\"FEsubscriptions\"]) ytm-channel-list-sub-menu-renderer ytm-channel-list-sub-menu-avatar-renderer[status=\"live\"]::after"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_subscriptions_hide_subscriptions_notifications_dots.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-browse:has(div[tab-identifier=\"FEsubscriptions\"]) ytm-channel-list-sub-menu-renderer ytm-channel-list-sub-menu-avatar-renderer[status=\"unread\"]::after"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_subscriptions_hide_upcoming_videos.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-browse:has(div[tab-identifier=\"FEsubscriptions\"]) ytm-rich-item-renderer:has(ytm-thumbnail-overlay-time-status-renderer[data-style=\"UPCOMING\"])"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_subscriptions_hide_watched_videos.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-browse:has(div[tab-identifier=\"FEsubscriptions\"]) ytm-rich-item-renderer:has(.thumbnail-overlay-resume-playback-progress)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_card_display_full_title.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-rich-item-renderer h3 a{ overflow: visible !important; max-height: unset !important; -webkit-box-orient: initial !important; }",
+        "ytm-video-with-context-renderer h3.media-item-headline { overflow: visible !important; max-height: unset !important; -webkit-box-orient: initial !important; }"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_card_hide_includes_paid_promotion.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-paid-content-overlay-renderer"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_card_hide_menu_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-rich-item-renderer .media-item-menu { visibility: hidden !important; }",
+        "ytm-video-with-context-renderer .media-item-menu { visibility: hidden !important; }"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_card_hide_thumbnail.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-hero-playlist-thumbnail-renderer",
+        ".video-thumbnail-img",
+        "ytm-thumbnail-cover > span",
+        ".video-preview-shim",
+        ".ShortsLockupViewModelHostThumbnailContainer",
+        "ytm-thumbnail-cover { overflow: inherit !important; }",
+        "ytm-shorts-lockup-view-model { height: inherit !important; }",
+        "ytm-thumbnail-overlay-time-status-renderer { display: block !important; margin: 0px !important; }",
+        ".ShortsLockupViewModelHostInlineMetadata { background: none !important; }",
+        "ytm-thumbnail-overlay-time-status-renderer { position: static !important; }",
+        ".video-thumbnail-overlay-bottom-left-right-group { position: static !important; }",
+        ".ShortsLockupViewModelHostInlineMetadata { position: static !important; }",
+        "ytm-thumbnail-cover { padding-bottom: 0px !important; height: inherit !important; width: inherit !important; }",
+        "ytm-compact-thumbnail { padding-bottom: 0px !important; height: inherit !important; width: inherit !important; }",
+        "ytm-compact-thumbnail .video-thumbnail-overlay-bottom-group { position: static !important; }",
+        "ytm-thumbnail-overlay-time-status-renderer badge-shape { background-color: inherit !important;  padding: 0px !important; line-height: inherit !important; }",
+        "ytm-media-item:has(ytm-thumbnail-cover) { flex-direction: column !important; }",
+        "ytm-media-item:has(ytm-thumbnail-cover) .details { padding: 0px !important; margin: 0px !important; }",
+        "ytm-video-preview",
+        "ytm-thumbnail-overlay-resume-playback-renderer",
+        "ytm-media-item { padding: 12px !important; }",
+        "ytm-media-item .video-thumbnail-container-large:before { padding-top: 0px !important; }",
+        "ytm-playlist-card-renderer .stacked { border: none !important; }",
+        "ytm-media-item .stacked { border: none !important; }",
+        ".compact-media-item { display: flex !important; flex-direction: column !important; }",
+        "ytm-compact-thumbnail { justify-content: left !important; }",
+        ".compact-media-item-metadata-content { padding: 0px !important; }",
+        ".video-thumbnail-overlay-bottom-icon-text { position: static !important; }",
+        "yt-collections-stack :is(.collections-stack-wiz__collection-stack2, .collections-stack-wiz__collection-stack1)",
+        "yt-collections-stack .video-thumbnail-overlay-bottom-icon-text { margin: 0 !important; justify-content: left !important; background: none !important; }",
+        ".media-item-thumbnail-container.stacked { margin-top: 0px !important; margin-left: 0px !important; }",
+        "ytm-thumbnail-cover.stacked { justify-content: left !important; }"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_card_hide_title.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-compact-playlist-renderer h3",
+        "ytm-rich-item-renderer h3",
+        "ytm-video-with-context-renderer h3"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_card_hide_video_duration.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".ytInlinePlayerControlsTimeDisplay",
+        "yt-thumbnail-overlay-badge-view-model .ytBadgeShapeThumbnailDefault"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_card_mirror_thumbnail.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".compact-media-item-image img { transform: scale(-1, 1) !important; }",
+        "ytm-compact-playlist-renderer .media-item-thumbnail-container img { transform: scale(-1, 1) !important; }",
+        ".amsterdam-playlist-thumbnail-wrapper img { transform: scale(-1, 1) !important; }",
+        "ytm-video-with-context-renderer .media-item-thumbnail-container img { transform: scale(-1, 1) !important; }",
+        "ytm-compact-video-renderer .video-thumbnail-container-compact img { transform: scale(-1, 1) !important; }"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_card_remove_corner_radius.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-compact-thumbnail.video-thumbnail-container-compact-rounded { border-radius: 0px !important; }",
+        ".collections-stack-wiz__collection-stack2 { border-radius: 0px !important; }",
+        ".collections-stack-wiz__collection-stack1 { border-radius: 0px !important; }"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_card_title_case.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        {
+          "id": "default",
+          "styles": [
+            "ytm-video-with-context-renderer h3.media-item-headline { text-transform: none !important; }"
+          ]
+        },
+        {
+          "id": "lowerCase",
+          "styles": [
+            "ytm-video-with-context-renderer h3.media-item-headline { text-transform: lowercase !important; }"
+          ]
+        },
+        {
+          "id": "upperCase",
+          "styles": [
+            "ytm-video-with-context-renderer h3.media-item-headline { text-transform: uppercase !important; }"
+          ]
+        },
+        {
+          "id": "capitalize",
+          "styles": [
+            "ytm-video-with-context-renderer h3.media-item-headline { text-transform: capitalize !important; }"
+          ]
+        }
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_grayscale_comments_profile_pictures.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-comment-thread-renderer .YtmCommentRendererIconContainer { filter: grayscale(1) !important; }",
+        "html:has(ytm-watch) comments-entry-point-teaser-view-model yt-avatar-shape { filter: grayscale(1) !important; }"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_grayscale_creator_avatar.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-watch ytm-slim-video-metadata-section-renderer ytm-profile-icon { filter: grayscale(1) !important; }",
+        "html:has(ytm-watch) ytm-engagement-panel ytm-profile-icon { filter: grayscale(1) !important; }",
+        "ytm-video-description-infocards-section-renderer .ytm-infocards-channel-details-thumbnail { filter: grayscale(1) !important; }"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_grayscale_video_player.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) video { filter: grayscale(1) !important; }"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_all_buttons_under_player.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-slim-video-action-bar-renderer",
+        "html:has(ytm-watch) .watch-below-the-player ytm-subscribe-button-renderer"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_badge_fundraiser.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) badge-shape.ytBadgeShapeCommerce"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_button_like_dislike.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-slim-video-action-bar-renderer like-button-view-model",
+        "html:has(ytm-watch) ytm-slim-video-action-bar-renderer dislike-button-view-model"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_button_report.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-slim-video-action-bar-renderer button-view-model:has(path[d*=\"m4 2.999-.146.073A1.55 1.55 0 003 4.454v16.545a1 1 0 102 0v-6.491a7.26 7.26 0 016.248.115l.752.376a8.94 8.94 0 008 0l.145-.073c.524-.262.855-.797.855-1.382V4.458a1.21 1.21 0 00-1.752-1.083 7.26 7.26 0 01-6.496 0L12 2.999a8.94 8.94 0 00-8 0Zm7.105 1.79v-.002l.752.376A9.26 9.26 0 0019 5.641v7.62a6.95 6.95 0 01-6.105-.052l-.752-.376A9.261 9.261 0 005 12.355v-7.62a6.94 6.94 0 016.105.054Z\"])"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_button_save.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-slim-video-action-bar-renderer button-view-model:has(path[d*=\"M19 2H5a2 2 0 00-2 2v16.887c0 1.266 1.382 2.048 2.469 1.399L12 18.366l6.531 3.919c1.087.652 2.469-.131 2.469-1.397V4a2 2 0 00-2-2ZM5 20.233V4h14v16.233l-6.485-3.89-.515-.309-.515.309L5 20.233Z\"])"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_button_share.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-slim-video-action-bar-renderer button-view-model:has(path[d*=\"M10 3.158V7.51c-5.428.223-8.27 3.75-8.875 11.199-.04.487-.07.975-.09 1.464l-.014.395c-.014.473.578.684.88.32.302-.368.61-.73.925-1.086l.244-.273c1.79-1.967 3-2.677 4.93-2.917a18.011 18.011 0 012-.112v4.346a1 1 0 001.646.763l9.805-8.297 1.55-1.31-1.55-1.31-9.805-8.297A1 1 0 0010 3.158Zm2 6.27v.002-4.116l7.904 6.688L12 18.689v-4.212l-2.023.024c-1.935.022-3.587.17-5.197 1.024a9 9 0 00-1.348.893c.355-1.947.916-3.39 1.63-4.425 1.062-1.541 2.607-2.385 5.02-2.485L12 9.428Z\"])"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_button_subscribe.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) .watch-below-the-player ytm-subscribe-button-renderer"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_comment_action_buttons.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) .engagement-panel-comments-section ytm-comment-renderer .YtmCommentRendererDetails"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_comment_add_textfield.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) .engagement-panel-comments-section ytm-comment-simplebox-renderer"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_comment_likes_count.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) .engagement-panel-comments-section ytm-comment-renderer .YtmCommentRendererDetails > .YtmCommentRendererIcons:first-of-type .YtmCommentRendererCount"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_comments.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-item-section-renderer:has(ytm-comments-entry-point-header-renderer)",
+        "ytm-item-section-renderer:has(> ytm-comments-header-renderer > ytm-comment-simplebox-renderer)",
+        "html:has(ytm-watch) .ytVideoMetadataCarouselViewModelHost"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_comments_profile_pictures.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-comment-thread-renderer .YtmCommentRendererIconContainer",
+        "html:has(ytm-watch) comments-entry-point-teaser-view-model yt-avatar-shape"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_comments_published_time.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-comment-thread-renderer .YtmCommentRendererPublishedTime"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_comments_replies.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-comment-replies-renderer",
+        "ytm-comment-thread-renderer .comment-icons:has(path[d*=\"2h16v20l-5-5H4\"])"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_comments_replies_count.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) .engagement-panel-comments-section ytm-comment-renderer .YtmCommentRendererDetails > .YtmCommentRendererIcons:last-of-type .YtmCommentRendererCount"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_comments_usernames.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-comment-thread-renderer .YtmCommentRendererTitle"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_creator_avatar.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-watch ytm-slim-video-metadata-section-renderer ytm-profile-icon",
+        "html:has(ytm-watch) ytm-engagement-panel ytm-profile-icon",
+        "ytm-video-description-infocards-section-renderer .ytm-infocards-channel-details-thumbnail"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_creator_subscribers_counter.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-slim-owner-renderer .slim-owner-subtitle .ytAttributedStringHost",
+        "html:has(ytm-watch) ytm-video-description-infocards-section-renderer .ytm-video-description-infocards-section-subtitle"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_creator_username.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-slim-video-information-renderer .slim-video-information-channel-name",
+        "html:has(ytm-watch) ytm-video-description-header-renderer .reel-player-header-channel-title",
+        "html:has(ytm-watch) ytm-video-description-infocards-section-renderer .ytm-video-description-infocards-section-title"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_includes_paid_promotion.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) .ytmPaidContentOverlayHost"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_related_playlists.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-compact-radio-renderer:has(yt-collections-stack)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_related_videos.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-item-section-renderer[section-identifier=\"related-items\"]",
+        "html:has(ytm-watch) ytm-single-column-watch-next-results-renderer ytm-item-section-renderer[section-identifier=\"related-items\"]:nth-child(2) { display: flex !important; visibility: hidden !important; }"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_related_watched_videos.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-item-section-renderer[section-identifier=\"related-items\"] ytm-video-with-context-renderer:has(ytm-thumbnail-overlay-resume-playback-renderer)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_shorts_from_sidebar.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-item-section-renderer[section-identifier=\"related-items\"] ytm-video-with-context-renderer:has(a[href*=\"shorts/\"])",
+        "html:has(ytm-watch) ytm-item-section-renderer[section-identifier=\"related-items\"] ytm-reel-shelf-renderer",
+        "html:has(ytm-watch) ytm-item-section-renderer[section-identifier=\"related-items\"]:has(ytm-reel-shelf-renderer)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_shorts_in_description.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-engagement-panel ytm-reel-shelf-renderer"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_video_description_hashtags.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-slim-video-information-renderer .slim-video-metadata-information-inline-badge badge-shape",
+        "html:has(ytm-watch) ytm-structured-description-content-renderer a[href*=\"hashtag\"]"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_video_likes_counter.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-slim-video-information-renderer .slim-video-information-like-count",
+        "html:has(ytm-watch) .watch-below-the-player segmented-like-dislike-button-view-model like-button-view-model .ytSpecButtonShapeNextIcon { margin-left: 0px !important; margin-right: 0px !important; }"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_video_show_more_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) .slim-video-information-show-more",
+        "html:has(ytm-watch) ytm-slim-video-information-renderer { pointer-events: none !important; }"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_video_title.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-slim-video-information-renderer .slim-video-information-title",
+        "html:has(ytm-watch) ytm-video-description-header-renderer .title"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_video_views_and_published.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-slim-video-information-renderer .slim-video-information-upload-info",
+        "html:has(ytm-watch) ytm-video-description-header-renderer .factoids > ytm-factoid-renderer"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_mobile_hide_ads_under_video_player.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) ytm-promoted-sparkles-web-renderer",
+        "html:has(ytm-watch) ytm-companion-slot"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_autoplay_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) button.ytwAutonavToggleButtonHost"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_chapters_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) player-bottom-controls player-time-display button.ytwPlayerTimeDisplayPill"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_full_screen_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) player-bottom-controls button.fullscreen-icon { visibility: hidden !important; }"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_play_next_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) player-middle-controls button[aria-label=\"Next video\"] { visibility: hidden !important; }"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_play_previous_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) player-middle-controls button[aria-label=\"Previous video\"] { visibility: hidden !important; }"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_settings_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) player-top-controls .player-settings-icon"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_video_time.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytm-watch) player-bottom-controls .ytwPlayerTimeDisplayHost > .ytwPlayerTimeDisplayPill:has(.ytwPlayerTimeDisplayTimeDelimiter)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_you_page_hide_account_avatar.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FElibrary\"]) yt-decorated-avatar-view-model"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_you_page_hide_all_sections.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FElibrary\"]) ytm-item-section-renderer:has(ytm-horizontal-card-list-renderer)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_you_page_hide_button_feedback.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FElibrary\"]) ytm-compact-link-renderer:has(path[d*=\"M19 2H5a4 4 0 00-4 4v10a4 4 0 004 4h2v1.604a1.41 1.41 0 002.095 1.232L14.2 20H19a4 4 0 004-4V6a4 4 0 00-4-4ZM5 4h14a2 2 0 012 2v10a2 2 0 01-2 2h-5.318l-.453.252L9 20.6V18H5a2 2 0 01-2-2V6a2 2 0 012-2Zm7 2a1 1 0 00-1 1v4.5a1 1 0 002 0V7a1 1 0 00-1-1Zm0 7.75a1.25 1.25 0 100 2.5 1.25 1.25 0 000-2.5Z\"])"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_you_page_hide_button_help.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FElibrary\"]) a.YtmCompactLinkRendererEndpoint[href*=\"support.google\"]"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_you_page_hide_button_premium.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FElibrary\"]) a.YtmCompactLinkRendererEndpoint[href*=\"premium\"]"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_you_page_hide_channel_id.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FElibrary\"]) .ytContentMetadataViewModelMetadataRow .ytContentMetadataViewModelMetadataText:first-child",
+        "html:has(div[tab-identifier=\"FElibrary\"]) .ytContentMetadataViewModelMetadataRow .ytContentMetadataViewModelMetadataText:first-child + .ytContentMetadataViewModelDelimiter"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_you_page_hide_channel_name.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FElibrary\"]) .dynamicTextViewModelH1"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_you_page_hide_footer_buttons.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FElibrary\"]) ytm-item-section-renderer:has(ytm-compact-link-renderer)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_you_page_hide_google_account_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FElibrary\"]) button-view-model:has(a[href*=\"https://myaccount.google.com/\"])"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_you_page_hide_my_info.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FElibrary\"]) yt-page-header-view-model"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_you_page_hide_section_history.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FElibrary\"]) ytm-item-section-renderer:has(a[href*=\"feed/history\"])"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_you_page_hide_section_playlists.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FElibrary\"]) ytm-item-section-renderer:has(ytm-playlist-card-renderer)"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_you_page_hide_section_your_movies.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FElibrary\"]) a.YtmCompactLinkRendererEndpoint[href*=\"/feed/storefront\"]"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_you_page_hide_section_your_videos.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FElibrary\"]) ytm-compact-link-renderer > a[href*=\"/channel/\"]",
+        "html:has(div[tab-identifier=\"FElibrary\"]) ytm-compact-link-renderer > a[href*=\"/create_channel\"][href*=\"upsell=channel\"]"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_you_page_hide_switch_account_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FElibrary\"]) button-view-model:has(button[aria-label=\"Switch account\"])"
+      ],
+      "platform": "mobile"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_you_page_hide_view_channel_button.mobile.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(div[tab-identifier=\"FElibrary\"]) yt-content-metadata-view-model a",
+        "html:has(div[tab-identifier=\"FElibrary\"]) .yt-content-metadata-view-model__metadata-row .yt-content-metadata-view-model__metadata-text:first-child + .yt-content-metadata-view-model__delimiter"
+      ],
+      "platform": "mobile"
+    }
+  ],
+  "platform": "mobile",
+  "productId": "untrap",
+  "schemaVersion": 1
+}

@@ -1,0 +1,158 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/** UnTrapGroup — Copyright © 2026 Yevhen Tretiakov. All rights reserved. */
+
+/* Native text-button contract. Explicit opt-in keeps legacy controls and other
+   products unchanged while callers migrate to the shared Button API. Unlayered
+   rules protect the component from content-page button resets. */
+.ut-button[data-ut-button] {
+  --button-bg: var(--button-secondary-bg);
+  --button-hover: var(--button-secondary-hover);
+  --button-pressed: var(--button-secondary-pressed);
+  --button-border: var(--button-secondary-border);
+  --button-text: var(--ut-color-text-primary);
+  --button-height: 44px;
+  --button-font: 14px;
+  --button-padding: 20px;
+  box-sizing: border-box;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: auto;
+  max-width: 100%;
+  min-width: 0;
+  min-height: var(--button-height);
+  padding: 10px var(--button-padding);
+  margin: var(--button-margin, 0);
+  border: 1px solid var(--button-border);
+  border-radius: var(--ut-radius-compact-surface);
+  background: var(--button-bg);
+  color: var(--button-text);
+  font-family: inherit;
+  font-size: var(--button-font);
+  font-weight: 600;
+  line-height: 20px;
+  text-transform: none;
+  text-decoration: none;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  box-shadow: none;
+  transform: none;
+  opacity: 1;
+  transition: background-color 120ms ease, color 120ms ease;
+}
+.ut-button[data-ut-button][data-variant="primary"] {
+  --button-bg: var(--button-primary-bg);
+  --button-hover: var(--button-primary-hover);
+  --button-pressed: var(--button-primary-pressed);
+  --button-border: transparent;
+}
+.ut-button[data-ut-button][data-variant="protective"] {
+  --button-bg: var(--button-protective-bg);
+  --button-hover: var(--button-protective-hover);
+  --button-pressed: var(--button-protective-pressed);
+  --button-border: transparent;
+}
+.ut-button[data-ut-button][data-variant="destructive"] {
+  --button-bg: var(--button-destructive-bg);
+  --button-hover: var(--button-destructive-hover);
+  --button-pressed: var(--button-destructive-pressed);
+  --button-border: var(--button-destructive-border);
+  --button-text: var(--button-destructive-text);
+}
+.ut-button[data-ut-button][data-variant="text"] {
+  --button-bg: transparent;
+  --button-hover: transparent;
+  --button-pressed: transparent;
+  --button-border: transparent;
+  --button-text: var(--ut-color-text-secondary);
+}
+.ut-button[data-ut-button][data-size="large"] {
+  --button-height: 48px;
+  --button-font: 15px;
+  --button-padding: 24px;
+}
+.ut-button[data-ut-button][data-block] { width: 100%; }
+.ut-button[data-ut-button][hidden] { display: none !important; }
+.ut-button[data-ut-button]::before,
+.ut-button[data-ut-button]::after { content: none; display: none; }
+@media (hover: hover) {
+  .ut-button[data-ut-button]:not(:disabled):not([aria-disabled="true"]):hover {
+    background: var(--button-hover);
+    color: var(--button-text);
+    transform: none;
+    box-shadow: none;
+  }
+  .ut-button[data-ut-button][data-variant="text"]:not(:disabled):not([aria-disabled="true"]):hover {
+    color: var(--ut-color-text-primary);
+  }
+}
+.ut-button[data-ut-button]:not(:disabled):not([aria-disabled="true"]):active {
+  background: var(--button-pressed);
+  transform: none;
+  box-shadow: none;
+}
+.ut-button[data-ut-button]:focus-visible {
+  outline: 2px solid var(--ut-color-focus-ring);
+  outline-offset: 3px;
+}
+.ut-button[data-ut-button]:is(:disabled, [aria-disabled="true"]) {
+  background: var(--button-disabled-bg);
+  border-color: var(--button-disabled-border);
+  color: var(--button-disabled-text);
+  opacity: var(--ut-button-disabled-opacity, 1);
+  cursor: var(--ut-button-disabled-cursor, not-allowed);
+}
+.ut-button[data-ut-button][data-variant="text"]:is(:disabled, [aria-disabled="true"]) {
+  background: transparent;
+  border-color: transparent;
+}
+.ut-button[data-ut-button] .ut-button__icon {
+  display: inline-flex;
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+}
+.ut-button[data-ut-button] .ut-button__icon > * { width: 16px; height: 16px; font-size: 16px; }
+.ut-button[data-ut-button][data-loading="true"] { cursor: wait; }
+.ut-button[data-ut-button][data-loading="true"] > * { opacity: 0; }
+.ut-button[data-ut-button][data-loading="true"]::after {
+  content: "";
+  display: block;
+  position: absolute;
+  inset: calc(50% - 8px) auto auto calc(50% - 8px);
+  box-sizing: border-box;
+  width: 16px;
+  height: 16px;
+  border: 2px solid currentColor;
+  border-inline-end-color: transparent;
+  border-radius: 50%;
+  animation: ut-button-spin 700ms linear infinite;
+}
+@keyframes ut-button-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .ut-button[data-ut-button] { transition: none; }
+  .ut-button[data-ut-button][data-loading="true"]::after { animation: none; }
+}
+.ut-button-group {
+  display: flex;
+  justify-content: flex-end;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.ut-button-group > .ut-button[data-ut-button]:not([data-block]) { flex: 0 1 auto; width: auto; }
+
+/* Dialog pairs fill equal grid tracks; keep the dialog's responsive stack rules. */
+.ut-dialog__actions:has(> .ut-button:nth-child(2):last-child) { display: grid; }
+.ut-dialog__actions:has(> .ut-button:nth-child(2):last-child) > .ut-button[data-ut-button] {
+  width: 100%;
+}

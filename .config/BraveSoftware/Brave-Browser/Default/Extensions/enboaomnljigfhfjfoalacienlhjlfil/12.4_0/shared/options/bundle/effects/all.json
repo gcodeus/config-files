@@ -1,0 +1,13 @@
+{
+  "_legal": {
+    "copyright": "Copyright © 2026 Yevhen Tretiakov. All rights reserved.",
+    "notice": "This configuration contains proprietary information and is protected by copyright law. Unauthorized reproduction, redistribution, modification, or incorporation into third-party products is prohibited.",
+    "owner": "Yevhen Tretiakov",
+    "product": "UnTrap"
+  },
+  "catalogVersion": "1.0.27",
+  "effectSets": [],
+  "platform": "all",
+  "productId": "untrap",
+  "schemaVersion": 1
+}

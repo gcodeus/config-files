@@ -1,0 +1,43 @@
+.intervention-canvas {
+  background: var(--ut-color-background-canvas);
+  color: var(--ut-color-text-primary);
+}
+.intervention-mark {
+  display: block;
+  flex: none;
+  width: 24px;
+  height: 24px;
+  filter: grayscale(1) brightness(0.45);
+}
+[data-theme="dark"] .intervention-mark {
+  filter: grayscale(1) brightness(1.6);
+}
+
+@media (max-width: 600px) {
+  .intervention-mark {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+/* One typography source for setup and blocking screens. */
+#sessionGate .configHeader h1,
+#sessionGate .block-intervention h1 {
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+#sessionGate .configHeader p,
+#sessionGate .block-intervention__label {
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--ut-color-text-secondary);
+}
+.break-intervention__timer,
+.block-intervention__timer {
+  font-size: clamp(44px, 6vw, 56px);
+  font-weight: 600;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}

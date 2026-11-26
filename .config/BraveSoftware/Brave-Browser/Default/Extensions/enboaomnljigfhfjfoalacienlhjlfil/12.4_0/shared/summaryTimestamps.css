@@ -1,0 +1,141 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+:is([data-ut-surface="summary"] #videoSummarizeContainer, .summary-screen)
+  .summary-timestamp-introduction {
+  margin: 0 0 18px;
+  color: var(--ut-color-text-primary);
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 650;
+}
+
+:is([data-ut-surface="summary"] #videoSummarizeContainer, .summary-screen) .summary-timestamps,
+:is([data-ut-surface="summary"] #videoSummarizeContainer, .summary-screen) .summary-timestamp__details {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+:is([data-ut-surface="summary"] #videoSummarizeContainer, .summary-screen) .summary-timestamp {
+  margin: 0;
+  padding: 0;
+  padding-inline-start: 12px;
+  border-inline-start: 2px solid var(--ut-color-accent);
+  border-inline-start: 2px solid
+    color-mix(in srgb, var(--ut-color-accent) 45%, transparent);
+}
+
+:is([data-ut-surface="summary"] #videoSummarizeContainer, .summary-screen)
+  .summary-timestamp
+  + .summary-timestamp {
+  margin-top: 18px;
+}
+
+:is([data-ut-surface="summary"] #videoSummarizeContainer, .summary-screen) .summary-timestamp__heading {
+  display: block;
+  color: var(--ut-color-text-primary);
+  font-size: 14px;
+  line-height: 22px;
+}
+
+:is([data-ut-surface="summary"] #videoSummarizeContainer, .summary-screen) .summary-timestamp__time {
+  display: inline-block;
+  width: auto;
+  height: auto;
+  margin: 0;
+  margin-inline-end: 7px;
+  padding: 1px 6px;
+  border-radius: var(--ut-radius-xs);
+  background: var(--ut-color-background-muted);
+  color: var(--ut-color-accent);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 18px;
+  vertical-align: baseline;
+}
+
+:is([data-ut-surface="summary"] #videoSummarizeContainer, .summary-screen) .summary-timestamp__title {
+  color: var(--ut-color-text-primary);
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 700;
+}
+
+:is([data-ut-surface="summary"] #videoSummarizeContainer, .summary-screen)
+  .summary-timestamp__details-wrapper {
+  margin-top: 8px;
+}
+
+:is([data-ut-surface="summary"] #videoSummarizeContainer, .summary-screen) .summary-timestamp__details {
+  color: var(--ut-color-text-secondary);
+  font-size: 13px;
+  line-height: 20px;
+}
+
+:is([data-ut-surface="summary"] #videoSummarizeContainer, .summary-screen)
+  .summary-timestamp__details
+  li {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  padding-inline-start: 13px;
+  color: inherit;
+  font: inherit;
+}
+
+:is([data-ut-surface="summary"] #videoSummarizeContainer, .summary-screen)
+  .summary-timestamp__details
+  li
+  + li {
+  margin-top: 4px;
+}
+
+:is([data-ut-surface="summary"] #videoSummarizeContainer, .summary-screen)
+  .summary-timestamp__details
+  li::before {
+  content: "•";
+  position: absolute;
+  inset-inline-start: 0;
+}
+
+/* The YouTube surface has a wider reading column than the popup and uses the
+   same larger type scale as Key Insights. Keep the compact popup values above. */
+[data-ut-surface="summary"] #videoSummarizeContainer .summary-timestamp-introduction,
+[data-ut-surface="summary"] #videoSummarizeContainer .summary-timestamp__heading,
+[data-ut-surface="summary"] #videoSummarizeContainer .summary-timestamp__title,
+[data-ut-surface="summary"] #videoSummarizeContainer .summary-timestamp__details {
+  font-size: var(--ut-font-size-lg, 16px);
+  line-height: var(--ut-line-height-medium, 24px);
+}
+
+[data-ut-surface="summary"] #videoSummarizeContainer .summary-timestamp__time {
+  font-size: var(--ut-font-size-sm-plus, 13px);
+  line-height: var(--ut-line-height-control, 20px);
+}
+
+/* Shared seek action states for the popup and injected Summary surface. */
+:is([data-ut-surface="summary"] #videoSummarizeContainer, .summary-screen) .summary-timestamp__time {
+  transition: background-color 150ms ease, color 150ms ease;
+  transform: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  :is([data-ut-surface="summary"] #videoSummarizeContainer, .summary-screen) .summary-timestamp__time:not(:disabled):hover {
+    background: var(--ut-text-action-hover-background);
+    color: var(--ut-text-action-hover);
+  }
+}
+:is([data-ut-surface="summary"] #videoSummarizeContainer, .summary-screen) .summary-timestamp__time:not(:disabled):active {
+  background: var(--ut-text-action-pressed-background);
+  color: var(--ut-text-action-pressed);
+  transform: none;
+}
+:is([data-ut-surface="summary"] #videoSummarizeContainer, .summary-screen) .summary-timestamp__time:focus-visible {
+  outline: 2px solid var(--ut-color-focus-ring);
+  outline-offset: 2px;
+}

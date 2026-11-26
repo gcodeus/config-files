@@ -1,0 +1,124 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.components {
+  .ut-dialog__body-stack {
+    display: grid;
+    gap: var(--ut-space-4);
+  }
+
+  .ut-dialog__actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--ut-space-2);
+  }
+
+  .ut-dialog__actions[data-layout="stack"] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ut-dialog__actions > .ut-button {
+    width: 100%;
+  }
+
+  .ut-dialog__alert-heading {
+    min-width: 0;
+    display: flex;
+    align-items: flex-start;
+    gap: var(--ut-space-3);
+  }
+
+  .ut-dialog__alert-icon {
+    width: var(--ut-icon-control-lg);
+    height: var(--ut-icon-control-lg);
+    display: grid;
+    flex: 0 0 var(--ut-icon-control-lg);
+    place-items: center;
+    border: 1px solid var(--ut-color-border-subtle);
+    border-radius: var(--ut-radius-lg);
+    background: var(--ut-color-background-muted);
+    color: var(--ut-color-feedback-error);
+  }
+
+  .ut-dialog__prompt {
+    min-height: 70px;
+    box-sizing: border-box;
+    padding: var(--ut-space-4);
+    overflow: auto;
+    border: 1px solid var(--ut-color-border-subtle);
+    border-radius: var(--ut-radius-lg);
+    background: var(--ut-color-background-muted);
+    color: var(--ut-color-text-secondary);
+    font-size: var(--ut-font-size-md);
+    line-height: var(--ut-line-height-relaxed);
+    overflow-wrap: anywhere;
+    user-select: none;
+    white-space: pre-wrap;
+  }
+
+  .ut-dialog__prompt-character[data-match="true"] {
+    color: var(--ut-color-feedback-success);
+  }
+
+  .ut-dialog__prompt-character[data-match="false"] {
+    color: var(--ut-color-feedback-error);
+  }
+
+  .ut-dialog__counter {
+    margin: 0;
+    color: var(--ut-color-text-secondary);
+    font-size: var(--ut-font-size-sm);
+    line-height: var(--ut-line-height-normal);
+    text-align: end;
+  }
+
+  .ut-dialog__hero {
+    display: grid;
+    justify-items: center;
+    gap: var(--ut-space-4);
+    text-align: center;
+  }
+
+  .ut-dialog__diagnostic {
+    display: grid;
+    gap: var(--ut-space-2);
+    padding: var(--ut-space-3);
+    border: 1px solid var(--ut-color-border-subtle);
+    border-radius: var(--ut-radius-lg);
+    background: var(--ut-color-background-muted);
+  }
+
+  .ut-dialog__diagnostic-label {
+    color: var(--ut-color-text-secondary);
+    font-size: var(--ut-font-size-sm);
+    font-weight: var(--ut-font-weight-semibold);
+    line-height: var(--ut-line-height-normal);
+  }
+
+  .ut-dialog__diagnostic-code {
+    max-height: 72px;
+    overflow: auto;
+    overflow-wrap: anywhere;
+    color: var(--ut-color-text-primary);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: var(--ut-font-size-sm);
+    line-height: var(--ut-line-height-normal);
+  }
+
+  @media (max-width: 680px) {
+    .ut-dialog__actions[data-responsive="stack-wide"] {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+  @media (max-width: 420px) {
+    .ut-dialog__actions[data-responsive="stack"] {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+}

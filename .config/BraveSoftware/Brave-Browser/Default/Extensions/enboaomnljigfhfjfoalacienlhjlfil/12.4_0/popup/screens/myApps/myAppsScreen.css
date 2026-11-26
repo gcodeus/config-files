@@ -1,0 +1,21 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+#myAppsScreen .myAppsList { padding: 0; }
+#myAppsScreen .myAppsList > a {
+  display: flex; align-items: center; gap: 16px;
+  padding: 20px 16px; text-decoration: none; color: var(--ut-color-text-primary);
+}
+#myAppsScreen .ut-action-card__leading {
+  display: flex; align-items: center; flex: 1; min-width: 0; gap: 16px;
+}
+#myAppsScreen .ut-action-card__leading > .ut-stack-xs { min-width: 0; }
+#myAppsScreen .ut-action-card__title { margin: 0; font-size: 15px; line-height: 20px; font-weight: 600; }
+#myAppsScreen .ut-action-card__description { margin: 0; font-size: 13px; line-height: 20px; color: var(--ut-color-text-secondary); overflow-wrap: anywhere; }
+#myAppsScreen .ut-action-card__trailing { flex: 0 0 auto; color: var(--ut-color-text-secondary); }
+#myAppsScreen .actionCardImage { width: 60px; height: 60px; object-fit: contain; flex-shrink: 0; }

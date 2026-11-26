@@ -1,0 +1,194 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+.summary-screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  color: var(--ut-color-text-primary);
+}
+
+.summary-screen__header {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 14px;
+  padding: 0 4px;
+}
+
+.summary-screen__heading {
+  min-width: 0;
+  flex: 1;
+}
+
+.summary-screen__title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.summary-screen__title {
+  font-size: var(--ut-font-size-2xl);
+  line-height: var(--ut-line-height-medium);
+  font-weight: 750;
+}
+
+.summary-screen__video-title {
+  overflow: hidden;
+  margin-top: 3px;
+  color: var(--ut-color-text-secondary);
+  font-size: var(--ut-font-size-sm);
+  line-height: var(--ut-line-height-body);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.summary-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.summary-copy-button[hidden] {
+  display: none;
+}
+
+.summary-screen[data-settings-open] .summary-screen__header {
+  display: none;
+}
+
+.summary-settings {
+  min-height: 302px;
+}
+
+.summary-screen__content {
+  min-height: 302px;
+  flex: 1;
+  padding: 0 4px;
+  box-sizing: border-box;
+}
+
+.summary-screen__content:not([hidden]):has(> .summary-state),
+.summary-screen__content:not([hidden]):has(> .summary-loading) {
+  display: grid;
+}
+
+.summary-section + .summary-section {
+  margin-top: 20px;
+}
+
+.summary-section__title {
+  margin-bottom: 10px;
+  font-size: var(--ut-font-size-lg);
+  line-height: var(--ut-line-height-message);
+  font-weight: 750;
+}
+
+.summary-insights,
+.summary-comments,
+.summary-transcript {
+  list-style: none;
+}
+
+.summary-insight {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: var(--ut-font-size-md);
+  line-height: var(--ut-line-height-message);
+}
+
+.summary-insight + .summary-insight {
+  margin-top: 10px;
+}
+
+.summary-insight__marker {
+  min-width: 20px;
+  flex: 0 0 auto;
+  text-align: center;
+}
+
+.summary-comments-introduction {
+  margin-bottom: 18px;
+  font-size: var(--ut-font-size-md);
+  line-height: var(--ut-line-height-message);
+  font-weight: 650;
+}
+
+.summary-comment {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.summary-comment + .summary-comment {
+  margin-top: 18px;
+}
+
+.summary-comment__avatar,
+.summary-comment__avatar-placeholder {
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
+  border-radius: 50%;
+}
+
+.summary-comment__avatar {
+  object-fit: cover;
+}
+
+.summary-comment__avatar-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ut-color-background-muted);
+  color: var(--ut-color-text-secondary);
+  font-size: var(--ut-font-size-sm-plus);
+}
+
+.summary-comment__body {
+  min-width: 0;
+  flex: 1;
+}
+
+.summary-comment__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: var(--ut-font-size-sm);
+  line-height: var(--ut-line-height-body);
+}
+
+.summary-comment__author {
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.summary-comment__likes {
+  flex: 0 0 auto;
+  color: var(--ut-color-text-secondary);
+}
+
+.summary-comment__text,
+.summary-transcript__chunk {
+  margin-top: 4px;
+  color: var(--ut-color-text-secondary);
+  font-size: var(--ut-font-size-sm-plus);
+  line-height: var(--ut-line-height-control);
+}
+
+.summary-transcript__chunk + .summary-transcript__chunk {
+  margin-top: 14px;
+}
+
+.summary-load-more {
+  width: 100%;
+  margin-top: 18px;
+}

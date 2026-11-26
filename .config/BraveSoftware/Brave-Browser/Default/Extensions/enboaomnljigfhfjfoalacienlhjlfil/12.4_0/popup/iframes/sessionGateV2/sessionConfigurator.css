@@ -1,0 +1,203 @@
+#sessionGate:has(.sessionConfigurator) {
+  min-height: 100dvh;
+  overflow: auto;
+}
+#sessionGate .sessionConfigurator {
+  box-sizing: border-box;
+  width: min(100%, 772px);
+  margin: 0 auto;
+  padding: clamp(24px, 6vh, 64px) 24px;
+  color: var(--ut-color-text-primary);
+}
+#sessionGate .configHeader {
+  margin-bottom: 28px;
+}
+#sessionGate .configHeader p { margin-top: 8px; }
+#sessionGate .configSection + .configSection {
+  margin-top: 30px;
+}
+#sessionGate .configSection h2 {
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 600;
+}
+#sessionGate .configSection > p {
+  margin-top: 4px;
+  color: var(--ut-color-text-secondary);
+  font-size: 14px;
+  line-height: 20px;
+}
+#sessionGate .configPreset {
+  display: flex;
+  width: min(100%, 380px);
+  min-height: 48px;
+  gap: 12px;
+  margin-top: 12px;
+  padding: 10px 16px;
+  border-radius: var(--ut-radius-compact-surface);
+  box-shadow: none;
+  transform: none;
+  text-align: start;
+}
+#sessionGate .configPreset svg {
+  width: 22px;
+  height: 22px;
+  flex: 0 0 auto;
+}
+#sessionGate .configPreset > span:first-of-type {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#sessionGate .configPopover {
+  position: fixed;
+  z-index: 10;
+  box-sizing: border-box;
+  overflow-y: auto;
+  padding: 4px;
+  background: var(--ut-color-background-surface);
+  border: 1px solid var(--ut-color-border-subtle);
+  border-radius: var(--ut-radius-compact-surface);
+}
+#sessionGate .configPopover button {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  border: 0;
+  width: 100%;
+  text-align: start;
+  padding: 12px;
+  overflow-wrap: anywhere;
+}
+#sessionGate .configOptionName {
+  min-width: 0;
+}
+#sessionGate .configCheck {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
+  visibility: hidden;
+}
+#sessionGate .configPopover [aria-selected="true"] .configCheck {
+  visibility: visible;
+}
+#sessionGate .configPreset .configChevron {
+  width: 16px;
+  height: 16px;
+  color: var(--ut-color-text-tertiary);
+}
+#sessionGate .configPlus {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
+}
+#sessionGate .configClock {
+  width: 22px;
+  height: 22px;
+  flex: 0 0 auto;
+  color: var(--ut-color-text-secondary);
+}
+#sessionGate .configChoices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+#sessionGate .configChoice {
+  position: relative;
+}
+#sessionGate .configChoice input {
+  position: absolute;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+}
+#sessionGate .configChoice span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  min-width: 60px;
+  box-sizing: border-box;
+  padding: 8px 12px;
+  border-radius: var(--ut-radius-compact-surface);
+  font-size: 14px;
+}
+#sessionGate .configCustomAction {
+  border: 0;
+  margin-top: 12px;
+  padding: 4px var(--ut-space-2);
+  gap: 8px;
+  min-height: 32px;
+  border-radius: var(--ut-radius-state);
+  font: inherit;
+  cursor: pointer;
+}
+#sessionGate .configCustomField {
+  margin-top: 12px;
+}
+#sessionGate .configCustomField label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+}
+#sessionGate .configCustomField input {
+  width: min(100%, 180px);
+  min-height: 44px;
+  padding: 10px 12px;
+  border-radius: var(--ut-radius-compact-surface);
+}
+#sessionGate .configValidation {
+  color: var(--ut-color-action-danger);
+  margin-top: 6px;
+  font-size: 13px;
+}
+#sessionGate .configFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--ut-color-divider-subtle);
+}
+#sessionGate .configSummary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  line-height: 20px;
+}
+#sessionGate .configSummaryText > span + span::before {
+  content: " · ";
+}
+#sessionGate .configStart {
+  width: 288px;
+  flex-shrink: 0;
+}
+#sessionGate .sessionConfigurator [hidden] {
+  display: none;
+}
+@media (max-width: 600px) {
+  #sessionGate .configFooter {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  #sessionGate .configStart {
+    width: 100%;
+  }
+  #sessionGate .configSummaryText > span {
+    display: block;
+  }
+  #sessionGate .configSummaryText > span + span::before {
+    content: "";
+  }
+}
+#sessionGate .sessionConfigurator button {
+  text-transform: none;
+}

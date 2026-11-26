@@ -1,0 +1,34 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.foundations {
+  /* Native controls inherit the product focus color instead of the browser blue. */
+  :where(:root[data-ut-design-system], [data-ut-surface]) :focus-visible {
+    outline-color: var(--ut-color-focus-ring);
+  }
+
+  .ut-visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    border: 0;
+    white-space: nowrap;
+  }
+
+  :where(.ut-button, .ut-icon-button, .ut-input, .ut-select):focus {
+    outline: none;
+  }
+
+  :where(.ut-button, .ut-icon-button, .ut-input, .ut-select):focus-visible {
+    outline: none;
+  }
+}

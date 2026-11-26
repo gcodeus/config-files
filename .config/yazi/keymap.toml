@@ -1,0 +1,87 @@
+[[mgr.prepend_keymap]]
+on   = "<C-d>"
+for  = "unix"
+run  = 'shell "/usr/bin/fish" --block'
+desc = "Replace yazi with shell"
+
+[[mgr.prepend_keymap]]
+on   = "F"
+for  = "unix"
+run  = "plugin toggle-pane max-preview"
+desc = "Maximize/restore preview"
+
+[[mgr.prepend_keymap]]
+on   = "S"
+run  = "plugin fr rg"
+desc = "rg + fzf + bat preview"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "m" ]
+run  = "cd /media/kirill"
+desc = "Go to flashdisk directory"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "s" ]
+run  = "cd /"
+desc = "Go to system directory"
+
+[[mgr.prepend_keymap]]
+on  = ["C"]
+run = "plugin ouch"
+desc = "Compress with ouch"
+
+[[mgr.prepend_keymap]]
+on   = [ "c", "m" ]
+run  = "plugin chmod"
+desc = "Chmod on selected files"
+
+[[mgr.prepend_keymap]]
+on   = "<S-Up>"
+run  = "arrow -5"
+desc = "Up 5 files"
+
+[[mgr.prepend_keymap]]
+on   = "<S-Down>"
+run  = "arrow 5"
+desc = "Down 5 files"
+
+[[mgr.prepend_keymap]]
+on   = "<C-Up>"
+run  = "arrow -100%"
+desc = "Up page"
+
+[[mgr.prepend_keymap]]
+on   = "<C-Down>"
+run  = "arrow 100%"
+desc = "Down page"
+
+[[mgr.prepend_keymap]]
+on   = "<A-Down>"
+run  = "seek 1"
+desc = "Down one value in preview panel"
+
+[[mgr.prepend_keymap]]
+on   = "<A-Up>"
+run  = "seek -1"
+desc = "Up one value in preview panel"
+
+[[mgr.prepend_keymap]]
+on   = ["c", "e"]
+run  = ["plugin copy-file-contents -- plain"]
+desc = "Copy contents of file(s)"
+
+[[mgr.prepend_keymap]]
+on   = ["c", "w"]
+run  = ["plugin copy-file-contents -- multi"]
+desc = "Copy contents of file(s) with filename + code fence"
+
+[[mgr.prepend_keymap]]
+on   = [ "c", "z" ]
+run  = "plugin omniconvert"
+desc = "Convert to… (menu)"
+
+[[mgr.prepend_keymap]]
+on   = "<S-Left>"
+run  = "exit"
+desc = "Down 5 files"
+

@@ -1,0 +1,44 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+#proLoginScreen .ut-field__error {
+  text-align: start;
+  margin-bottom: 15px;
+  padding-inline-start: 15px;
+}
+
+#proLoginScreen .forgot-password-link-text {
+  display: inline-block;
+  margin-bottom: 10px;
+  margin-inline-start: var(--ut-space-1);
+}
+
+#proLoginScreen .authFormFooter .ut-form-alternate-action {
+  margin-block-start: 0;
+}
+
+/* Account navigation uses the shared body and link scale. */
+:is(#proLoginScreen, #proSignUpScreen, #resetPasswordScreen) .ut-form-alternate-action {
+  flex-wrap: wrap;
+  gap: var(--ut-space-1);
+  color: var(--ut-color-text-secondary);
+  font-size: var(--ut-font-size-md);
+  font-weight: var(--ut-font-weight-regular);
+  line-height: var(--ut-line-height-control);
+}
+:is(#proLoginScreen, #proSignUpScreen, #resetPasswordScreen) .ut-link-button {
+  font-size: var(--ut-font-size-md);
+  font-weight: var(--ut-font-weight-medium);
+  line-height: var(--ut-line-height-control);
+  min-height: 32px;
+  white-space: normal;
+  text-align: start;
+}
+:is(#proLoginScreen, #proSignUpScreen, #resetPasswordScreen) .ut-link-button:focus-visible {
+  box-shadow: inset 0 -2px var(--ut-color-focus-ring);
+}

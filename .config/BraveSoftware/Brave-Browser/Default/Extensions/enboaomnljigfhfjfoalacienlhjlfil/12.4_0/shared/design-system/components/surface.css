@@ -1,0 +1,41 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.components {
+  .ut-glass-surface {
+    background-color: var(--ut-color-glass-background);
+    box-shadow: var(--ut-shadow-glass);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: 0.085s;
+  }
+
+  .ut-glass-surface[data-state="active"] {
+    background-color: var(--ut-color-glass-background-active);
+    box-shadow: var(--ut-shadow-glass-active);
+  }
+
+  .ut-glass-surface[data-expanded-appearance="plain"][aria-expanded="true"] {
+    background-color: transparent;
+    box-shadow: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .ut-glass-surface[data-interactive]:hover {
+      background-color: var(--ut-color-glass-background-active);
+      box-shadow: var(--ut-shadow-glass-active);
+    }
+  }
+
+  html[data-browser="safari"] .ut-glass-surface {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}

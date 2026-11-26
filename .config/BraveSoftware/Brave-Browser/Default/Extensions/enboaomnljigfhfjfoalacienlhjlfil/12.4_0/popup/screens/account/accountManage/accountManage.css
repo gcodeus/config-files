@@ -1,0 +1,52 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+#accountManageScreen .account-section {
+  display: grid;
+  gap: var(--ut-space-4);
+  margin: 0;
+  padding-block: var(--ut-space-5);
+}
+
+#accountManageScreen .account-section:first-child { padding-block-start: 0; }
+#accountManageScreen .account-section + .account-section {
+  border-block-start: 1px solid var(--ut-color-border-subtle);
+}
+
+#accountManageScreen .ut-section-header { padding: 0; }
+#accountManageScreen .account-password-fields,
+#accountManageScreen .account-action-list {
+  display: grid;
+  gap: var(--ut-space-3);
+}
+
+#accountManageScreen #updatePasswordButton { justify-self: start; max-width: 100%; }
+#accountManageScreen .account-action { width: 100%; justify-content: space-between; text-align: start; }
+#accountManageScreen .account-action > span { margin-inline-end: auto; }
+#accountManageScreen .account-action i { flex-shrink: 0; }
+#accountManageScreen .account-action:dir(rtl) i { transform: rotate(180deg); }
+#accountManageScreen .ut-field__error,
+#accountManageScreen .ut-field__success { margin: 0; text-align: start; }
+
+#accountManageScreen .account-email-field { position: relative; }
+#accountManageScreen .account-email-badge {
+  display: none;
+  position: absolute;
+  inset-inline-end: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+html[data-plus-state="active"][data-auth-state="signed-in"] #accountManageScreen .account-email-badge {
+  display: inline-flex;
+}
+
+html[data-plus-state="active"][data-auth-state="signed-in"] #accountManageScreen #accountManageEmail {
+  padding-inline-end: 76px;
+  text-overflow: ellipsis;
+}

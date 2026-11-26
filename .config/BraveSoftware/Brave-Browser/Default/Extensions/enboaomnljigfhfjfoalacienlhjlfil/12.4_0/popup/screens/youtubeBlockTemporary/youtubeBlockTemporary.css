@@ -1,0 +1,42 @@
+/* Composition only: selection and field states use shared primitives. */
+#youtubeBlockTemporaryScreen .temporaryBlockDurationPresets {
+  gap: var(--ut-space-2);
+}
+
+#youtubeBlockTemporaryScreen .temporaryBlockDurationPreset {
+  min-width: 0;
+  min-height: 40px;
+  border-radius: var(--ut-radius-day);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+#youtubeBlockTemporaryScreen .temporaryBlockCustomInputs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--ut-space-2);
+}
+
+#youtubeBlockTemporaryScreen .temporaryBlockCustomField[hidden] {
+  display: none;
+}
+
+#youtubeBlockTemporaryScreen .temporaryBlockCustomPart {
+  min-width: 0;
+}
+
+/* Compact pair: preserve room for the value, steppers and localized unit. */
+#youtubeBlockTemporaryScreen .temporaryBlockCustomPart .ut-number-field {
+  gap: var(--ut-space-2);
+}
+
+#youtubeBlockTemporaryScreen .temporaryBlockCustomPart input {
+  min-width: 2ch;
+}
+
+#youtubeBlockTemporaryScreen .temporaryBlockCustomField .ut-validation-message {
+  margin-top: 0;
+}

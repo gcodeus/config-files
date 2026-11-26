@@ -1,0 +1,7 @@
+2026-10-21 16:50:27.082 [info] Extension host with pid 66652 started
+2026-10-21 16:50:27.269 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-10-21 16:50:27.311 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-10-21 16:50:27.423 [info] Extension host terminating: received terminate message from renderer
+2026-10-21 16:50:27.435 [error] Failed to register authentication provider 'github'. Canceled
+2026-10-21 16:50:27.437 [error] Failed to register authentication provider 'github-enterprise'. Canceled
+2026-10-21 16:50:27.439 [info] Extension host with pid 66652 exiting with code 0

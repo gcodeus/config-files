@@ -1,0 +1,244 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.components {
+  .ut-field {
+    display: grid;
+    gap: var(--ut-space-2);
+    color: var(--ut-color-text-primary);
+  }
+
+  .ut-field[data-spacing="after"] {
+    margin-block-end: var(--ut-space-4);
+  }
+
+  .ut-field__label {
+    font-size: var(--ut-font-size-md);
+    font-weight: var(--ut-font-weight-semibold);
+    line-height: var(--ut-line-height-normal);
+  }
+
+  .ut-field__control {
+    min-height: var(--ut-control-height-lg);
+    display: flex;
+    align-items: center;
+    gap: var(--ut-space-2);
+    padding: 0 var(--ut-space-4);
+    border: 1px solid var(--ut-color-border-control, var(--ut-color-border-subtle));
+    border-radius: var(--ut-radius-lg);
+    background: var(--ut-color-background-muted);
+    color: var(--ut-color-text-secondary);
+    transition:
+      border-color var(--ut-motion-duration-fast) ease,
+      background-color var(--ut-motion-duration-fast) ease,
+      box-shadow var(--ut-motion-duration-fast) ease;
+  }
+
+  .ut-field__control:focus-within {
+    border-color: var(--ut-color-border-control, var(--ut-color-border-subtle));
+    background: var(--ut-color-background-surface);
+    box-shadow: none;
+  }
+
+  .ut-field__control[data-invalid="true"] {
+    border-color: var(--ut-color-feedback-error);
+  }
+
+  .ut-field__leading,
+  .ut-field__trailing {
+    display: grid;
+    flex: 0 0 auto;
+    place-items: center;
+    color: var(--ut-color-text-secondary);
+  }
+
+  .ut-input {
+    min-width: 0;
+    width: 100%;
+    height: calc(var(--ut-control-height-lg) - 2px);
+    padding: 0;
+    border: 0;
+    appearance: none;
+    background: transparent;
+    color: var(--ut-color-text-primary);
+    font-size: var(--ut-font-size-md);
+  }
+
+  .ut-input::placeholder {
+    color: var(--ut-color-text-secondary);
+    opacity: 0.72;
+  }
+
+  .ut-input:disabled {
+    color: var(--ut-color-text-disabled);
+    cursor: not-allowed;
+  }
+
+  .ut-field__description,
+  .ut-field__error,
+  .ut-field__success {
+    margin: 0;
+    font-size: var(--ut-font-size-md);
+    font-weight: 300;
+    line-height: var(--ut-line-height-control);
+  }
+
+  .ut-field__description {
+    color: var(--ut-color-text-secondary);
+  }
+
+  .ut-field__error {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: var(--ut-space-2);
+    color: var(--ut-color-feedback-error);
+  }
+
+  .ut-field__success {
+    color: var(--ut-color-feedback-success);
+  }
+
+  .ut-field__error:empty,
+  .ut-field__success:empty,
+  .ut-field__error[hidden],
+  .ut-field__success[hidden] {
+    display: none;
+  }
+
+  .ut-field-meta {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--ut-space-2);
+  }
+
+  .ut-field-counter {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: var(--ut-space-2);
+    margin-block-start: var(--ut-space-1);
+    margin-inline-start: auto;
+  }
+
+  .ut-field-counter__value {
+    margin: 0;
+    color: var(--ut-color-text-secondary);
+    font-size: var(--ut-font-size-sm);
+    line-height: var(--ut-line-height-normal);
+    text-align: end;
+  }
+
+  .ut-field-counter__current[data-state="error"] {
+    color: var(--ut-color-feedback-error);
+  }
+
+  .ut-search-field .ut-field__control {
+    border-radius: var(--ut-radius-full);
+  }
+
+  .ut-text-input {
+    width: 100%;
+    min-height: 40px;
+    padding: 10px 15px;
+    border: 0;
+    border-radius: var(--ut-radius-xl);
+    appearance: none;
+    background: transparent;
+    color: var(--ut-color-text-primary);
+    font: inherit;
+    font-size: var(--ut-font-size-md);
+    transition:
+      border-color var(--ut-motion-duration-fast) ease,
+      box-shadow var(--ut-motion-duration-fast) ease;
+  }
+
+  .ut-text-input:focus-visible {
+    outline: none;
+  }
+
+  .ut-text-input[data-invalid="true"],
+  .ut-text-input[aria-invalid="true"] {
+    outline: 1px solid var(--ut-color-feedback-error);
+  }
+
+  .ut-text-input:disabled {
+    border: 1px solid var(--ut-color-background-muted);
+    color: var(--ut-color-text-tertiary);
+    cursor: not-allowed;
+  }
+
+  .ut-number-field {
+    position: relative;
+    display: none;
+  }
+
+  .ut-number-field[data-state="visible"] {
+    display: block;
+  }
+
+  .ut-number-field__input {
+    padding: 12px var(--ut-number-field-suffix-space, 75px) 12px 16px;
+  }
+
+  .ut-number-field__input::-webkit-inner-spin-button,
+  .ut-number-field__input::-webkit-outer-spin-button {
+    opacity: 1;
+  }
+
+  .ut-number-field__suffix {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-end: 15px;
+    color: var(--ut-color-text-secondary);
+    font-size: var(--ut-font-size-md);
+    text-transform: lowercase;
+    transform: translateY(-50%);
+    pointer-events: none;
+  }
+
+  .ut-textarea {
+    width: 100%;
+    min-height: 135px;
+    padding: 15px;
+    overflow-y: auto;
+    border: 0;
+    border-radius: var(--ut-radius-xl);
+    appearance: none;
+    background: var(--ut-color-glass-background);
+    box-shadow: var(--ut-shadow-glass);
+    color: var(--ut-color-text-primary);
+    font: inherit;
+    font-size: var(--ut-font-size-sm);
+    line-height: normal;
+    resize: none;
+    transition:
+      border-color var(--ut-motion-duration-fast) ease,
+      box-shadow var(--ut-motion-duration-fast) ease;
+  }
+
+  .ut-textarea::placeholder {
+    color: var(--ut-color-text-secondary);
+    opacity: 0.72;
+  }
+
+  .ut-textarea:focus-visible {
+    outline: none;
+  }
+
+  .ut-textarea[data-invalid="true"],
+  .ut-textarea[aria-invalid="true"] {
+    border-color: var(--ut-color-feedback-error);
+  }
+
+  .ut-textarea:disabled {
+    color: var(--ut-color-text-disabled);
+    cursor: not-allowed;
+  }
+}

@@ -1,0 +1,54 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/** UnTrapGroup — Copyright © 2026 Yevhen Tretiakov. All rights reserved. */
+@layer ut.patterns {
+  .ut-textarea[data-appearance="settings"] {
+    --ut-textarea-min-height: 96px;
+    --ut-textarea-max-height: 160px;
+    display: block;
+    min-height: var(--ut-textarea-min-height);
+    max-height: var(--ut-textarea-max-height);
+    padding: var(--ut-space-4);
+    resize: none;
+    overflow-y: auto;
+    overflow-wrap: anywhere;
+    font-size: var(--ut-font-size-md);
+    font-weight: var(--ut-font-weight-regular);
+    line-height: var(--ut-line-height-control);
+  }
+  .ut-textarea[data-appearance="settings"]::placeholder {
+    color: var(--ut-color-text-tertiary);
+    opacity: 1;
+    font: inherit;
+  }
+  .ut-textarea-field { min-width: 0; }
+  .ut-textarea-field__meta {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--ut-space-2);
+    margin-top: 6px;
+  }
+  .ut-textarea-field__meta[hidden],
+  .ut-textarea-field__meta:empty { display: none; }
+  .ut-textarea-field__meta .ut-validation-message {
+    --ut-validation-message-gap: 0;
+    min-width: 0;
+    flex: 1;
+  }
+  .ut-textarea-field__counter {
+    margin: 0 0 0 auto;
+    flex: 0 0 auto;
+    color: var(--ut-color-text-tertiary);
+    font-size: var(--ut-font-size-sm);
+    font-weight: var(--ut-font-weight-regular);
+    line-height: 16px;
+    text-align: end;
+  }
+  .ut-dependent-section[hidden] { display: none; }
+}

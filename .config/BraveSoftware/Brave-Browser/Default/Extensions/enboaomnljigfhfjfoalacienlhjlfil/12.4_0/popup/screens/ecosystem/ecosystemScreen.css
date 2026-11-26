@@ -1,0 +1,113 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+#ecosystemScreen .ut-screen__navigation {
+  align-items: flex-start;
+}
+
+#ecosystemScreen .ecosystemHeading {
+  min-width: 0;
+  padding: 0 20px 0 45px;
+}
+
+#ecosystemScreen .ecosystemHeading .ut-screen-title {
+  width: auto;
+  padding: 0;
+}
+
+#ecosystemScreen .ecosystemHeading .ut-section-description {
+  margin-top: 3px;
+  line-height: var(--ut-line-height-control);
+}
+
+#ecosystemScreen .ecosystemBrowserGroup {
+  --ut-ecosystem-row-padding-inline: 16px;
+  --ut-ecosystem-icon-width: 20px;
+  --ut-ecosystem-column-gap: 13px;
+  overflow: hidden;
+  border-radius: var(--ut-radius-card);
+}
+
+#ecosystemScreen .ecosystemBrowserRow {
+  position: relative;
+  border-radius: 0;
+  display: grid;
+  grid-template-columns:
+    var(--ut-ecosystem-icon-width) minmax(0, 1fr) auto;
+  min-width: 0;
+  min-height: 52px;
+  box-sizing: border-box;
+  align-items: center;
+  column-gap: var(--ut-ecosystem-column-gap);
+  padding: 10px var(--ut-ecosystem-row-padding-inline);
+  color: var(--ut-color-text-primary);
+}
+
+#ecosystemScreen .ecosystemBrowserRow:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  inset-inline: var(--ut-list-divider-inset);
+  bottom: 0;
+  height: 1px;
+  background: var(--ut-color-divider-subtle);
+}
+
+#ecosystemScreen .ecosystemInstalled {
+  display: flex;
+  align-items: center;
+}
+
+#ecosystemScreen .ecosystemBrowserIcon {
+  width: var(--ut-ecosystem-icon-width);
+  height: var(--ut-ecosystem-icon-width);
+  display: grid;
+  place-items: center;
+}
+
+#ecosystemScreen .ecosystemBrowserIcon > i {
+  color: var(--ut-color-text-secondary);
+  font-size: var(--ut-ecosystem-icon-width);
+  line-height: 1;
+}
+
+#ecosystemScreen .ecosystemBrowserCopy {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 3px;
+}
+
+#ecosystemScreen .ecosystemBrowserTitle {
+  overflow-wrap: anywhere;
+  font-size: var(--ut-font-size-md);
+  line-height: var(--ut-line-height-medium);
+  white-space: normal;
+}
+
+#ecosystemScreen .ecosystemBrowserAction {
+  justify-self: end;
+  color: var(--ut-color-text-secondary);
+  font-size: var(--ut-font-size-sm-plus);
+  white-space: nowrap;
+}
+
+#ecosystemScreen .ecosystemInstalled {
+  gap: 4px;
+  color: var(--ut-color-text-secondary);
+}
+
+#ecosystemScreen .ecosystemInstalledCheck {
+  color: var(--ut-color-text-secondary);
+  font-weight: 600;
+}
+
+@media (max-width: 360px) {
+  #ecosystemScreen .ecosystemBrowserGroup {
+    --ut-ecosystem-column-gap: 9px;
+  }
+}

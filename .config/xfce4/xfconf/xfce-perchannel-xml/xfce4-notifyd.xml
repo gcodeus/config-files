@@ -1,0 +1,15 @@
+<?xml version="1.1" encoding="UTF-8"?>
+
+<channel name="xfce4-notifyd" version="1.0">
+  <property name="log-max-size-enabled" type="bool" value="true"/>
+  <property name="applications" type="empty">
+    <property name="known_applications" type="array">
+      <value type="string" value="ibus"/>
+      <value type="string" value="niri"/>
+      <value type="string" value="org.freedesktop.network-manager-applet"/>
+      <value type="string" value="org.qbittorrent.qBittorrent"/>
+      <value type="string" value="telegram-desktop_telegram-desktop"/>
+      <value type="string" value="test"/>
+    </property>
+  </property>
+</channel>

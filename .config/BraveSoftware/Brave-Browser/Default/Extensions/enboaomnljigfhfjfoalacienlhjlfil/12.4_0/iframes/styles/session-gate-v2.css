@@ -1,0 +1,20 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@import url("../../shared/design-system/products/untrap.css");
+
+@import url("../../popup/iframes/sessionGateV2/blockIntervention.css") layer(ut.surfaces);
+@import url("../../popup/iframes/sessionGateV2/sessionGateV2.css") layer(ut.surfaces);
+
+@import url("../../popup/iframes/sessionGateV2/interventionShared.css") layer(ut.surfaces);
+
+@import url("../../popup/iframes/sessionGateV2/entryIntervention.css") layer(ut.surfaces);
+
+@import url("../../popup/iframes/sessionGateV2/sessionConfigurator.css") layer(ut.surfaces);
+
+@import url("../../popup/iframes/sessionGateV2/breakIntervention.css") layer(ut.surfaces);

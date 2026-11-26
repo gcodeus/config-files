@@ -1,0 +1,105 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.components {
+  .ut-radio-group {
+    padding: 10px 0;
+    border-radius: var(--ut-radius-xl);
+  }
+
+  .ut-radio-row {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 11px 15px;
+    color: var(--ut-color-text-primary);
+    cursor: pointer;
+  }
+
+  .ut-radio-row + .ut-radio-row::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: 1px;
+    background: var(--ut-divider-gradient);
+  }
+
+  .ut-radio-row input[type="radio"] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+  }
+
+  .ut-radio-row__indicator {
+    position: relative;
+    width: 20px;
+    height: 20px;
+    display: grid;
+    flex: 0 0 20px;
+    place-items: center;
+    border: 2px solid var(--ut-color-text-secondary);
+    border-radius: var(--ut-radius-full);
+    transition:
+      border-color var(--ut-motion-duration-fast) ease,
+      background-color var(--ut-motion-duration-fast) ease;
+  }
+
+  .ut-radio-row__indicator::after {
+    content: "";
+    width: 9px;
+    height: 9px;
+    border-radius: var(--ut-radius-full);
+    background: var(--ut-color-text-primary);
+    opacity: 0;
+    transition: opacity var(--ut-motion-duration-fast) ease;
+  }
+
+  .ut-radio-row input[type="radio"]:checked ~ .ut-radio-row__indicator {
+    border-color: var(--ut-color-success);
+    background: var(--ut-color-success);
+  }
+
+  .ut-radio-row input[type="radio"]:checked ~ .ut-radio-row__indicator::after {
+    opacity: 1;
+  }
+
+  .ut-radio-row:has(input:focus-visible) {
+    outline: none;
+  }
+
+  .ut-radio-row__label {
+    min-width: 0;
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px var(--ut-badge-gap, 8px);
+    font-size: var(--ut-font-size-md);
+  }
+
+  .ut-radio-row__label-group {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px var(--ut-badge-gap, 8px);
+  }
+
+  .ut-radio-row__label-group .ut-radio-row__label {
+    flex: 0 1 auto;
+  }
+
+  .ut-radio-row__meta {
+    flex: 0 0 auto;
+    color: var(--ut-color-text-secondary);
+    font-size: var(--ut-font-size-md);
+  }
+
+}

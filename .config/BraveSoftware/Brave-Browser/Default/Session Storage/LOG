@@ -1,0 +1,27 @@
+2026/11/25-23:12:19.922 5 Reusing MANIFEST /home/kirill/.config/BraveSoftware/Brave-Browser/Default/Session Storage/MANIFEST-000001
+2026/11/25-23:12:19.923 5 Recovering log #67
+2026/11/25-23:12:19.924 5 Reusing old log /home/kirill/.config/BraveSoftware/Brave-Browser/Default/Session Storage/000067.log 
+2026/11/26-04:31:36.037 5 Level-0 table #71: started
+2026/11/26-04:31:36.070 5 Level-0 table #71: 29242 bytes OK
+2026/11/26-04:31:36.076 5 Delete type=0 #67
+2026/11/26-04:32:07.374 9 Level-0 table #73: started
+2026/11/26-04:32:07.383 9 Level-0 table #73: 22018 bytes OK
+2026/11/26-04:32:07.390 9 Delete type=0 #70
+2026/11/26-04:32:07.391 9 Compacting 4@0 + 1@1 files
+2026/11/26-04:32:07.398 9 Generated table #74@0: 858 keys, 70816 bytes
+2026/11/26-04:32:07.399 9 Compacted 4@0 + 1@1 files => 70816 bytes
+2026/11/26-04:32:07.402 9 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/26-04:32:07.403 9 Delete type=2 #73
+2026/11/26-04:32:07.404 9 Delete type=2 #71
+2026/11/26-04:32:07.404 9 Delete type=2 #66
+2026/11/26-04:32:07.404 9 Delete type=2 #63
+2026/11/26-04:32:07.404 9 Delete type=2 #68
+2026/11/26-04:33:34.328 9 Level-0 table #76: started
+2026/11/26-04:33:34.337 9 Level-0 table #76: 23895 bytes OK
+2026/11/26-04:33:34.344 9 Delete type=0 #72
+2026/11/26-04:48:02.881 5 Level-0 table #78: started
+2026/11/26-04:48:02.889 5 Level-0 table #78: 21836 bytes OK
+2026/11/26-04:48:02.894 5 Delete type=0 #75
+2026/11/26-08:00:03.829 9 Level-0 table #80: started
+2026/11/26-08:00:03.838 9 Level-0 table #80: 20569 bytes OK
+2026/11/26-08:00:03.844 9 Delete type=0 #77

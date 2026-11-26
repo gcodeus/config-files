@@ -1,0 +1,153 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+:where(.summary-screen, [data-ut-surface="summary"]) .summary-state {
+  width: 100%;
+  min-height: 266px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+:where(.summary-screen, [data-ut-surface="summary"]) .summary-state__icon {
+  width: 30px;
+  height: 30px;
+  margin-bottom: 14px;
+  color: var(--ut-color-text-secondary);
+  font-size: 30px;
+  line-height: 30px;
+}
+
+:where(.summary-screen, [data-ut-surface="summary"]) .summary-state__title {
+  margin: 0;
+  color: var(--ut-color-text-primary);
+  font-size: var(--ut-font-size-lg, 16px);
+  line-height: var(--ut-line-height-message, 22px);
+  font-weight: 700;
+}
+
+:where(.summary-screen, [data-ut-surface="summary"]) .summary-state__description {
+  max-width: 260px;
+  margin: 6px 0 0;
+  color: var(--ut-color-text-secondary);
+  font-size: var(--ut-font-size-sm-plus, 13px);
+  line-height: var(--ut-line-height-control, 20px);
+  font-weight: 400;
+}
+
+:where(.summary-screen, [data-ut-surface="summary"]) .summary-state__action {
+  --button-margin: 18px 0 0;
+  width: auto;
+  min-width: 162px;
+  margin: 18px 0 0;
+}
+
+:where(.summary-screen, [data-ut-surface="summary"]) .summary-credit-card {
+  align-self: center;
+  width: min(100%, 340px);
+  min-height: 0;
+  margin: auto;
+  padding: 24px 22px;
+  border: 1px solid var(--ut-color-border-subtle);
+  border-radius: var(--ut-radius-card);
+  background: var(--ut-color-background-surface);
+  box-shadow: none;
+}
+
+:where(.summary-screen, [data-ut-surface="summary"])
+  .summary-credit-card__description {
+  max-width: 286px;
+}
+
+:where(.summary-screen, [data-ut-surface="summary"])
+  .summary-credit-card__unlocked {
+  max-width: 286px;
+  margin: 9px 0 0;
+  color: var(--ut-color-text-secondary);
+  font-size: var(--ut-font-size-sm-plus, 13px);
+  font-weight: 400;
+  line-height: var(--ut-line-height-control, 20px);
+}
+
+:where(.summary-screen, [data-ut-surface="summary"])
+  .summary-credit-card__refill {
+  width: min(100%, 240px);
+  margin-top: 14px;
+  padding: 8px 12px;
+  box-sizing: border-box;
+  border: 1px solid var(--ut-color-border-subtle);
+  border-radius: var(--ut-radius-md);
+  background: var(--ut-color-background-raised);
+  color: var(--ut-color-text-primary);
+  font-variant-numeric: tabular-nums;
+  font-size: var(--ut-font-size-sm-plus, 13px);
+  font-weight: 600;
+  line-height: 18px;
+}
+
+:where(.summary-screen, [data-ut-surface="summary"])
+  .summary-credit-card__action {
+  --button-margin: 16px 0 0;
+  margin-top: 16px;
+}
+
+[data-ut-surface="summary"] #videoSummarizeContainer
+  .content-container[data-state="active"]:has(> .summary-state) {
+  display: flex;
+  flex-direction: column;
+}
+
+[data-ut-surface="summary"] #videoSummarizeContainer .summary-state {
+  flex: 1 1 auto;
+  min-height: 266px;
+}
+
+[data-ut-surface="summary"] #videoSummarizeContainer .summary-credit-card {
+  flex: 0 1 auto;
+  width: min(calc(100% - 28px), 340px);
+  min-height: 0;
+  margin: auto;
+}
+
+[data-ut-surface="summary"] #videoSummarizeContainer .summary-header-actions {
+  gap: 6px;
+}
+
+:where(.summary-screen, [data-ut-surface="summary"]) .summary-insight-row {
+  display: inline-flex;
+  align-items: flex-start;
+  margin-block-end: var(--ut-space-3);
+}
+
+:where(.summary-screen, [data-ut-surface="summary"]) .summary-insight-heading {
+  margin-block-end: var(--ut-space-2);
+}
+
+:where(.summary-screen, [data-ut-surface="summary"]) .summary-comments-heading {
+  margin-block-end: var(--ut-space-5);
+}
+
+@media (max-width: 420px) {
+  :where(.summary-screen, [data-ut-surface="summary"])
+    .summary-credit-card {
+    width: 100%;
+    padding: 20px 16px;
+    border-radius: var(--ut-radius-dialog);
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(.summary-screen, [data-ut-surface="summary"])
+    .summary-state__action {
+    transition-duration: 1ms;
+  }
+}

@@ -1,0 +1,13 @@
+2026-10-30 12:03:42.399 [info] [node-compile-cache] main: packaged cache inactive (status: disabled, configured: /usr/share/code/resources/app/node-compile-cache/main, active: none)
+2026-10-30 12:03:42.405 [info] StorageMainService: creating application shared storage
+2026-10-30 12:03:42.569 [info] [shared storage] Creating shared storage database at '/home/kirill/.vscode-shared/sharedStorage/state.vscdb' (wasCreated: false)
+2026-10-30 12:03:42.570 [info] [shared storage] Initializing fallback application storage (path: /home/kirill/.config/Code/User/globalStorage/state.vscdb)
+2026-10-30 12:03:42.650 [info] [shared storage] Fallback application storage initialized with 93 items
+2026-10-30 12:03:43.701 [info] update#setState idle
+2026-10-30 12:03:43.748 [info] AgentHostProcessManager: agent host started
+2026-10-30 12:03:44.608 [error] [AgentHost:stderr] (node:16730) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+
+2026-10-30 12:04:13.703 [info] update#setState checking for updates
+2026-10-30 12:04:13.775 [info] update#setState available for download
+2026-10-30 12:06:36.453 [info] Extension host with pid 16751 exited with code: 0, signal: unknown.

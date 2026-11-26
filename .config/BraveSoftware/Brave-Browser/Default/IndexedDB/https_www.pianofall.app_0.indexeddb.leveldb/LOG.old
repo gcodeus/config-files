@@ -1,0 +1,6 @@
+2026/11/17-21:11:51.403 ae4 Creating DB /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.pianofall.app_0.indexeddb.leveldb since it was missing.
+2026/11/17-21:11:51.408 ae4 Reusing MANIFEST /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.pianofall.app_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/17-21:12:26.212 ae4 Level-0 table #5: started
+2026/11/17-21:12:26.214 ae4 Level-0 table #5: 826 bytes OK
+2026/11/17-21:12:26.217 ae4 Delete type=0 #3
+2026/11/17-21:12:26.217 ae4 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

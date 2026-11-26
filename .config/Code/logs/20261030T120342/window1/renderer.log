@@ -1,0 +1,156 @@
+2026-10-30 12:03:43.622 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.vscode-pull-request-github' wants API proposal 'agentsWindowActivation' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-10-30 12:03:43.713 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-10-30 12:03:43.736 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-10-30 12:03:44.076 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-10-30 12:03:44.164 [info] Started local extension host with pid 16751.
+2026-10-30 12:03:44.345 [error] Extension 'github.copilot-chat' appears in product.json but enables LESS API proposals than the extension wants.
+package.json (LOSES): agentSessionsWorkspace
+speech
+agentsWindowConfiguration
+chatDebug
+chatHooks
+envIsConnectionMetered
+extensionsAny
+newSymbolNamesProvider
+interactive
+codeActionAI
+activeComment
+commentReveal
+contribCommentThreadAdditionalMenu
+contribCommentsViewThreadMenus
+contribChatEditorInlineGutterMenu
+documentFiltersExclusive
+embeddings
+findTextInFiles
+findTextInFiles2
+languageModelToolSupportsModel
+findFiles2
+textSearchProvider
+terminalDataWriteEvent
+terminalExecuteCommandEvent
+terminalSelection
+terminalQuickFixProvider
+mappedEditsProvider
+aiRelatedInformation
+aiSettingsSearch
+chatParticipantAdditions
+defaultChatParticipant
+contribSourceControlInputBoxMenu
+authLearnMore
+authIssuers
+testObserver
+aiTextSearchProvider
+chatParticipantPrivate
+chatProvider
+contribDebugCreateConfiguration
+chatReferenceDiagnostic
+textSearchProvider2
+chatReferenceBinaryData
+languageModelSystem
+languageModelCapabilities
+languageModelPricing
+languageModelRateLimit
+inlineCompletionsAdditions
+chatStatusItem
+chatInputNotification
+taskProblemMatcherStatus
+contribLanguageModelToolSets
+textDocumentChangeReason
+resolvers
+taskExecutionTerminal
+dataChannels
+languageModelThinkingPart
+chatSessionsProvider
+devDeviceId
+contribEditorContentMenu
+chatPromptFiles
+mcpServerDefinitions
+tabInputMultiDiff
+workspaceTrust
+environmentPower
+terminalTitle
+toolInvocationApproveCombination
+chatSessionCustomizationProvider
+product.json (WINS): agentSessionsWorkspace
+agentsWindowConfiguration
+interactive
+terminalDataWriteEvent
+terminalExecuteCommandEvent
+terminalSelection
+terminalQuickFixProvider
+chatParticipantAdditions
+defaultChatParticipant
+embeddings
+chatProvider
+mappedEditsProvider
+aiRelatedInformation
+aiSettingsSearch
+codeActionAI
+findTextInFiles
+findTextInFiles2
+textSearchProvider
+textSearchProvider2
+activeComment
+commentReveal
+contribSourceControlInputBoxMenu
+contribCommentEditorActionsMenu
+contribCommentThreadAdditionalMenu
+contribCommentsViewThreadMenus
+contribChatEditorInlineGutterMenu
+extensionAffinity
+newSymbolNamesProvider
+findFiles2
+chatReferenceDiagnostic
+extensionsAny
+authLearnMore
+testObserver
+aiTextSearchProvider
+documentFiltersExclusive
+chatParticipantPrivate
+contribDebugCreateConfiguration
+inlineCompletionsAdditions
+chatReferenceBinaryData
+languageModelSystem
+languageModelCapabilities
+languageModelThinkingPart
+languageModelToolSupportsModel
+chatStatusItem
+taskProblemMatcherStatus
+contribLanguageModelToolSets
+textDocumentChangeReason
+resolvers
+taskExecutionTerminal
+dataChannels
+chatSessionsProvider
+chatSessionCustomizationProvider
+devDeviceId
+contribEditorContentMenu
+tokenInformation
+toolInvocationApproveCombination
+chatPromptFiles
+mcpServerDefinitions
+tabInputMultiDiff
+workspaceTrust
+chatHooks
+chatDebug
+envIsConnectionMetered
+environmentPower
+terminalTitle
+languageModelPricing
+chatInputNotification
+speech
+DELTA: authIssuers
+languageModelRateLimit
+2026-10-30 12:03:44.711 [info] [RemoteAgentHostProtocol] Sending initialize: address=local clientId=8966408b-b20f-42c4-8c2a-e06e9bf23d08 requestId=1
+2026-10-30 12:03:44.869 [info] [RemoteAgentHostProtocol] Initialized: address=local clientId=8966408b-b20f-42c4-8c2a-e06e9bf23d08 durationMs=1131
+2026-10-30 12:03:44.878 [info] [AgentHost:renderer] Protocol connection established; clientId=8966408b-b20f-42c4-8c2a-e06e9bf23d08
+2026-10-30 12:03:45.533 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-10-30 12:03:45.962 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-10-30 12:03:46.084 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-10-30 12:03:47.233 [error] [Extension Host] (node:16751) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-10-30 12:03:47.721 [info] [RemoteAgentHostProtocol] Mirroring configuration to host root config from DEFAULT: overlapProviderPreparation=true (chat.agentHost.experimental.overlapProviderPreparation), workspaceSnapshotEnabled=true (chat.experimental.workspaceSnapshot), migrateLegacyCopilotCliEnabled=true (chat.agentSessions.migrateLegacyCopilotCli)
+2026-10-30 12:03:48.098 [info] [AgentHost] Authenticating for resource: https://api.github.com
+2026-10-30 12:03:48.112 [info] [AgentHost] Authenticating for resource: https://api.github.com/repos
+2026-10-30 12:03:48.615 [info] [perf] Render performance baseline is 42ms
+2026-10-30 12:03:50.528 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false

@@ -1,0 +1,41 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.patterns {
+  .ut-screen-shell {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .ut-screen-shell__content {
+    min-height: 0;
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+  }
+
+  .ut-sticky-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--ut-space-3);
+    margin-block-start: auto;
+    padding-block-start: var(--ut-space-4);
+    padding-block-end: max(var(--ut-space-4), env(safe-area-inset-bottom));
+  }
+
+  .ut-sticky-actions[data-columns="2"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @media (max-width: 360px) {
+    .ut-sticky-actions[data-collapse="narrow"] {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+}

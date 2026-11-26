@@ -1,0 +1,109 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/* Entry Confirmation styling, with typography scaled for the compact popup. */
+.layout--default:has(#openingTimerWaitScreen) {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.layout--default:has(#openingTimerWaitScreen) > .outlet {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+  box-sizing: border-box;
+}
+
+#openingTimerWaitScreen {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  max-width: none;
+  width: 100%;
+}
+
+#openingTimerWaitScreen .ut-screen__body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  text-align: center;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  margin: auto;
+  width: 100%;
+  padding: 24px 12px max(24px, 8dvh);
+  max-width: 560px;
+  overflow-wrap: anywhere;
+}
+
+#openingTimerWaitScreen #question-section h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.3;
+  white-space: pre-wrap;
+  color: var(--ut-color-text-primary);
+}
+
+#openingTimerWaitScreen #question-section:has(h1[data-message-size="medium"]) h1 { font-size: 20px; }
+#openingTimerWaitScreen #question-section:has(h1[data-message-size="long"]) h1 { font-size: 18px; }
+
+#openingTimerWaitScreen #loadContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 28px;
+  margin-top: 32px;
+}
+
+#openingTimerWaitScreen #loadContainer:empty { display: none; }
+#openingTimerWaitScreen [hidden] { display: none; }
+
+/* Preserve the loader preference without the legacy dots or clock face. */
+#openingTimerWaitScreen #countdown-indicator {
+  width: min(252px, 100%);
+  height: 5.4px;
+  margin: 0;
+  overflow: hidden;
+  border-radius: var(--ut-radius-full);
+  background: var(--ut-color-border-subtle);
+}
+
+#openingTimerWaitScreen .dots-container {
+  height: 100%;
+  background: var(--ut-color-state-selected);
+  transform-origin: left center;
+  animation: focus-entry-progress var(--focus-entry-duration) linear forwards;
+}
+
+#openingTimerWaitScreen .dot,
+#openingTimerWaitScreen .countdown-svg { display: none; }
+#openingTimerWaitScreen .countdown-text-wrapper { position: static; }
+#openingTimerWaitScreen #countdown-text {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  font-variant-numeric: tabular-nums;
+  color: var(--ut-color-text-secondary);
+}
+
+@keyframes focus-entry-progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  #openingTimerWaitScreen .dots-container { animation: none; }
+}
+@media (max-height: 540px) {
+  #openingTimerWaitScreen .ut-screen__body { padding-block: 12px; }
+  #openingTimerWaitScreen #loadContainer { margin-top: 16px; }
+}

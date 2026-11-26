@@ -1,0 +1,70 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/** UnTrapGroup — Copyright © 2026 Yevhen Tretiakov. All rights reserved. */
+/* Color the existing field border; never add a focus ring or change geometry.
+ * Scope native elements to extension surfaces, including injected UI. */
+:where([data-ut-design-system], [data-ut-environment="host-page"], [data-ut-surface])
+:is(input:not([type="checkbox"], [type="radio"], [type="range"], [type="color"], [type="file"], [type="button"], [type="submit"], [type="reset"], [type="image"], [type="hidden"]), textarea):focus {
+  outline: var(--_ut-focus-system-outline, none) !important;
+  box-shadow: none !important;
+}
+:where([data-ut-design-system], [data-ut-environment="host-page"], [data-ut-surface])
+:is(input:not([type="checkbox"], [type="radio"], [type="range"], [type="color"], [type="file"], [type="button"], [type="submit"], [type="reset"], [type="image"], [type="hidden"]), textarea):focus:not([aria-invalid="true"], [data-invalid="true"]):not(:where([aria-invalid="true"], [data-invalid="true"]) *) {
+  border-color: var(--ut-interaction-focus-edge, var(--ut-color-focus-ring)) !important;
+}
+:where([data-ut-design-system], [data-ut-environment="host-page"], [data-ut-surface])
+:is(.ut-field__control, .ut-number-field.ut-form-control):has(:is(input, textarea):focus) {
+  outline: var(--_ut-focus-system-outline, none) !important;
+  box-shadow: none !important;
+}
+:where([data-ut-design-system], [data-ut-environment="host-page"], [data-ut-surface])
+:is(.ut-field__control, .ut-number-field.ut-form-control):has(:is(input, textarea):focus):not([aria-invalid="true"], [data-invalid="true"]):not(:has([aria-invalid="true"], [data-invalid="true"])) {
+  border-color: var(--ut-interaction-focus-edge, var(--ut-color-focus-ring)) !important;
+}
+
+/* Bordered select-like controls keep their native hit target and validation.
+ * Compact full-row selects use the row's Surface Focus instead. */
+:where([data-ut-design-system], [data-ut-environment="host-page"], [data-ut-surface])
+.ut-select:not([data-variant="compact"]):not(:disabled):focus-visible:not([aria-invalid="true"], [data-invalid="true"]) {
+  outline: var(--_ut-focus-system-outline, none);
+  outline-offset: -1px;
+  border-color: var(--ut-interaction-focus-edge, var(--ut-color-focus-ring));
+}
+:where([data-ut-design-system], [data-ut-environment="host-page"], [data-ut-surface])
+.ut-time-range-field:has(select:not(:disabled):focus-visible):not(:has(select[aria-invalid="true"])) {
+  outline: var(--_ut-focus-system-outline, none);
+  outline-offset: -1px;
+  border-color: var(--ut-interaction-focus-edge, var(--ut-color-focus-ring));
+}
+/* Invalid retains its existing error border; one inner error edge identifies
+ * keyboard position without substituting a neutral border or new error color. */
+:where([data-ut-design-system], [data-ut-environment="host-page"], [data-ut-surface])
+:is(input.ut-form-control, textarea.ut-form-control):is([aria-invalid="true"], [data-invalid="true"]):focus,
+:where([data-ut-design-system], [data-ut-environment="host-page"], [data-ut-surface])
+:is(.ut-field__control, .ut-number-field.ut-form-control):has(:is(input, textarea):focus):is([aria-invalid="true"], [data-invalid="true"], :has([aria-invalid="true"], [data-invalid="true"])) {
+  box-shadow: inset 0 0 0 1px var(--ut-validation-field-border) !important;
+}
+:where([data-ut-design-system], [data-ut-environment="host-page"], [data-ut-surface])
+.ut-time-range-field:has(select[aria-invalid="true"]:focus-visible) {
+  box-shadow: inset 0 0 0 1px var(--ut-time-field-error);
+}
+
+@media (forced-colors: active) {
+  :where([data-ut-design-system], [data-ut-environment="host-page"], [data-ut-surface])
+  :is(input:not([type="checkbox"], [type="radio"], [type="range"], [type="color"], [type="file"], [type="button"], [type="submit"], [type="reset"], [type="image"], [type="hidden"]), textarea):focus,
+  :where([data-ut-design-system], [data-ut-environment="host-page"], [data-ut-surface])
+  :is(.ut-field__control, .ut-number-field.ut-form-control):has(:is(input, textarea):focus) {
+    outline-offset: -1px;
+  }
+  :where([data-ut-design-system], [data-ut-environment="host-page"], [data-ut-surface])
+  :is(.ut-field__control, .ut-number-field.ut-form-control) > input {
+    /* The enclosing field owns the single system-color focus edge. */
+    --_ut-focus-system-outline: none;
+  }
+}

@@ -1,0 +1,17 @@
+2026/11/21-23:07:49.772 1f74 Reusing MANIFEST /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_kinogoo.fm_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/21-23:07:49.772 1f74 Recovering log #15
+2026/11/21-23:07:49.773 1f74 Reusing old log /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_kinogoo.fm_0.indexeddb.leveldb/000015.log 
+2026/11/21-23:07:49.773 1f74 Delete type=2 #14
+2026/11/21-23:07:50.564 1f74 Level-0 table #20: started
+2026/11/21-23:07:50.570 1f74 Level-0 table #20: 234020 bytes OK
+2026/11/21-23:07:50.574 1f74 Delete type=0 #15
+2026/11/21-23:07:50.930 1f74 Level-0 table #22: started
+2026/11/21-23:07:50.934 1f74 Level-0 table #22: 199703 bytes OK
+2026/11/21-23:07:50.937 1f74 Delete type=0 #19
+2026/11/21-23:07:50.938 1f74 Manual compaction at level-0 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at '\x00\x03\x01\x02\x03\x00\x00\x00\x00\x00\x00,@' @ 7607 : 1
+2026/11/21-23:07:50.938 1f74 Compacting 2@0 + 1@1 files
+2026/11/21-23:07:50.946 1f74 Generated table #23@0: 4 keys, 262 bytes
+2026/11/21-23:07:50.946 1f74 Compacted 2@0 + 1@1 files => 262 bytes
+2026/11/21-23:07:50.948 1f74 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/21-23:07:50.949 1f74 Delete type=2 #22
+2026/11/21-23:07:50.949 1f74 Manual compaction at level-0 from '\x00\x03\x01\x02\x03\x00\x00\x00\x00\x00\x00,@' @ 7607 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)

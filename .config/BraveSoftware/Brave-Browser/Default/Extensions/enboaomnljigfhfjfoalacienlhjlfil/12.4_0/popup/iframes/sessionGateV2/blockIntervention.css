@@ -1,0 +1,31 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/* Blocking shares the flat entry/break composition; no legacy card or illustration. */
+#sessionGate:has(.block-intervention) { overflow: auto; }
+.block-intervention {
+  box-sizing: border-box;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: max(24px, env(safe-area-inset-top)) max(24px, env(safe-area-inset-right)) max(24px, env(safe-area-inset-bottom)) max(24px, env(safe-area-inset-left));
+}
+.block-intervention__group {
+  width: 100%;
+  max-width: 480px;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+/* Typography is shared with Session Configurator and Break Intervention. */
+.block-intervention h1 { margin: 0; }
+.block-intervention__timer { margin: 24px 0 0; direction: ltr; }
+.block-intervention__label { margin: 12px 0 0; }
+.block-intervention__timer:empty,
+.block-intervention__timer:empty + .block-intervention__label { display: none; }
+@media (max-height: 400px) { .block-intervention { padding-block: 24px; } }

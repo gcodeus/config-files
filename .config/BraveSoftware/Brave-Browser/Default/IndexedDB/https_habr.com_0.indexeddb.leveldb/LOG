@@ -1,0 +1,6 @@
+2026/11/21-07:03:47.554 c3b Creating DB /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_habr.com_0.indexeddb.leveldb since it was missing.
+2026/11/21-07:03:47.559 c3b Reusing MANIFEST /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_habr.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/21-07:05:39.844 c3e Level-0 table #5: started
+2026/11/21-07:05:39.848 c3e Level-0 table #5: 801 bytes OK
+2026/11/21-07:05:39.851 c3e Delete type=0 #3
+2026/11/21-07:05:39.851 c3e Manual compaction at level-0 from (begin) .. (end); will stop at (end)

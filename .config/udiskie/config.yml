@@ -1,0 +1,14 @@
+program_options:
+  automount: true          # автомонтировать при подключении (по умолчанию true)
+  notify: false             # уведомления
+  tray: auto               # иконка в трее (auto = скрывать когда пусто)
+  file_manager: "yazi"      # программа для открытия папки (можно указать yazi)
+  # file_manager: xdg-open # или стандартный
+
+mount_options:
+  # Правила для конкретных файловых систем / устройств
+  - id_type: vfat
+    options: [uid=1000, gid=1000, umask=002]
+  - id_uuid: "9d53-13ba"
+    options: [noexec, nodev]
+

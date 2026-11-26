@@ -1,0 +1,25 @@
+2026/11/24-08:02:06.184 a84 Reusing MANIFEST /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.avito.ru_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/24-08:02:06.185 a84 Recovering log #67
+2026/11/24-08:02:06.185 a84 Reusing old log /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.avito.ru_0.indexeddb.leveldb/000067.log 
+2026/11/24-08:02:06.185 a84 Delete type=2 #66
+2026/11/24-08:02:06.209 a84 Level-0 table #72: started
+2026/11/24-08:02:06.211 a84 Level-0 table #72: 1367 bytes OK
+2026/11/24-08:02:06.214 a84 Delete type=0 #67
+2026/11/24-08:02:06.214 a84 Manual compaction at level-0 from '\x00\x19\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x1a\x00\x00\x00' @ 0 : 0; will stop at '\x00\x19\x00\x00\x05' @ 724 : 1
+2026/11/24-08:02:06.214 a84 Compacting 1@0 + 1@1 files
+2026/11/24-08:02:06.217 a84 Generated table #73@0: 197 keys, 3056 bytes
+2026/11/24-08:02:06.217 a84 Compacted 1@0 + 1@1 files => 3056 bytes
+2026/11/24-08:02:06.219 a84 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/24-08:02:06.219 a84 Delete type=2 #72
+2026/11/24-08:02:06.220 a84 Manual compaction at level-0 from '\x00\x19\x00\x00\x05' @ 724 : 1 .. '\x00\x1a\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/11/24-08:02:33.741 a87 Level-0 table #75: started
+2026/11/24-08:02:33.743 a87 Level-0 table #75: 1758 bytes OK
+2026/11/24-08:02:33.745 a87 Delete type=2 #69
+2026/11/24-08:02:33.745 a87 Delete type=0 #71
+2026/11/24-08:02:33.746 a87 Manual compaction at level-0 from '\x00\x1a\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x1b\x00\x00\x00' @ 0 : 0; will stop at '\x00\x1a\x00\x00\x05' @ 770 : 1
+2026/11/24-08:02:33.746 a87 Compacting 1@0 + 1@1 files
+2026/11/24-08:02:33.748 a87 Generated table #76@0: 205 keys, 3137 bytes
+2026/11/24-08:02:33.748 a87 Compacted 1@0 + 1@1 files => 3137 bytes
+2026/11/24-08:02:33.750 a87 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/24-08:02:33.750 a87 Delete type=2 #75
+2026/11/24-08:02:33.750 a87 Manual compaction at level-0 from '\x00\x1a\x00\x00\x05' @ 770 : 1 .. '\x00\x1b\x00\x00\x00' @ 0 : 0; will stop at (end)

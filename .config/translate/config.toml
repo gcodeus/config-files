@@ -1,0 +1,83 @@
+version = 'v0.7.0'
+schema = 2
+
+[general]
+default_target = 'en'
+default_source = 'auto'
+pair = false
+pair_with = 'en'
+learn = false
+remember_last_pair = true
+live_translate = false
+debounce_ms = 700
+engine = 'auto'
+tier = 'fast'
+preset = 'contextual'
+alternatives_count = 3
+stream = true
+color = 'auto'
+debug = false
+
+[chain]
+order = ['copilot', 'ollama', 'google', 'dict']
+
+[[provider]]
+name = 'copilot'
+type = 'openai'
+base_url = 'http://localhost:4141/v1'
+model = 'claude-sonnet-5'
+model_fast = 'claude-haiku-4-5'
+model_max = 'claude-opus-4-8'
+
+[[provider]]
+name = 'ollama'
+type = 'ollama'
+base_url = 'http://localhost:11434/v1'
+model = 'llama3.2:3b'
+
+[[provider]]
+name = 'openrouter'
+type = 'openrouter'
+base_url = 'https://openrouter.ai/api/v1'
+model = 'anthropic/claude-sonnet-5'
+api_key_env = 'OPENROUTER_API_KEY'
+
+[google]
+enabled = true
+endpoint = 'https://translate.googleapis.com/translate_a/single'
+extra_dt = ['bd', 'at']
+user_agent = 'Mozilla/5.0 translate-cli'
+timeout_ms = 4000
+
+[dict]
+enabled = true
+source = 'local'
+endpoint = 'https://api.dictionaryapi.dev/api/v2/entries'
+lang = 'en'
+fuzzy = true
+cedict_url = 'https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz'
+ecdict_url = 'https://raw.githubusercontent.com/skywind3000/ECDICT/master/ecdict.csv'
+auto_download = false
+api_fallback = true
+
+[smartdict]
+close_distance = 1
+preset = 'dictionary'
+define_default = true
+
+[tts]
+enabled = true
+auto_speak = false
+order = ['native', 'google']
+prefer_foreign = true
+google_tts_url = 'https://translate.google.com/translate_tts'
+user_agent = 'Mozilla/5.0 translate-cli'
+timeout_ms = 5000
+
+[history]
+enabled = true
+backend = 'jsonl'
+
+[server]
+port = 4155
+bind = '127.0.0.1'

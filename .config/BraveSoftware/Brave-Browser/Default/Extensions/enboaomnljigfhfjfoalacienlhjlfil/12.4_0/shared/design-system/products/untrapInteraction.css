@@ -1,0 +1,179 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/* Phase B. These audited families have no base shadow; the inset edge is an
+ * independent focus layer, never a new fill. Unlayered to beat only the existing
+ * scoped compatibility suppression. Non-migrated focus remains untouched. */
+:is(:root[data-ut-design-system], [data-ut-surface]) :is(
+  .ut-list-row[data-appearance="navigation"], .ut-focus-visible,
+  .ut-menu-option, .ut-top-select, .ut-menu-button, .ut-category-header,
+  .ut-navigation-row, .ut-navigation-card,
+  .ut-settings-list .ut-menu-list__item, .ut-settings-list .ut-list-row,
+  .ut-setting-row, .ut-feature-group > .ut-see-all-action
+):not(:disabled, [aria-disabled="true"], [aria-busy="true"]):focus-visible,
+:is(:root[data-ut-design-system], [data-ut-surface]) :is(
+  .ut-setting-row, .ut-settings-list .ut-menu-list__item,
+  .ut-settings-list .ut-option-row:not(:has(.ut-setting-row)):not(.ut-setting-row *),
+  .ut-quick-toggle-row, .ut-toggle-row[data-appearance="settings"],
+  .ut-radio-group[data-appearance="settings"] .ut-radio-row
+):not([aria-disabled="true"], [aria-busy="true"]):has(:is(input, select, button):not(:disabled):focus-visible) {
+  outline: var(--_ut-focus-system-outline, none);
+  outline-offset: -1px;
+  box-shadow: inset 0 0 0 1px var(--ut-interaction-focus-edge);
+}
+
+/* Legacy labels transition all properties. Keep their existing timing for
+ * paint, but never animate the newly added keyboard edge or focus corner. */
+:is(:root[data-ut-design-system], [data-ut-surface]) .ut-settings-list .ut-setting-row {
+  transition-property: background-color, color, border-color;
+}
+
+/* Clipped lists paint square interior rows. Only the focused outer corners
+ * follow the enclosing card's inner radius; no padding/height/overflow changes.
+ * Covers direct rows and the existing two-level form wrappers. */
+:is(:root[data-ut-design-system], [data-ut-surface]) :is(
+  .ut-settings-list > :first-child,
+  .ut-settings-list > .ut-menu-list__wrapper > :first-child,
+  .ut-settings-list > .ut-menu-list__wrapper > :first-child > .ut-setting-row,
+  .ut-settings-list > :first-child > .ut-setting-row,
+  .ut-settings-list > .ut-form-row:first-child > .ut-option-row > .ut-setting-row,
+  .ut-radio-group[data-appearance="settings"] > :first-child
+):is(:focus-visible, :has(:focus-visible)) {
+  border-start-start-radius: calc(var(--ut-radius-card) - 1px);
+  border-start-end-radius: calc(var(--ut-radius-card) - 1px);
+}
+:is(:root[data-ut-design-system], [data-ut-surface]) :is(
+  .ut-settings-list > :last-child,
+  .ut-settings-list > .ut-menu-list__wrapper > :last-child,
+  .ut-settings-list > .ut-menu-list__wrapper > :last-child > .ut-setting-row,
+  .ut-settings-list > :last-child > .ut-setting-row,
+  .ut-settings-list > .ut-form-row:last-child > .ut-option-row > .ut-setting-row,
+  .ut-radio-group[data-appearance="settings"] > :last-child
+):is(:focus-visible, :has(:focus-visible)) {
+  border-end-start-radius: calc(var(--ut-radius-card) - 1px);
+  border-end-end-radius: calc(var(--ut-radius-card) - 1px);
+}
+
+/* Compact controls: the same semantic edge, slightly clearer at small sizes. */
+:is(:root[data-ut-design-system], [data-ut-surface]) :is(
+  .ut-segmented-control[data-content] > [role="tab"],
+  .ut-segmented-control__option[data-appearance="schedule"],
+  .summary-settings-button,
+  .ut-icon-button[data-appearance="compact-utility"],
+  .ut-icon-button[data-tone="danger"][data-schedule-action="remove-range"]
+):not(:disabled, [aria-disabled="true"], [aria-busy="true"]):focus-visible,
+:is(:root[data-ut-design-system], [data-ut-surface]) .ut-segmented-control__radio > input:not(:disabled):focus-visible + .ut-segmented-control__option[data-appearance="schedule"] {
+  outline: var(--_ut-focus-system-outline, none);
+  outline-offset: -1px;
+  box-shadow: inset 0 0 0 1.5px var(--ut-interaction-focus-edge);
+}
+:is(:root[data-ut-design-system], [data-ut-surface]) .ut-segmented-control__option[data-appearance="schedule"]:is([aria-selected="true"], [aria-pressed="true"]):not(:disabled, [aria-disabled="true"]):focus-visible,
+:is(:root[data-ut-design-system], [data-ut-surface]) .ut-segmented-control__radio > input:checked:not(:disabled):focus-visible + .ut-segmented-control__option[data-appearance="schedule"],
+:is(:root[data-ut-design-system], [data-ut-surface]) .ut-button[data-ut-button][data-variant="protective"]:not(:disabled, [aria-disabled="true"], [aria-busy="true"]):focus-visible {
+  outline: var(--_ut-focus-system-outline, none);
+  outline-offset: -1px;
+  box-shadow: inset 0 0 0 1.5px var(--ut-interaction-focus-edge-inverse);
+}
+
+/* Quiet action rows only: native/ARIA disabled is not Busy or Plus Locked.
+ * Preserve the contextual surface. Children with explicit icon/label colors
+ * use the same content token; no whole-row washout. */
+:is(:root[data-ut-design-system], [data-ut-surface]) :is(
+  .ut-settings-list button.ut-menu-list__item,
+  .ut-settings-list button.ut-list-row,
+  button.ut-navigation-row, button.ut-navigation-card
+):is(:disabled, [aria-disabled="true"]):not([aria-busy="true"], [data-loading="true"], [data-plus-feature], [data-locked="true"], :has(.ut-badge[data-variant="plus"])) {
+  color: var(--ut-color-text-disabled);
+  opacity: 1;
+}
+:is(:root[data-ut-design-system], [data-ut-surface]) :is(
+  .ut-settings-list button.ut-menu-list__item,
+  .ut-settings-list button.ut-list-row,
+  button.ut-navigation-row, button.ut-navigation-card
+):is(:disabled, [aria-disabled="true"]):not([aria-busy="true"], [data-loading="true"], [data-plus-feature], [data-locked="true"], :has(.ut-badge[data-variant="plus"])) :is(span, i, svg) {
+  color: var(--ut-color-text-disabled);
+}
+
+/* Radio-backed strong choices expose availability on the native input rather
+ * than on their painted span. Preserve the schedule family's disabled recipe. */
+@layer ut.surfaces {
+  .ut-segmented-control__radio > input:disabled + .ut-segmented-control__option[data-appearance="schedule"] {
+    background: var(--ut-schedule-disabled);
+    border-color: var(--ut-schedule-disabled-border);
+    color: var(--ut-schedule-disabled-text);
+    --ut-schedule-icon: var(--ut-schedule-disabled-text);
+    cursor: not-allowed;
+  }
+}
+
+/* High-contrast modes suppress box shadows. Keep native system-color focus
+ * for the same migrated targets; ordinary Light/Dark rendering is unchanged. */
+@media (forced-colors: active) {
+  :is(:root[data-ut-design-system], [data-ut-surface], [data-ut-environment="host-page"]) {
+    --_ut-focus-system-outline: 1px solid CanvasText;
+  }
+}
+
+/* Approved Filled B. Product opt-in: shared fallback and sibling products keep
+ * their own policies. These shared Button variants have no ordinary shadow. */
+:is(:root[data-ut-design-system], [data-ut-surface]) .ut-button[data-ut-button]:is(
+  [data-variant="primary"], [data-variant="secondary"], [data-variant="destructive"]
+):not(:disabled, [aria-disabled="true"], [aria-busy="true"], [data-loading="true"]):focus-visible {
+  outline: var(--_ut-focus-system-outline, none);
+  outline-offset: -1px;
+  box-shadow: inset 0 0 0 1.5px var(--ut-interaction-focus-edge-inverse);
+}
+
+/* Approved lightweight Text A. Preserve the original hit target and typography;
+ * only the keyboard paint changes. Availability always takes precedence. */
+:is(:root[data-ut-design-system], [data-ut-surface]) :is(
+  .ut-button[data-ut-button][data-variant="text"],
+  .ut-button[data-appearance="text"]:not([data-tone="danger"]),
+  .ut-link-button:not(.summary-timestamp__time),
+  .ut-feature-group > .ut-see-all-action
+):not(:disabled, [aria-disabled="true"], [aria-busy="true"], [data-loading="true"], [data-locked="true"]):focus-visible {
+  outline: var(--_ut-focus-system-outline, none);
+  outline-offset: -1px;
+  box-shadow: none;
+  color: var(--ut-color-text-primary);
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+/* Interior A: a decorated select in a middle grouped item, never navigation or
+ * a first/last edge. Existing wrappers are explicit; no label-based targeting.
+ * Older engines keep full-strength R3 if color-mix is unavailable. */
+@supports (color: color-mix(in srgb, currentColor 55%, transparent)) {
+  :is(:root[data-ut-design-system], [data-ut-surface]) :is(
+    .ut-settings-list > .ut-select-row:not(:first-child):not(:last-child),
+    .ut-settings-list > :not(:first-child):not(:last-child) > .ut-select-row,
+    .ut-settings-list > :not(:first-child):not(:last-child) > .ut-option-row > .ut-setting-row,
+    .ut-settings-list > .ut-menu-list__wrapper > .ut-select-row:not(:first-child):not(:last-child)
+  ):not([aria-disabled="true"], [aria-busy="true"]):has(select:not(:disabled):focus-visible) {
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ut-interaction-focus-edge) 55%, transparent);
+  }
+}
+
+/* Reachable dismissal/navigation utilities use Compact focus. Summary Copy and
+ * Timestamp retain their independently owned rules. Row-owned toggles untouched. */
+:is(:root[data-ut-design-system], [data-ut-surface]) :is(
+  .ut-icon-button[data-purpose="close"],
+  .backButton[data-purpose="back"],
+  .header-menu-button,
+  .ut-icon-button#clearSearch
+):not(:disabled, [aria-disabled="true"], [aria-busy="true"]):focus-visible {
+  outline: var(--_ut-focus-system-outline, none);
+  outline-offset: -1px;
+  box-shadow: inset 0 0 0 1.5px var(--ut-interaction-focus-edge);
+}
+
+/* Remove only the legacy keyboard-only fill, leaving pointer hover/press intact. */
+:is(:root[data-ut-design-system], [data-ut-surface]) .ut-button[data-appearance="text"]:not([data-tone="danger"], :disabled, [aria-disabled="true"], [aria-busy="true"], [data-loading="true"]):focus-visible:not(:hover):not(:active) {
+  background: transparent;
+}

@@ -1,0 +1,133 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/* Opt-in settings controls. Geometry is shared by both themes. */
+@layer ut.patterns {
+  .ut-number-field[data-appearance="settings"][data-state="visible"] {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 0 16px;
+  }
+  .ut-number-field[data-appearance="settings"] .ut-number-field__input {
+    box-sizing: border-box;
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    min-height: 42px;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    outline: none;
+    color: var(--ut-color-text-primary);
+    font-size: var(--ut-settings-input-font-size);
+    font-weight: 400;
+    line-height: 20px;
+    appearance: textfield;
+    -moz-appearance: textfield;
+  }
+  .ut-number-field[data-appearance="settings"] input::-webkit-inner-spin-button,
+  .ut-number-field[data-appearance="settings"] input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  .ut-number-field[data-appearance="settings"] .ut-number-field__suffix {
+    position: static;
+    transform: none;
+    flex: 0 1 auto;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    color: var(--ut-color-text-secondary);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+  }
+  .ut-number-field__steppers {
+    display: grid;
+    flex: 0 0 24px;
+  }
+  .ut-number-field__steppers button {
+    display: grid;
+    place-items: center;
+    width: 24px;
+    height: 16px;
+    padding: 0;
+    border: 0;
+    border-radius: var(--ut-radius-control-inner);
+    background: transparent;
+    color: var(--ut-radio-unselected);
+    cursor: pointer;
+  }
+  .ut-number-field__steppers svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .ut-number-field__steppers button:disabled { opacity: var(--ut-form-disabled-opacity); cursor: default; }
+  .ut-number-field__steppers button:not(:disabled):active { background: var(--ut-form-control-pressed-background); }
+
+  .ut-toggle-row[data-appearance="settings"] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 52px;
+    padding: 12px 16px;
+    --ut-form-border: var(--ut-color-border-subtle);
+    --ut-form-hover-border: var(--ut-color-border-subtle);
+    --ut-form-hover-background: linear-gradient(var(--ut-form-control-hover-background), var(--ut-form-control-hover-background)), var(--ut-color-background-surface);
+    --ut-form-pressed-background: linear-gradient(var(--ut-form-control-pressed-background), var(--ut-form-control-pressed-background)), var(--ut-color-background-surface);
+    cursor: pointer;
+  }
+  .ut-toggle-row__label { font-size: 14px; font-weight: 500; line-height: 20px; }
+  .ut-toggle-row[data-appearance="settings"] .ut-switch { flex: 0 0 auto; }
+  .ut-switch .ut-switch__track {
+    width: 44px;
+    height: 24px;
+    flex-basis: 44px;
+    background: var(--ut-switch-off);
+    box-shadow: none;
+    transition: background-color 150ms ease, box-shadow 150ms ease;
+  }
+  .ut-switch .ut-switch__track::after {
+    width: 20px;
+    height: 20px;
+    inset-block-end: 2px;
+    inset-inline-start: 2px;
+    background: var(--ut-switch-knob);
+    box-shadow: 0 1px 2px var(--ut-color-border-control);
+    transition: transform 150ms ease;
+  }
+  .ut-switch input:checked + .ut-switch__track { background: var(--ut-switch-on); }
+  .ut-switch input:checked + .ut-switch__track::after { transform: translateX(20px); }
+  [dir="rtl"] .ut-switch input:checked + .ut-switch__track::after { transform: translateX(-20px); }
+
+  /* Every UnTrap switch, including dynamically rendered settings, shares these states. */
+  .ut-switch input:focus-visible + .ut-switch__track {
+    outline: 2px solid var(--ut-color-focus-ring);
+    outline-offset: 2px;
+  }
+  .ut-switch:has(input:disabled) { opacity: 0.6; }
+  .ut-switch input:disabled + .ut-switch__track { opacity: 1; background: var(--ut-switch-disabled); }
+
+  @media (hover: hover) and (pointer: fine) {
+    .ut-switch:hover input:not(:disabled) + .ut-switch__track { box-shadow: inset 0 0 0 24px var(--ut-switch-hover); }
+    .ut-number-field__steppers button:not(:disabled):hover { background: var(--ut-form-control-hover-background); }
+  }
+  .ut-switch:active input:not(:disabled) + .ut-switch__track { box-shadow: inset 0 0 0 24px var(--ut-switch-pressed); }
+  .ut-toggle-row[data-appearance="settings"]:has(input:disabled) { --ut-form-disabled-opacity: 1; }
+  .ut-toggle-row[data-appearance="settings"] .ut-switch:has(input:disabled) { opacity: 0.6; }
+
+  .ut-toggle-row[data-appearance="settings"] input:disabled + .ut-switch__track { opacity: 1; }
+}

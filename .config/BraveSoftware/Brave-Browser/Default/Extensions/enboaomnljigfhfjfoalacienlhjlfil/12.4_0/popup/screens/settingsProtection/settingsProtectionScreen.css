@@ -1,0 +1,53 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/* Empty phrase metadata must not create an extra flex gap in password mode.
+ * Keep the row available when password validation has an error to display. */
+#settingsProtectionScreen .settingsProtectionCredentialMeta:has(.settingsProtectionPhraseTracking[hidden]):not(:has(.settingsProtectionError:not([hidden]))) {
+  display: none;
+}
+
+#settingsProtectionScreen .settingsProtectionCredential[hidden] {
+  display: none;
+}
+
+#settingsProtectionScreen .settingsProtectionPhraseTracking[hidden] {
+  display: none;
+}
+
+#settingsProtectionScreen .settingsProtectionError {
+  display: none;
+}
+
+#settingsProtectionScreen .settingsProtectionError:not([hidden]) {
+  display: flex;
+}
+
+#settingsProtectionScreen .settingsProtectionScopes {
+  border-radius: var(--ut-radius-card);
+  overflow: hidden;
+}
+
+#settingsProtectionScreen .settingsProtectionScopeRow:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  inset: auto 16px 0;
+  height: 1px;
+  background: var(--ut-color-divider-subtle);
+}
+
+#settingsProtectionScreen .settingsProtectionScopeRow > div {
+  min-width: 0;
+}
+
+/* Give the phone form enough scroll range to move its normal-flow submit
+   action above Safari's software keyboard. iPad, desktop, and unfocused phone
+   layouts retain their existing spacing. */
+html[data-device="phone"] #settingsProtectionScreen:has(.settingsProtectionCredential:focus) .settingsProtectionForm {
+  padding-bottom: calc(52vh + env(safe-area-inset-bottom));
+}

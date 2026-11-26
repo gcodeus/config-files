@@ -1,0 +1,8 @@
+2026/11/19-04:42:49.050 b6c Creating DB /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_ryazan.rendez-vous.ru_0.indexeddb.leveldb since it was missing.
+2026/11/19-04:42:49.055 b6c Reusing MANIFEST /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_ryazan.rendez-vous.ru_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/19-04:42:49.450 b7b Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/11/19-04:43:06.634 b7b Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/11/19-04:43:20.404 b7b Level-0 table #5: started
+2026/11/19-04:43:20.408 b7b Level-0 table #5: 6867 bytes OK
+2026/11/19-04:43:20.410 b7b Delete type=0 #3
+2026/11/19-04:43:20.410 b6c Manual compaction at level-0 from '\x00\x06\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at (end)

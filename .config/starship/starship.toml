@@ -1,0 +1,20 @@
+add_newline = false
+
+[character]
+success_symbol = "[➜](bold green)"
+error_symbol = "[✗](bold red)"
+
+[directory]
+truncation_length = 3
+
+[git_branch]
+format = "on [$symbol$branch](bold cyan) "
+
+[git_status]
+modified = "!${count}"
+untracked = "?${count}"
+
+[cmd_duration]
+min_time_to_display = 2000
+
+

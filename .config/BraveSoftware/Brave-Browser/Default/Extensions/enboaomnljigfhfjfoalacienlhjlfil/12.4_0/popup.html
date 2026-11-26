@@ -1,0 +1,46 @@
+<!doctype html>
+<html
+  data-ut-design-system
+  data-surface="popup"
+  data-theme-mode="auto"
+  data-theme="light"
+  data-device="laptop"
+  data-browser="safari"
+  data-extension-state="disabled"
+  data-plus-state="unknown"
+  data-auth-state="signed-out"
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+
+    <script src="popup/scripts/themeBootstrap.js"></script>
+
+    <link rel="stylesheet" href="popup/app.css" />
+  </head>
+
+  <body>
+    <div id="app"></div>
+    <aside class="ut-panel" id="untrap-recovery-entry" role="status" hidden>
+      <p data-recovery-copy="entry">Settings could not finish opening.</p>
+      <div class="ut-dialog__actions">
+        <a class="ut-button" data-variant="primary" href="popup/recovery/index.html" target="_blank" rel="noopener" data-recovery-copy="recover">Open recovery</a>
+        <button class="ut-button" data-ut-button data-size="default" data-variant="secondary" type="button" data-recovery-copy="dismiss">Dismiss</button>
+      </div>
+    </aside>
+    <script src="popup/recovery/copy.js"></script>
+    <script src="popup/recovery/entry.js"></script>
+
+    <script src="shared/runtime/storageMutationContract.js"></script>
+    <script src="shared/plus/plusAccessContract.js"></script>
+    <script src="shared/headerNavigationTooltips.js"></script>
+    <script src="shared/uiLocalization.js"></script>
+    <script src="shared/summaryIcons.js"></script>
+    <script src="shared/summaryState.js"></script>
+    <script type="module" src="popup/core/bootstrap.js"></script>
+    <script type="module" src="popup/scripts/appleMethods.js"></script>
+  </body>
+</html>

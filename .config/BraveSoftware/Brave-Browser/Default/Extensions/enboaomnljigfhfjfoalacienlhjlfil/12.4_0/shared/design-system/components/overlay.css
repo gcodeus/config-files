@@ -1,0 +1,271 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.components {
+  .ut-overlay {
+    --ut-overlay-padding: var(--ut-space-2);
+    --ut-overlay-surface-width: min(100%, 430px);
+    --ut-overlay-surface-height: auto;
+    --ut-overlay-surface-max-height: calc(100vh - var(--ut-space-4));
+    --ut-overlay-surface-max-height: calc(100dvh - var(--ut-space-4));
+    --ut-overlay-surface-radius: var(--ut-radius-2xl);
+    --ut-overlay-surface-transform: translateY(14px) scale(0.985);
+    --ut-overlay-drag-y: 0px;
+
+    position: fixed;
+    inset: 0;
+    z-index: var(--ut-z-overlay);
+    display: grid;
+    place-items: center;
+    box-sizing: border-box;
+    padding: var(--ut-overlay-padding);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 200ms ease;
+  }
+
+  .ut-overlay[hidden] {
+    display: none;
+  }
+
+  .ut-overlay[data-state="opening"],
+  .ut-overlay[data-state="open"] {
+    pointer-events: auto;
+  }
+
+  .ut-overlay[data-state="open"] {
+    opacity: 1;
+  }
+
+  .ut-overlay__backdrop {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    appearance: none;
+    background: var(--ut-color-overlay);
+    cursor: default;
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+  }
+
+  .ut-surface {
+    position: relative;
+    z-index: 1;
+    min-width: 0;
+    width: var(--ut-overlay-surface-width);
+    height: var(--ut-overlay-surface-height);
+    max-height: var(--ut-overlay-surface-max-height);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-sizing: border-box;
+    border: 1px solid var(--ut-color-panel-border);
+    border-radius: var(--ut-overlay-surface-radius);
+    outline: none;
+    background: var(--ut-color-background-surface);
+    box-shadow: var(--ut-shadow-overlay);
+    color: var(--ut-color-text-primary);
+    opacity: 0;
+    transform: var(--ut-overlay-surface-transform);
+    transition:
+      opacity 180ms ease,
+      transform 200ms ease;
+  }
+
+  .ut-overlay[data-state="open"] > .ut-surface {
+    opacity: 1;
+    transform: translateY(var(--ut-overlay-drag-y)) scale(1);
+  }
+
+  .ut-surface__header,
+  .ut-surface__body,
+  .ut-surface__footer {
+    box-sizing: border-box;
+    padding: var(--ut-space-4);
+  }
+
+  .ut-surface__header {
+    min-height: var(--ut-control-height-lg);
+    display: flex;
+    flex: 0 0 auto;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--ut-space-4);
+    border-block-end: 1px solid var(--ut-color-border-subtle);
+  }
+
+  .ut-surface__heading {
+    min-width: 0;
+    display: grid;
+    gap: var(--ut-space-1);
+  }
+
+  .ut-surface__title,
+  .ut-surface__description {
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .ut-surface__title {
+    color: var(--ut-color-text-primary);
+    font-size: var(--ut-font-size-2xl);
+    font-weight: var(--ut-font-weight-bold);
+    line-height: var(--ut-line-height-tight);
+  }
+
+  .ut-surface__description {
+    color: var(--ut-color-text-secondary);
+    font-size: var(--ut-font-size-md);
+    line-height: var(--ut-line-height-normal);
+  }
+
+  .ut-surface__body {
+    min-height: 0;
+    flex: 1 1 auto;
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+
+  .ut-surface__footer {
+    flex: 0 0 auto;
+    border-block-start: 1px solid var(--ut-color-border-subtle);
+    background: var(--ut-color-background-surface);
+  }
+
+  .ut-overlay[data-presentation="dialog"] {
+    --ut-overlay-padding: var(--ut-space-2) 15px;
+
+    z-index: var(--ut-z-dialog);
+  }
+
+  /* Embedded WebKit surfaces need the backdrop layer before the dialog starts
+     moving. Otherwise the surface appears first and the blur flashes in late. */
+  html[data-surface="iframe"]
+    .ut-overlay[data-presentation="dialog"][data-state="opening"] {
+    opacity: 1;
+    transition: none;
+  }
+
+  html[data-surface="iframe"]
+    .ut-overlay[data-presentation="dialog"]
+    > .ut-overlay__backdrop {
+    transform: translateZ(0);
+    backface-visibility: hidden;
+    will-change: opacity, backdrop-filter;
+  }
+
+  .ut-overlay[data-ut-environment="host-page"] {
+    z-index: var(--ut-z-host-page-overlay);
+  }
+
+  .ut-overlay[data-presentation="dialog"] > .ut-surface {
+    --ut-overlay-surface-width: min(100%, 390px);
+  }
+
+  .ut-overlay[data-presentation="dialog"][data-size="lg"] > .ut-surface {
+    --ut-overlay-surface-width: min(100%, 720px);
+  }
+
+  .ut-overlay[data-presentation="drawer"] {
+    z-index: var(--ut-z-drawer);
+    justify-items: start;
+    padding: 0;
+  }
+
+  /* WebKit otherwise starts compositing backdrop-filter only after the drawer
+     movement has finished, which produces a delayed blur flash. Make the
+     backdrop visible in the opening frame and keep it on its own GPU layer. */
+  .ut-overlay[data-presentation="drawer"][data-state="opening"] {
+    opacity: 1;
+    transition: none;
+  }
+
+  .ut-overlay[data-presentation="drawer"] > .ut-overlay__backdrop {
+    background: var(--ut-color-overlay-drawer);
+    transform: translateZ(0);
+    backface-visibility: hidden;
+    will-change: opacity, backdrop-filter;
+  }
+
+  .ut-overlay[data-presentation="drawer"] > .ut-surface {
+    --ut-overlay-surface-width: min(82vw, 300px);
+    --ut-overlay-surface-height: 100%;
+    --ut-overlay-surface-max-height: none;
+    --ut-overlay-surface-radius: 0;
+    --ut-overlay-surface-transform: translateX(-18px);
+
+    border-block: 0;
+    border-inline-start: 0;
+    box-shadow: var(--ut-shadow-drawer);
+  }
+
+  [dir="rtl"] .ut-overlay[data-presentation="drawer"] {
+    justify-items: end;
+  }
+
+  [dir="rtl"] .ut-overlay[data-presentation="drawer"] > .ut-surface {
+    --ut-overlay-surface-transform: translateX(18px);
+
+    border-inline-start: 1px solid var(--ut-color-border-strong);
+    border-inline-end: 0;
+    box-shadow: var(--ut-shadow-drawer-rtl);
+  }
+
+  .ut-overlay[data-presentation="responsive-sheet"] > .ut-surface {
+    --ut-overlay-surface-height: min(100%, 620px);
+    --ut-overlay-surface-max-height: 620px;
+  }
+
+  html[data-device="phone"] .ut-overlay[data-presentation="responsive-sheet"] {
+    --ut-overlay-padding: var(--ut-space-2) var(--ut-space-2) 0;
+
+    align-items: end;
+  }
+
+  html[data-device="phone"]
+    .ut-overlay[data-presentation="responsive-sheet"]
+    > .ut-surface {
+    --ut-overlay-surface-width: 100%;
+    --ut-overlay-surface-height: calc(100vh - var(--ut-space-2));
+    --ut-overlay-surface-height: calc(100dvh - var(--ut-space-2));
+    --ut-overlay-surface-max-height: none;
+    --ut-overlay-surface-radius: 15px 15px 0 0;
+    --ut-overlay-surface-transform: translateY(calc(var(--ut-space-6) + var(--ut-overlay-drag-y)));
+
+    border-block-end: 0;
+  }
+
+  @media (max-width: 480px) {
+    .ut-overlay[data-presentation="responsive-sheet"] {
+      --ut-overlay-padding: var(--ut-space-2) var(--ut-space-2) 0;
+
+      align-items: end;
+    }
+
+    .ut-overlay[data-presentation="responsive-sheet"] > .ut-surface {
+      --ut-overlay-surface-width: 100%;
+      --ut-overlay-surface-height: calc(100vh - var(--ut-space-2));
+      --ut-overlay-surface-height: calc(100dvh - var(--ut-space-2));
+      --ut-overlay-surface-max-height: none;
+      --ut-overlay-surface-radius: 15px 15px 0 0;
+      --ut-overlay-surface-transform: translateY(calc(var(--ut-space-6) + var(--ut-overlay-drag-y)));
+
+      border-block-end: 0;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .ut-overlay,
+    .ut-surface {
+      transition-duration: 0.01ms;
+    }
+  }
+}

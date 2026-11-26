@@ -1,0 +1,130 @@
+/** UnTrap for YouTube — Copyright © 2026 Yevhen Tretiakov. */
+@import url("../shared/design-system/products/untrap.css");
+
+@layer ut.surfaces {
+  html[data-surface="document"], html[data-surface="document"] body {
+    width: auto; max-width: none; min-height: 100%; height: auto; max-height: none;
+  }
+  html[data-surface="document"] body {
+    margin: 0;
+    padding: var(--ut-space-5);
+    overflow: auto;
+    background: var(--ut-color-background-canvas);
+    color: var(--ut-color-text-primary);
+    font-family: var(--ut-font-family-sans);
+  }
+  .privacyDocument {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    max-width: 832px;
+    margin: 12px auto 36px;
+    padding-block-end: var(--privacy-footer-height, 160px);
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+    font-size: var(--ut-font-size-lg);
+    line-height: var(--ut-line-height-relaxed);
+  }
+  .privacyDocument__brand {
+    display: flex; align-items: center; gap: var(--ut-space-3);
+    font-size: 22px; font-weight: var(--ut-font-weight-semibold);
+    margin-block-end: var(--ut-space-4);
+  }
+  .privacyDocument__brand img { flex-shrink: 0; }
+  .privacyDocument h1 {
+    font-size: clamp(36px, 6vw, 56px);
+    font-weight: var(--ut-font-weight-bold);
+    letter-spacing: -0.04em;
+    line-height: var(--ut-line-height-tight);
+    margin: 0 0 var(--ut-space-4);
+  }
+  .privacyDocument p, .privacyDocument dd { margin: 0; color: var(--ut-color-text-secondary); }
+  .privacyDocument__intro { font-size: 19px; }
+  .privacyDocument h2, .privacyDocument h3 {
+    margin: 0 0 var(--ut-space-1);
+    font-size: 20px; font-weight: var(--ut-font-weight-semibold);
+    line-height: 1.4;
+  }
+  .privacyDocument .privacyDocument__eyebrow {
+    color: var(--ut-color-action-primary);
+    font-size: var(--ut-font-size-sm);
+    font-weight: var(--ut-font-weight-semibold);
+    letter-spacing: 0.16em; text-transform: uppercase;
+    margin-block-end: var(--ut-space-3);
+  }
+  .privacyDocument__card {
+    border: 1px solid var(--ut-color-border-subtle);
+    border-radius: var(--ut-radius-xl);
+    background: var(--ut-color-background-surface);
+    padding: var(--ut-space-6);
+  }
+  .privacyDocument__local, .privacyDocument__features li, .privacyDocument__security {
+    display: flex; align-items: flex-start; gap: var(--ut-space-6);
+  }
+  .privacyDocument__local > div, .privacyDocument__features li > div, .privacyDocument__security > div { min-width: 0; }
+  .privacyDocument__features { padding: 0; }
+  .privacyDocument__icon {
+    display: grid; place-items: center; flex: 0 0 64px; height: 64px;
+    border-radius: var(--ut-radius-lg);
+    background: var(--ut-color-background-raised);
+    color: var(--ut-color-text-secondary);
+  }
+  .privacyDocument__icon svg { width: 30px; height: 30px; }
+  .privacyDocument__local .privacyDocument__icon, .privacyDocument__security .privacyDocument__icon {
+    color: var(--ut-color-action-primary);
+  }
+  .privacyDocument__features { list-style: none; margin: var(--ut-space-4) 0 0; }
+  .privacyDocument__features li + li {
+    border-top: 1px solid var(--ut-color-border-subtle);
+    margin-block-start: var(--ut-space-6); padding-block-start: var(--ut-space-6);
+  }
+  .privacyDocument__data dl {
+    margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--ut-space-5) var(--ut-space-6);
+  }
+  .privacyDocument__data dt {
+    display: inline-block; border-radius: var(--ut-radius-full);
+    padding: var(--ut-space-2) var(--ut-space-4);
+    background: var(--ut-color-background-raised);
+    color: var(--ut-color-text-secondary);
+    margin-block-end: var(--ut-space-2);
+  }
+  .privacyDocument__data dd { font-size: var(--ut-font-size-md); }
+  .privacyDocument__security, .privacy-button-container {
+    border-top: 1px solid var(--ut-color-border-subtle); padding-block-start: var(--ut-space-6);
+  }
+  .privacy-link-container a {
+    display: inline-flex; align-items: center; gap: 5px;
+    flex-wrap: wrap; color: var(--ut-color-action-primary); text-decoration: none;
+  }
+  .privacy-link-container a:hover { text-decoration: underline; }
+  .privacy-link-container [data-privacy-icon] { display: inline-flex; margin-inline-start: var(--ut-space-2); }
+  .privacy-link-container svg { width: 18px; height: 18px; }
+  .privacy-button-container {
+    position: fixed;
+    inset-inline: 0;
+    bottom: 0;
+    z-index: 10;
+    box-sizing: border-box;
+    padding: var(--ut-space-4) max(var(--ut-space-5), calc((100% - 832px) / 2));
+    padding-bottom: calc(var(--ut-space-4) + env(safe-area-inset-bottom, 0px));
+    background: var(--ut-color-background-canvas);
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  }
+  .privacy-button-container #consent-agree { min-width: 240px; }
+  .privacyDocument p, .privacyDocument dt, .privacyDocument dd { overflow-wrap: anywhere; }
+  @media (max-width: 540px) {
+    .privacyDocument { gap: var(--ut-space-6); }
+    .privacyDocument__intro { font-size: var(--ut-font-size-lg); }
+    .privacyDocument__card { padding: var(--ut-space-4); }
+    .privacyDocument__local, .privacyDocument__features li, .privacyDocument__security { gap: var(--ut-space-3); }
+    .privacyDocument__icon { flex-basis: 40px; height: 40px; }
+    .privacyDocument__icon svg { width: 24px; height: 24px; }
+    .privacyDocument__data dl { grid-template-columns: minmax(0, 1fr); }
+    .privacy-button-container { flex-direction: column-reverse; align-items: stretch; }
+    .privacy-button-container #consent-agree { min-width: 0; }
+  }
+}
+html[data-privacy-localization="pending"] body {
+  visibility: hidden;
+}

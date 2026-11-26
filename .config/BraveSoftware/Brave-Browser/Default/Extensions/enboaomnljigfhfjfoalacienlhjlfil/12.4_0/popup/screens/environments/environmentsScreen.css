@@ -1,0 +1,128 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+#environmentsScreen {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: var(--ut-color-text-primary);
+}
+
+.environmentsHeader {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr);
+  align-items: start;
+  gap: 10px;
+}
+
+.environmentsHeader h1,
+.environmentEditor h2 {
+  margin: 0;
+}
+
+.environmentsHeader h1,
+.environmentEditor h2 {
+  font-size: var(--ut-font-size-xl);
+  line-height: var(--ut-line-height-medium);
+}
+
+.environmentsContent {
+  gap: 16px;
+}
+
+.environmentManagementList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.environmentManagementRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 76px;
+  padding: 14px 16px;
+  gap: 12px;
+  box-sizing: border-box;
+}
+
+.environmentManagementInfo {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.environmentEditButton {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.environmentManagementName,
+.environmentManagementStatus,
+.environmentManagementOptionCount {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.environmentManagementName {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.environmentManagementMeta {
+  margin-top: 2px;
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 6px;
+}
+
+.environmentManagementStatus,
+.environmentManagementOptionCount {
+  color: var(--ut-color-text-secondary);
+  font-size: var(--ut-font-size-sm);
+}
+
+.environmentManagementStatus::after {
+  margin-left: 6px;
+  color: var(--ut-color-text-secondary);
+  content: "\00b7";
+}
+
+.environmentManagementRow[data-state="active"] .environmentManagementStatus {
+  color: var(--ut-color-text-secondary);
+}
+
+.environmentEditor {
+  min-width: 0;
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+}
+
+.environmentForm {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.environmentCreateForm,
+.environmentEditor > .environmentForm:first-child {
+  margin-top: 0;
+}
+
+.environmentCreateActions {
+  display: flex;
+  justify-content: flex-start;
+}

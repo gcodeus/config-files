@@ -1,0 +1,4 @@
+[theme.templates.user.swayimg]
+input_path  = "~/.config/swayimg/setColors_template.lua"
+output_path = "~/.config/swayimg/setColors.lua"
+post_hook   = "kill -s USR1 $(pidof swayimg)"

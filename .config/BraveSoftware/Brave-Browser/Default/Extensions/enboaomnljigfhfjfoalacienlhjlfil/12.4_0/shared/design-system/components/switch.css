@@ -1,0 +1,102 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.components {
+  .ut-switch {
+    /* Keep the hidden input inside its own scroll container. */
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--ut-space-3);
+    color: var(--ut-color-text-primary);
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .ut-switch__input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+  }
+
+  .ut-switch__track {
+    position: relative;
+    width: 43px;
+    height: 24px;
+    flex: 0 0 43px;
+    border-radius: var(--ut-radius-full);
+    background: linear-gradient(
+      180deg,
+      var(--ut-color-switch-track-off-start) 0%,
+      var(--ut-color-switch-track-off-end) 100%
+    );
+    box-shadow: var(--ut-shadow-switch-track-off);
+    transition: 0.1s;
+  }
+
+  .ut-switch__track::after {
+    content: "";
+    position: absolute;
+    inset-block-end: 1.7px;
+    inset-inline-start: 1.5px;
+    width: 21px;
+    height: 21px;
+    border-radius: var(--ut-radius-full);
+    background: linear-gradient(
+      180deg,
+      var(--ut-color-switch-thumb-start) 0%,
+      var(--ut-color-switch-thumb-end) 100%
+    );
+    box-shadow: var(--ut-shadow-switch-thumb);
+    transition: 0.1s;
+  }
+
+  .ut-switch__input:checked + .ut-switch__track {
+    background: linear-gradient(
+      180deg,
+      var(--ut-color-switch-track-on-start) 0%,
+      var(--ut-color-switch-track-on-end) 100%
+    );
+    box-shadow: var(--ut-shadow-switch-track-on);
+  }
+
+  .ut-switch__input:checked + .ut-switch__track::after {
+    transform: translateX(19px);
+  }
+
+  [dir="rtl"] .ut-switch__input:checked + .ut-switch__track::after {
+    transform: translateX(-19px);
+  }
+
+  .ut-switch__input:focus-visible + .ut-switch__track {
+    outline: none;
+  }
+
+  .ut-switch__input:disabled + .ut-switch__track,
+  .ut-switch:has(.ut-switch__input:disabled) {
+    color: var(--ut-color-text-disabled);
+    opacity: 0.58;
+    cursor: not-allowed;
+  }
+
+  /* A pending save temporarily disables input, but is not an unavailable option. */
+  [data-runtime-pending="true"] .ut-switch:has(.ut-switch__input:disabled),
+  [data-runtime-pending="true"] .ut-switch__input:disabled,
+  [data-runtime-pending="true"] .ut-switch__input:disabled + .ut-switch__track {
+    cursor: pointer;
+  }
+
+  .ut-switch__label {
+    font-size: var(--ut-font-size-md);
+    font-weight: var(--ut-font-weight-medium);
+    line-height: var(--ut-line-height-normal);
+  }
+}

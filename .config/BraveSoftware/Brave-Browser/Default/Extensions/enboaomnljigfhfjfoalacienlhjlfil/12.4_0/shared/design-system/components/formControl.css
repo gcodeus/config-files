@@ -1,0 +1,100 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+/* Opt-in visual primitives. Native controls continue to own their behavior. */
+@layer ut.patterns {
+  .ut-form-control {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    min-height: var(--ut-form-control-height);
+    border: 1px solid var(--ut-form-border, var(--ut-color-border-control));
+    border-radius: var(--ut-radius-compact-surface);
+    background: var(--ut-form-background, var(--ut-color-background-surface));
+    color: var(--ut-color-text-primary);
+  }
+  .ut-form-state {
+    background: var(--ut-form-background, var(--ut-color-background-surface));
+    transition: background-color var(--ut-motion-duration-fast) ease,
+      border-color var(--ut-motion-duration-fast) ease,
+      color var(--ut-motion-duration-fast) ease;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .ut-form-state:where(:hover:not(:disabled, [aria-disabled="true"], :has(:is(input, select, textarea):disabled))) {
+      border-color: var(--ut-form-hover-border, var(--ut-color-border-hover));
+      background: var(--ut-form-hover-background, var(--ut-color-background-surface));
+    }
+  }
+  .ut-form-state:where(:active:not(:disabled, [aria-disabled="true"], :has(:is(input, select, textarea):disabled))) {
+    background: var(--ut-form-pressed-background, var(--ut-color-background-surface));
+  }
+  .ut-form-state:where(:focus-visible, :has(:focus-visible)) {
+    outline: 2px solid var(--ut-color-focus-ring);
+    outline-offset: 2px;
+    z-index: 1;
+  }
+  .ut-form-state:where([aria-invalid="true"], [data-invalid="true"], :has(:is(input, select, textarea):is([aria-invalid="true"], [data-invalid="true"]))) {
+    border-color: var(--ut-validation-field-border);
+    background: var(--ut-validation-field-background);
+  }
+  .ut-form-state:where(:disabled, [aria-disabled="true"], :has(:is(input, select, textarea):disabled)) {
+    opacity: var(--ut-form-disabled-opacity);
+    cursor: not-allowed;
+  }
+
+  .ut-form-section[data-appearance="settings"] { gap: var(--ut-space-2); }
+  .ut-form-section__label {
+    margin: 0;
+    color: var(--ut-color-text-primary);
+    font-size: var(--ut-font-size-md);
+    font-weight: var(--ut-font-weight-semibold);
+    line-height: var(--ut-line-height-control);
+  }
+  .ut-form-section__description {
+    margin: 0;
+    color: var(--ut-color-text-secondary);
+    font-size: var(--ut-font-size-sm-plus);
+    font-weight: var(--ut-font-weight-regular);
+    line-height: var(--ut-line-height-body);
+  }
+  .ut-validation-message {
+    margin: var(--ut-validation-message-gap, 6px) 0 0;
+    color: var(--ut-validation-text);
+    font-size: var(--ut-font-size-sm-plus);
+    font-weight: var(--ut-font-weight-regular);
+    line-height: 16px;
+    text-align: start;
+  }
+  .ut-validation-message:empty,
+  .ut-validation-message[hidden] { display: none; }
+}
+
+@layer ut.patterns {
+  .ut-text-input.ut-form-control[data-appearance="settings"] {
+    min-height: 44px;
+    padding: 10px 16px;
+    font-size: var(--ut-settings-input-font-size);
+    font-weight: 400;
+    line-height: 20px;
+    box-shadow: none;
+  }
+  .ut-form-legacy-presentation { display: none; }
+  .ut-field-meta:has(> .ut-form-legacy-presentation):not(:has(> :not(.ut-form-legacy-presentation))) { display: none; }
+}
+
+@layer ut.patterns {
+  .ut-field__control.ut-form-control[data-appearance="settings"] {
+    min-height: 44px;
+    padding: 0 16px;
+  }
+  .ut-field__control.ut-form-control[data-appearance="settings"] > .ut-input {
+    height: 42px;
+    font-size: var(--ut-settings-input-font-size);
+    line-height: 20px;
+  }
+}

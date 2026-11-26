@@ -1,0 +1,29 @@
+2026-11-18 02:34:17.089 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vscode.remote-repositories' wants API proposal 'timeline' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-11-18 02:34:17.144 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.vscode-pull-request-github' wants API proposal 'agentsWindowActivation' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-11-18 02:34:17.144 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.remotehub' wants API proposal 'timeline' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-11-18 02:34:17.227 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-11-18 02:34:17.253 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-11-18 02:34:17.532 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-11-18 02:34:17.562 [info] Started local extension host with pid 17085.
+2026-11-18 02:34:17.575 [error] Error: The editor could not be opened because the file was not found.
+    at hle.handleSetInputError (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4107:97560)
+    at async hle.setInput (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4107:96569)
+    at async BQe.doSetInput (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1231:108871)
+    at async BQe.doOpenEditor (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1231:106656)
+    at async BQe.openEditor (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1231:105602)
+    at async vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1344:79502
+2026-11-18 02:34:18.348 [info] [RemoteAgentHostProtocol] Sending initialize: address=local clientId=021023f0-460b-461b-acec-4e91af5596da requestId=1
+2026-11-18 02:34:18.442 [info] [RemoteAgentHostProtocol] Initialized: address=local clientId=021023f0-460b-461b-acec-4e91af5596da durationMs=1187
+2026-11-18 02:34:18.447 [info] [AgentHost:renderer] Protocol connection established; clientId=021023f0-460b-461b-acec-4e91af5596da
+2026-11-18 02:34:18.602 [info] [RemoteAgentHostProtocol] Mirroring configuration to host root config from DEFAULT: computerUseEnabled=true (chat.agentHost.computerUse.enabled)
+2026-11-18 02:34:18.800 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-11-18 02:34:19.149 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-11-18 02:34:19.250 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-11-18 02:34:20.633 [error] [Extension Host] (node:17085) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-11-18 02:34:20.954 [info] [AgentHost] Authenticating for resource: https://api.github.com
+2026-11-18 02:34:21.476 [info] [perf] Render performance baseline is 26ms
+2026-11-18 02:34:21.537 [info] [RemoteAgentHostProtocol] Mirroring configuration to host root config from DEFAULT: canvasesEnabled=true (chat.canvases.enabled), overlapProviderPreparation=true (chat.agentHost.experimental.overlapProviderPreparation), prewarmSessions=true (chat.agentHost.experimental.prewarmSessions), workspaceSnapshotEnabled=true (chat.experimental.workspaceSnapshot), migrateLegacyCopilotCliEnabled=true (chat.agentSessions.migrateLegacyCopilotCli)
+2026-11-18 02:34:21.904 [info] [AgentHost] Authenticating for resource: https://api.github.com/repos
+2026-11-18 02:34:21.905 [info] [AgentHost] Authenticating for resource: https://api.github.com
+2026-11-18 02:34:23.801 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false

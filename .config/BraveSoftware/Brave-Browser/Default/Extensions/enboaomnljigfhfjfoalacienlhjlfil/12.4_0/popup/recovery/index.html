@@ -1,0 +1,13 @@
+<!doctype html>
+<html data-ut-design-system><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>UnTrap recovery</title><link rel="stylesheet" href="page.css"></head>
+<body><main><h1 data-copy="title">UnTrap recovery</h1><p data-copy="intro"></p>
+<dl><dt data-copy="state"></dt><dd id="enabled-status">—</dd><dt data-copy="runtime"></dt><dd id="runtime-status">—</dd></dl>
+<p id="result" role="status" aria-live="polite"></p>
+<div class="actions ut-button-group"><button class="ut-button" data-variant="secondary" id="refresh" data-copy="refresh">Refresh status</button><button class="ut-button" data-variant="primary" id="disable" data-copy="disable">Disable UnTrap</button><a class="recoverySettingsLink" href="../../popup.html" data-copy="open">Open full settings</a></div>
+</main>
+<dialog id="protection" aria-labelledby="protection-title"><form id="protection-form">
+<h2 id="protection-title" data-copy="protection"></h2><p id="phrase" hidden></p><label for="credential" id="credential-label"></label>
+<input class="ut-form-control ut-form-state" id="credential" type="password" autocomplete="off" spellcheck="false" autocorrect="off" required>
+<p id="protection-error" role="alert"></p><div class="actions ut-button-group"><button type="button" class="ut-button" data-variant="secondary" id="cancel" data-copy="cancel">Cancel</button><button type="submit" class="ut-button" data-variant="primary" id="confirm" data-copy="confirm">Confirm</button></div>
+</form></dialog>
+<script src="../../shared/runtime/storageMutationContract.js"></script><script src="copy.js"></script><script type="module" src="page.js"></script></body></html>

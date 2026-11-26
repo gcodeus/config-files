@@ -1,0 +1,70 @@
+[opener]
+edit = [
+  { run = 'nvim %s', block = true, desc = "Neovim", for = "unix" },
+]
+zathura = [
+    { run = 'zathura %s', orphan = true, desc = "Zathura" },
+]
+zathura-epub = [
+    { run = 'zathura -p ~/.local/lib/zathura %s', orphan = true, desc = "Zathura" },
+]
+vscode = [
+    { run = 'code %s', orphan = true, desc = "Visual Code" },
+]
+swayimg = [
+    { run = 'swayimg -f %s', block = true, desc = "Swayimg fullscreen" },
+]
+swayimg-gallery = [
+    { run = 'swayimg --gallery %s1', orphan = true, desc = "Swayimg gallery" },
+]
+mpv = [
+  { run = 'mpv --force-window %s', orphan = true, for = "unix" },
+]
+extract = [
+    { run = 'ouch d -y %s', desc = "Extract here", for = "unix" },
+]
+appimage = [
+  { run = '%s', desc = "Run AppImage", orphan = true, for = "unix" },
+]
+
+
+[open]
+prepend_rules = [
+    { mime = "application/pdf", use = "zathura" },
+    { url = "*.epub", use = "zathura-epub" },
+    { mime = "image/vnd.djvu", use = "zathura" },
+    { url = "*.djvu", use = "zathura" },
+    { mime = "application/postscript", use = "zathura" },
+    { url = "*.ps", use = "zathura" },
+    { url = "*.cbr", use = "zathura" },
+    { url = "*.cbz", use = "zathura" },
+    { url = "*.cb7", use = "zathura" },
+    { url = "*.xps", use = "zathura" },
+    { mime = "text/*", use = ["edit", "vscode"] },
+    { mime = "image/*", use = "swayimg" },
+    { url = "*/", use = "swayimg-gallery" },
+    { mime = "{audio,video}/*", use = "mpv" },
+    { url = "*.AppImage", use = ["appimage"] },
+    { url = "*.appimage", use = ["appimage"] },
+]
+
+[plugin]
+prepend_previewers = [
+    { mime = "text/*",            run = "bat" },
+    { mime = "application/json",  run = "bat" },
+    { mime = "application/x-yaml", run = "bat" },
+    { mime = "application/toml",  run = "bat" },
+    { url = "*.rs",               run = "bat" },
+    { url = "*.lua",              run = "bat" },
+    { url = "*.sh",               run = "bat" },
+    { url = "*.toml",             run = "bat" },
+    { mime = "application/epub+zip", run = "epub-preview"},
+
+]
+
+[mgr]
+ratio = [1, 4, 6]
+
+[preview]
+max_width  = 1000
+max_height = 1000

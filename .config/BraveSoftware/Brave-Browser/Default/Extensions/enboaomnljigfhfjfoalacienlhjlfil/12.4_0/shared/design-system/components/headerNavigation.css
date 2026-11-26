@@ -1,0 +1,271 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.components {
+  .ut-header-nav {
+    --ut-header-nav-tooltip-delay: 650ms;
+
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 0;
+    padding: 5px;
+    overflow: visible;
+    border-radius: var(--ut-radius-xl);
+  }
+
+  .ut-header-nav[data-tooltip-exploring] {
+    --ut-header-nav-tooltip-delay: 80ms;
+  }
+
+  .ut-header-nav[data-layout="fill"],
+  .ut-header-nav--fill {
+    width: auto;
+    flex: 1 1 auto;
+    justify-content: space-between;
+  }
+
+  .ut-header-nav[data-layout="compact"],
+  .ut-header-nav--compact {
+    width: fit-content;
+    flex: 0 0 auto;
+    justify-content: flex-start;
+    gap: 10px;
+  }
+
+  .ut-header-nav__item {
+    position: relative;
+    width: var(--ut-icon-control-lg);
+    height: var(--ut-icon-control-lg);
+    display: inline-grid;
+    flex: 0 0 var(--ut-icon-control-lg);
+    place-items: center;
+    padding: 0;
+    border: 0;
+    border-radius: var(--ut-radius-lg);
+    appearance: none;
+    background: transparent;
+    color: var(--ut-color-header-navigation-icon);
+    font: inherit;
+    cursor: pointer;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    transition:
+      background-color var(--ut-motion-duration-fast) ease,
+      box-shadow var(--ut-motion-duration-fast) ease,
+      color var(--ut-motion-duration-fast) ease,
+      transform var(--ut-motion-duration-fast) var(--ut-motion-easing-standard);
+  }
+
+  .ut-header-nav__item:is(
+      [aria-selected="true"],
+      [aria-pressed="true"]
+    ) {
+    background: var(--ut-color-navigation-selected-background);
+    box-shadow: none;
+    color: var(--ut-color-navigation-selected-foreground);
+  }
+
+  .ut-header-nav__item-inner,
+  .ut-header-nav__icon,
+  .ut-header-nav__icon svg {
+    display: grid;
+    place-items: center;
+    pointer-events: none;
+  }
+
+  .ut-header-nav__item-inner {
+    width: 100%;
+    height: 100%;
+  }
+
+  .ut-header-nav__icon,
+  .ut-header-nav__icon svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  /*
+   * Font Awesome otherwise inherits the browser's button text metrics. Keep the
+   * primary menu/back glyph on one explicit geometry across Safari and Chromium.
+   */
+  .ut-header-nav--menu .ut-header-nav__icon {
+    width: 20px;
+    height: 20px;
+    font-size: 20px;
+    line-height: 1;
+  }
+
+  .ut-header-nav__icon svg path {
+    fill: currentColor;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .ut-header-nav__item:not(:disabled):not([aria-disabled="true"]):not(
+      [aria-selected="true"]
+      ):not([aria-pressed="true"]):hover {
+      background: var(--ut-color-header-navigation-hover);
+      color: var(--ut-color-header-navigation-icon);
+    }
+
+    .ut-header-nav:has(.ut-header-nav__item[data-tooltip]:hover) {
+      position: relative;
+      z-index: calc(var(--ut-z-sticky) + 1);
+    }
+
+    .ut-header-nav__item[data-tooltip]::after {
+      content: attr(data-tooltip);
+      position: absolute;
+      z-index: var(--ut-z-overlay);
+      top: calc(100% + 9px);
+      inset-inline-start: 50%;
+      width: max-content;
+      max-width: 180px;
+      padding: 6px 8px;
+      border: 1px solid var(--ut-color-tooltip-border);
+      border-radius: var(--ut-radius-field);
+      background: var(--ut-color-background-canvas);
+      box-shadow: var(--ut-shadow-tooltip);
+      color: var(--ut-color-text-primary);
+      font-family: var(--ut-font-family-sans);
+      font-size: var(--ut-font-size-sm);
+      font-style: normal;
+      font-weight: var(--ut-font-weight-medium);
+      line-height: 16px;
+      letter-spacing: normal;
+      text-align: center;
+      text-transform: none;
+      white-space: nowrap;
+      pointer-events: none;
+      opacity: 0;
+      visibility: hidden;
+      transform: translate(-50%, -3px);
+      transform-origin: top center;
+      transition:
+        opacity var(--ut-motion-duration-fast) ease,
+        transform var(--ut-motion-duration-fast) ease,
+        visibility 0s linear var(--ut-motion-duration-fast);
+    }
+
+    [dir="rtl"] .ut-header-nav__item[data-tooltip]::after {
+      transform: translate(50%, -3px);
+    }
+
+    .ut-header-nav__item[data-tooltip]:not(
+        [aria-selected="true"],
+        [aria-pressed="true"]
+      ):hover::after {
+      opacity: 1;
+      visibility: visible;
+      transform: translate(-50%, 0);
+      transition-delay:
+        var(--ut-header-nav-tooltip-delay),
+        var(--ut-header-nav-tooltip-delay),
+        var(--ut-header-nav-tooltip-delay);
+    }
+
+    [dir="rtl"]
+      .ut-header-nav__item[data-tooltip]:not(
+        [aria-selected="true"],
+        [aria-pressed="true"]
+      ):hover::after {
+      transform: translate(50%, 0);
+    }
+  }
+
+  .ut-header-nav__item:not(:disabled):not([aria-disabled="true"]):active {
+    transform: none;
+  }
+
+  .ut-header-nav__item:focus-visible {
+    outline: none;
+  }
+
+  .ut-header-nav__item:disabled,
+  .ut-header-nav__item[aria-disabled="true"] {
+    color: var(--ut-color-text-disabled);
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  /* Shared title-row copy action used by popup and injected Summary. */
+  .ut-header-copy-action {
+    width: var(--ut-icon-control-sm);
+    height: var(--ut-icon-control-sm);
+    display: inline-grid;
+    flex: 0 0 var(--ut-icon-control-sm);
+    place-items: center;
+    padding: 0;
+    border: 0;
+    border-radius: var(--ut-radius-sm);
+    appearance: none;
+    background: transparent;
+    color: var(--ut-color-header-action);
+    cursor: pointer;
+    touch-action: manipulation;
+    transition:
+      background-color var(--ut-motion-duration-fast) ease,
+      color var(--ut-motion-duration-fast) ease,
+      transform var(--ut-motion-duration-fast) var(--ut-motion-easing-standard);
+  }
+
+  .ut-header-copy-action svg {
+    width: 18px;
+    height: 18px;
+    display: block;
+    pointer-events: none;
+  }
+
+  .ut-header-copy-action svg path {
+    fill: currentColor;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .ut-header-copy-action:not(:disabled):hover {
+      background: var(--ut-color-header-action-active-background);
+    }
+  }
+
+  .ut-header-copy-action:not(:disabled):active {
+    background: var(--ut-color-header-action-active-background);
+    transform: none;
+  }
+
+  .ut-header-copy-action:focus-visible {
+    outline: none;
+  }
+
+  .ut-header-copy-action:disabled {
+    color: var(--ut-color-text-disabled);
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  .ut-header-copy-action[data-copy-state="copied"] {
+    color: var(--ut-color-header-action);
+  }
+
+  .ut-header-nav .ut-button[data-variant="ghost"] {
+    --ut-button-background-hover: var(--ut-color-header-navigation-hover);
+  }
+
+  .ut-header-nav .ut-button[data-variant="ghost"][aria-expanded="true"] {
+    --ut-button-background: var(--ut-color-header-navigation-hover);
+    --ut-button-background-hover: var(--ut-color-header-navigation-hover);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .ut-header-nav .ut-button[data-variant="ghost"]:not(:disabled):hover {
+      transform: none;
+    }
+  }
+
+  .ut-header-nav .ut-button[data-variant="ghost"]:active {
+    transform: none;
+  }
+}

@@ -1,0 +1,12 @@
+2026-10-21 04:37:13.978 [info] Extension host with pid 45382 started
+2026-10-21 04:37:14.021 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-10-21 04:37:14.050 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-10-21 04:37:14.216 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2026-10-21 04:37:14.249 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-10-21 04:37:14.282 [info] Eager extensions activated
+2026-10-21 04:37:14.282 [info] [node-compile-cache] extension-host: packaged cache inactive (status: disabled, configured: /usr/share/code/resources/app/node-compile-cache/extension-host, active: none)
+2026-10-21 04:37:14.307 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-10-21 04:37:14.308 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-10-21 04:37:14.559 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2026-10-21 04:37:15.285 [info] Extension host terminating: received terminate message from renderer
+2026-10-21 04:37:15.293 [info] Extension host with pid 45382 exiting with code 0

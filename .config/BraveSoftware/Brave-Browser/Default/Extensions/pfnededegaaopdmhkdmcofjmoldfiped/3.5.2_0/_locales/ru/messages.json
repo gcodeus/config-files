@@ -1,0 +1,1345 @@
+{
+   "about_app_description": {
+      "message": "Инструмент настройки прокси"
+   },
+   "about_copyright": {
+      "message": "Авторское право © 2012-2017 \u003Ca href='https://github.com/FelisCatus/SwitchyOmega/blob/master/AUTHORS'>Авторы SwitchyOmega\u003C/a>. Все права защищены.\u003Cbr>Авторское право © 2024-2026 \u003Ca href='https://github.com/zero-peak/ZeroOmega/graphs/contributors'>Авторы ZeroOmega\u003C/a>."
+   },
+   "about_credits": {
+      "message": "Создание \u003Ca href='https://github.com/zero-peak/ZeroOmega'>ZeroOmega\u003C/a> стало возможным благодаря проекту с открытым исходным кодом \u003Ca href='https://github.com/FelisCatus/SwitchyOmega'>SwitchyOmega\u003C/a> и другому \u003Ca href='https://github.com/FelisCatus/SwitchyOmega/blob/master/AUTHORS'>программному обеспечению с открытым исходным кодом\u003C/a>."
+   },
+   "about_disclaimer_networkService": {
+      "message": "ZeroOmega не предоставляет прокси, VPN или другие сетевые сервисы."
+   },
+   "about_disclaimer_privacy": {
+      "message": "ZeroOmega не отслеживает вас и не встраивает рекламу в сайты. Пожалуйста, ознакомьтесь с нашей \u003Ca href='https://github.com/FelisCatus/SwitchyOmega/wiki/Privacy#english'>политикой конфиденциальности\u003C/a>."
+   },
+   "about_experimental_warning_moz": {
+      "message": "Поддержка Mozilla Firefox экспериментальная! Если у вас возникли проблемы, сообщите о них с помощью кнопок ниже."
+   },
+   "about_help": {
+      "message": "Остались вопросы? Нужна помощь с использованием ZeroOmega? Смотрите наш \u003Ca href='https://github.com/FelisCatus/SwitchyOmega/wiki/FAQ'>ЧаВО\u003C/a>."
+   },
+   "about_license": {
+      "message": "ZeroOmega – это \u003Ca href='https://www.gnu.org/philosophy/free-sw.en.html'>свободное программное обеспечение\u003C/a>, лицензируемое на условиях \u003Ca href='https://www.gnu.org/licenses/gpl.html'>GNU General Public License\u003C/a> Версии 3 или более поздней."
+   },
+   "about_title": {
+      "message": "О расширении"
+   },
+   "about_version": {
+      "message": "Версия $VERSION$",
+      "placeholders": {
+         "VERSION": {
+            "content": "$1"
+         },
+         "_unused_0": {
+            "content": "$0"
+         }
+      }
+   },
+   "add_temp_condition": {
+      "message": "Добавить временное условие"
+   },
+   "appNameShort": {
+      "message": "ZeroOmega"
+   },
+   "browserAction_attachedPrefix": {
+      "message": "(RL) "
+   },
+   "browserAction_defaultRuleDetails": {
+      "message": "(по умолчанию)"
+   },
+   "browserAction_directResult": {
+      "message": "НАПРЯМУЮ"
+   },
+   "browserAction_profileDetails_DirectProfile": {
+      "message": "(не использовать никаких прокси)"
+   },
+   "browserAction_profileDetails_PacProfile": {
+      "message": "(PAC-скрипт)"
+   },
+   "browserAction_profileDetails_RuleListProfile": {
+      "message": "(переключение на основе правил)"
+   },
+   "browserAction_profileDetails_SwitchProfile": {
+      "message": "(переключение на основе условий)"
+   },
+   "browserAction_profileDetails_SystemProfile": {
+      "message": "(управляется другими расширениями или окружением)"
+   },
+   "browserAction_tempRulePrefix": {
+      "message": "(ВРЕМЕННО) "
+   },
+   "browserAction_titleDownloadFail": {
+      "message": "Предупреждение: невозможно загрузить PAC-скрипт и/или список правил."
+   },
+   "browserAction_titleExternalProxy": {
+      "message": "Замечание: в данный момент, настройки прокси контролируются другим приложением."
+   },
+   "browserAction_titleInspect": {
+      "message": "[Проверить] $URL$",
+      "placeholders": {
+         "URL": {
+            "content": "$1"
+         },
+         "_unused_0": {
+            "content": "$0"
+         }
+      }
+   },
+   "browserAction_titleNewerOptions": {
+      "message": "ОШИБКА: для загрузки сохранённых настроек требуется более новая версия ZeroOmega."
+   },
+   "browserAction_titleNormal": {
+      "message": "ZeroOmega: $PROFILE$",
+      "placeholders": {
+         "PROFILE": {
+            "content": "$1"
+         },
+         "_unused_0": {
+            "content": "$0"
+         }
+      }
+   },
+   "browserAction_titleOptionError": {
+      "message": "ОШИБКА: сохранённые настройки повреждены. Нажмите здесь, чтобы СБРОСИТЬ НАСТРОЙКИ."
+   },
+   "browserAction_titleWithResult": {
+      "message": "ZeroOmega: $PROFILE$\n$DETAILS$",
+      "placeholders": {
+         "DETAILS": {
+            "content": "$3"
+         },
+         "PROFILE": {
+            "content": "$1"
+         },
+         "_unused_0": {
+            "content": "$0"
+         },
+         "_unused_2": {
+            "content": "$2"
+         }
+      }
+   },
+   "condition_FalseCondition": {
+      "message": "(Отключено)"
+   },
+   "condition_HostLevelsCondition": {
+      "message": "Уровни хоста"
+   },
+   "condition_HostRegexCondition": {
+      "message": "Регулярное выражение хоста"
+   },
+   "condition_HostWildcardCondition": {
+      "message": "Шаблон хоста"
+   },
+   "condition_IpCondition": {
+      "message": "Маска IP"
+   },
+   "condition_KeywordCondition": {
+      "message": "Ключевое слово"
+   },
+   "condition_TimeCondition": {
+      "message": "Текущее время"
+   },
+   "condition_UrlRegexCondition": {
+      "message": "Регулярное выражение URL"
+   },
+   "condition_UrlWildcardCondition": {
+      "message": "Шаблон URL"
+   },
+   "condition_WeekdayCondition": {
+      "message": "День недели"
+   },
+   "condition_alert_fullUrlLimitation": {
+      "message": "Полное соответствие URL-адреса больше не возможно для \u003Ccode>https://\u003C/code>, начиная с Chrome 52. \u003Ca href='https://github.com/FelisCatus/SwitchyOmega/wiki/Chromium-Full-URL-Limitation'>Узнать больше…\u003C/a>"
+   },
+   "condition_alert_fullUrlLimitationLink": {
+      "message": "https://github.com/FelisCatus/SwitchyOmega/wiki/Chromium-Full-URL-Limitation"
+   },
+   "condition_details_FalseCondition": {
+      "message": "(Условие игнорируется при сопоставлении)"
+   },
+   "condition_group_default": {
+      "message": ""
+   },
+   "condition_group_host": {
+      "message": "Хост"
+   },
+   "condition_group_special": {
+      "message": "Особые"
+   },
+   "condition_group_url": {
+      "message": "URL-адрес"
+   },
+   "condition_help_FalseCondition": {
+      "message": "Можно отключить условие, установив его тип в состояние \u003Ccode>(Отключено)\u003C/code>. Отключённое условие действует так, как если бы его не существовало.\u003Cbr>Эту функцию можно использовать для временного отключения условий.\u003Cbr>Отключённые условия по-прежнему содержат информацию (например, шаблоны) и могут быть повторно включены путём возврата к предыдущему типу."
+   },
+   "condition_help_HostLevelsCondition": {
+      "message": "Соответствует запросу только тогда, когда уровень хоста находится в заданном диапазоне.\u003Cbr>Уровень хоста определяется как \u003Cb>число разделённых точками сегментов\u003C/b> хоста (доменного имени).\u003Cbr> Пример: \u003Ccode>www.example.com\u003C/code> имеет уровень хоста 3, а \u003Ccode>internal\u003C/code> имеет уровень хоста 1."
+   },
+   "condition_help_HostRegexCondition": {
+      "message": "Подобно шаблону хоста, но проверяет на совпадение хосты (доменные имена) с \u003Ca href='https://www.google.com/search?q=регулярные%20выражения'>регулярным выражением\u003C/a>.\u003Cbr>Регулярные выражения бывает трудно составить (и прочитать).\u003Cbr>Поэтому регулярные выражения рекомендуется использовать только для тех условий, которые не могут быть выражены другими методами."
+   },
+   "condition_help_HostWildcardCondition": {
+      "message": "Проверяет хосты (доменные имена) на соответствие шаблону.\u003Cbr>\u003Cb>Звёздочка \u003Ccode>*\u003C/code>\u003C/b> заменяет нуль или более символов.\u003Cbr>\u003Cb>Знак вопроса \u003Ccode>?\u003C/code>\u003C/b> заменяет ровно один символ.\u003Cbr>\u003Cbr>Обратите внимание, что правила, начинающиеся с \u003Ccode>*.\u003C/code>, обрабатываются особо только в шаблонах хоста.\u003Cbr>Пример: \u003Ccode>*.example.com\u003C/code> сопоставит как www.example.com, \u003Cb>ТАК И example.com.\u003C/b>\u003Cbr>Для того, чтобы сопоставить \u003Cb>только\u003C/b> поддомены, используйте \u003Cb>две\u003C/b> звёздочки: \u003Ccode>**.example.com\u003C/code>."
+   },
+   "condition_help_IpCondition": {
+      "message": "Соответствует запросу только тогда, если хост является \u003Cb>числовым представлением\u003C/b> IP-адресом и находится в подсети, как указано в \u003Ca href='https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing#CIDR_notation'>записи CIDR\u003C/a>.\u003Cbr>Например, правило \u003Ccode>127.0.0.1/16\u003C/code> соответствует всем IP-адресам как \u003Ccode>127.0.*.*\u003C/code>.\u003Cbr>Таким образом \u003Ccode>127.0.0.1\u003C/code> соответствует запросу, а \u003Ccode>127.1.0.0\u003C/code> – нет. Имена хостов, такие как \u003Ccode>localhost\u003C/code>, никогда не будут соответствовать запросу, потому что они \u003Cb>не заданы числом\u003C/b> IP."
+   },
+   "condition_help_KeywordCondition": {
+      "message": "Соответствует значению ключевого слова для URL с протоколом HTTP, а слово является частью URL-адреса.\u003Cbr>Он ведёт себя подобно шаблону URL. Пример: \u003Ccode>http://*\u003Cb>ключевое слово\u003C/b>*\u003C/code>.\u003Cbr>Ключевые слова полезны, если вы хотите обойти брандмауэр, блокирующий некоторые ключевые слова в URL-адресе, запрашивая такие URL-адреса через прокси."
+   },
+   "condition_help_TimeCondition": {
+      "message": "Соответствует, если текущее местное время находится в диапазоне, определяемом \u003Cb>начальным часом\u003C/b> и \u003Cb>конечным часом\u003C/b> включительно.\u003Cbr>Местное время, начальный час и конечный час, рассчитываются в \u003Cb>24-часовом\u003C/b> формате (\u003Cb>от 0 до 23\u003C/b>).\u003Cbr>Расчёт происходит примерно в момент отправки запроса."
+   },
+   "condition_help_UrlRegexCondition": {
+      "message": "Сопоставляет URL-адрес с помощью чрезвычайно мощных \u003Ca href='https://www.google.com/search?q=регулярные%20выражения'>регулярных выражений\u003C/a>.\u003Cbr>Однако, регулярные выражения сложно составлять (и читать).\u003Cbr>В большинстве случаев рекомендуется использовать шаблоны, а регулярные выражения использовать только для тех случаев, где без них невозможно обойтись."
+   },
+   "condition_help_UrlWildcardCondition": {
+      "message": "Проверяет URL-адреса запроса на соответствие шаблону.\u003Cbr>Смотрите пример шаблона хоста в разделе выше для быстрого создания шаблона для ссылки.\u003Cbr>Обратите внимание, что шаблон URL-адреса не обрабатываются специальным образом (нет «магии» с поддоменами, как в шаблоне хоста).\u003Cbr>Таким образом шаблон \u003Ccode>*://*.example.com/*\u003C/code> соответствует http://www.example.com/ но \u003Cb>не соответствует\u003C/b> http://example.com/."
+   },
+   "condition_help_WeekdayCondition": {
+      "message": "Соответствует, если \u003Cb>текущий день недели\u003C/b> выбран в деталях условия. День рассчитывается в соответствии с местным часовым поясом.\u003Cbr>Запрос и его URL-адрес не имеют значения для этого условия. Результат основывается исключительно на дне недели, когда отправляется запрос."
+   },
+   "contextMenu_enableQuickSwitch": {
+      "message": "Включить быстрое переключение"
+   },
+   "contextMenu_inspectElement": {
+      "message": "Проверить прокси, использованный для этого элемента"
+   },
+   "contextMenu_inspectFrame": {
+      "message": "Проверить прокси, использованный для этого фрейма"
+   },
+   "contextMenu_inspectLink": {
+      "message": "Проверить прокси для открытия этой ссылки"
+   },
+   "contextMenu_inspectPage": {
+      "message": "Проверить прокси, использованный для этой страницы"
+   },
+   "contextMenu_networkMonitor": {
+      "message": "Монитор сети"
+   },
+   "contextMenu_tempRulesManager": {
+      "message": "Диспетчер временных правил"
+   },
+   "dialog_cancel": {
+      "message": "Отмена"
+   },
+   "dialog_close": {
+      "message": "Закрыть"
+   },
+   "dialog_ok": {
+      "message": "ОК"
+   },
+   "dialog_save": {
+      "message": "Сохранить изменения"
+   },
+   "inputClear_clear": {
+      "message": "Очистить"
+   },
+   "inputClear_restore": {
+      "message": "Восстановить"
+   },
+   "manifest_app_description": {
+      "message": "Управляйте и переключайтесь между прокси-серверами быстро и легко."
+   },
+   "manifest_app_name": {
+      "message": "Прокси ZeroOmega"
+   },
+   "manifest_icon_default_title": {
+      "message": "Загрузка…"
+   },
+   "options_addCondition": {
+      "message": "Добавить условие"
+   },
+   "options_addConditionsToBottom": {
+      "message": "Помещать новые условия, добавленные через всплывающее окно, в низ списка"
+   },
+   "options_addHeader": {
+      "message": "Добавить заголовок"
+   },
+   "options_apply": {
+      "message": "Применить изменения"
+   },
+   "options_applyOptionsConfirm": {
+      "message": "Сохранить и применить настройки?"
+   },
+   "options_applyOptionsRequired": {
+      "message": "Вы должны применить изменения настроек, прежде чем продолжить."
+   },
+   "options_attachProfile": {
+      "message": "Добавить список правил"
+   },
+   "options_attachProfileHelp": {
+      "message": "Можно повторно использовать опубликованный в сети набор условий, добавив список правил."
+   },
+   "options_builtin": {
+      "message": "Встроенный"
+   },
+   "options_builtinProfile": {
+      "message": "Встроенные профили"
+   },
+   "options_bypassListHelp": {
+      "message": "Серверы, для которых не надо использовать прокси (один сервер в строке):"
+   },
+   "options_bypassListHelpLinkText": {
+      "message": "(Доступны шаблоны и прочее…)"
+   },
+   "options_cloneRule": {
+      "message": "Копировать"
+   },
+   "options_conditionActions": {
+      "message": "Действия"
+   },
+   "options_conditionDetails": {
+      "message": "Подробности условия"
+   },
+   "options_conditionType": {
+      "message": "Тип условия"
+   },
+   "options_confirmDeletion": {
+      "message": "Требовать подтверждения при удалении условия"
+   },
+   "options_conflicts_higherPriority": {
+      "message": "Если ZeroOmega имеет более высокий приоритет, вы можете вернуть управление другим приложениям или системным настройкам, выбрав $SYSTEMPROFILE$ в всплывающем меню.",
+      "placeholders": {
+         "SYSTEMPROFILE": {
+            "content": "$1"
+         },
+         "_unused_0": {
+            "content": "$0"
+         }
+      }
+   },
+   "options_conflicts_introduction": {
+      "message": "Иногда другие приложения также пытаются управлять настройками прокси, что приводит к конфликтам. Обратите внимание, что блокировщики рекламы и другие расширения тоже могут задавать свои настройки прокси. Таких конфликтов избежать невозможно в силу глубинной природы браузера."
+   },
+   "options_conflicts_lowerPriority": {
+      "message": "Такая красная метка на значке ZeroOmega указывает, что другое приложение имеет более высокий приоритет, поэтому ZeroOmega не может управлять настройками. Попробуйте удалить и переустановить ZeroOmega. Это должно повысить его приоритет. Если после переустановки вы все ещё видите предупреждение, рассмотрите возможность удаления другого приложения, вызывающего конфликт."
+   },
+   "options_createProfile": {
+      "message": "Создать"
+   },
+   "options_cycledProfiles": {
+      "message": "Задействованные профили"
+   },
+   "options_cycledProfilesHelp": {
+      "message": "Когда вы нажмёте на значок (или используете горячую клавишу), следующие профили будут применяться в заданном порядке."
+   },
+   "options_cycledProfilesTooFew": {
+      "message": "Вам нужно выбрать минимум 2 профиля, чтобы включить эту функцию! Можно перетащить их из поля ниже."
+   },
+   "options_deleteAttached": {
+      "message": "Удалить список правил"
+   },
+   "options_deleteAttachedConfirm": {
+      "message": "Удалить список правил из текущего профиля?"
+   },
+   "options_deleteHeader": {
+      "message": "Удалить заголовок"
+   },
+   "options_deleteProfile": {
+      "message": "Удалить"
+   },
+   "options_deleteProfileConfirm": {
+      "message": "Удалить следующий профиль?"
+   },
+   "options_deleteRule": {
+      "message": "Удалить"
+   },
+   "options_deleteRuleConfirm": {
+      "message": "Вы действительно хотите удалить следующее правило?"
+   },
+   "options_discard": {
+      "message": "Отклонить изменения"
+   },
+   "options_downloadInterval": {
+      "message": "Интервал загрузки"
+   },
+   "options_downloadInterval_1440": {
+      "message": "Ежедневно"
+   },
+   "options_downloadInterval_15": {
+      "message": "15 минут"
+   },
+   "options_downloadInterval_180": {
+      "message": "3 часа"
+   },
+   "options_downloadInterval_360": {
+      "message": "6 часов"
+   },
+   "options_downloadInterval_60": {
+      "message": "1 час"
+   },
+   "options_downloadInterval_720": {
+      "message": "12 часов"
+   },
+   "options_downloadInterval_never": {
+      "message": "Никогда"
+   },
+   "options_downloadOptions": {
+      "message": "Настройки загрузки"
+   },
+   "options_downloadOptionsHelp": {
+      "message": "Настройка частоты обновления сетевых списков правил и сценариев PAC."
+   },
+   "options_downloadProfileNow": {
+      "message": "Загрузить профиль"
+   },
+   "options_experimental_badge": {
+      "message": "α"
+   },
+   "options_exportLegacyRuleList": {
+      "message": "Экспортировать списки правил, используя формат, совместимый с Proxy Switchy!/SwitchyPlus/SwitchySharp, когда это возможно"
+   },
+   "options_exportLegacyRuleListHelp": {
+      "message": "Включайте эту функцию, только если вы публикуете списки правил для пользователей этих проектов.\u003Cbr>Не стесняйтесь советовать вашим знакомым перейти на ZeroOmega."
+   },
+   "options_exportPacFile": {
+      "message": "Экспортировать как PAC-файл"
+   },
+   "options_exportPacFileHelp": {
+      "message": "Экспортировать текущий профиль как PAC-файл, чтобы использовать его в других браузерах."
+   },
+   "options_exportProfileHelp": {
+      "message": "Чтобы экспортировать профиль, используйте панель действий в верхнем правом углу страницы профиля."
+   },
+   "options_formInvalid": {
+      "message": "Пожалуйста, исправьте ошибки на этой странице."
+   },
+   "options_group_attachProfile": {
+      "message": "Импортировать список правил из сети"
+   },
+   "options_group_bypassList": {
+      "message": "Список исключений"
+   },
+   "options_group_conditionHelp": {
+      "message": "О типах условий"
+   },
+   "options_group_conflicts": {
+      "message": "Конфликты"
+   },
+   "options_group_importExportProfile": {
+      "message": "Профиль"
+   },
+   "options_group_importExportSettings": {
+      "message": "Настройки"
+   },
+   "options_group_keyboardShortcut": {
+      "message": "Горячая клавиша"
+   },
+   "options_group_miscOptions": {
+      "message": "Прочие настройки"
+   },
+   "options_group_networkRequests": {
+      "message": "Сетевые запросы"
+   },
+   "options_group_pacScript": {
+      "message": "PAC-скрипт"
+   },
+   "options_group_pacUrl": {
+      "message": "URL-адрес PAC"
+   },
+   "options_group_proxyChanges": {
+      "message": "Изменения прокси"
+   },
+   "options_group_proxyServers": {
+      "message": "Прокси-серверы"
+   },
+   "options_group_ruleListConfig": {
+      "message": "Настройка списка правил"
+   },
+   "options_group_ruleListHeaders": {
+      "message": "Пользовательские заголовки"
+   },
+   "options_group_ruleListResult": {
+      "message": "Итоговые профили списка правил"
+   },
+   "options_group_ruleListText": {
+      "message": "Текст списка правил"
+   },
+   "options_group_ruleListUrl": {
+      "message": "URL-адрес списка правил"
+   },
+   "options_group_switchOptions": {
+      "message": "Настройки переключения"
+   },
+   "options_group_switchRules": {
+      "message": "Правила переключения"
+   },
+   "options_group_syncing": {
+      "message": "Синхронизация (экспериментально)"
+   },
+   "options_group_virtualProfile": {
+      "message": "Виртуальный профиль"
+   },
+   "options_group_virtualProfileReplace": {
+      "message": "Перенести в виртуальный профиль"
+   },
+   "options_guideDone": {
+      "message": "Готово"
+   },
+   "options_guideNext": {
+      "message": "Далее"
+   },
+   "options_guideSkip": {
+      "message": "Пропустить руководство"
+   },
+   "options_guide_addMoreProfilesStep": {
+      "message": "Нужно больше профилей? Вы всегда можете добавить больше \u003Cb>прокси, переключений и других профилей\u003C/b>\u003Cbr>для удовлетворения всех своих потребностей проксирования.\u003Cbr>Наслаждайтесь прокси!"
+   },
+   "options_guide_applySwitchProfileStep": {
+      "message": "Завершив настройку профиля переключения, не забудьте \u003Cb>переключиться на него во всплывающем меню\u003C/b>.\u003Cbr/> Значок покажет вам \u003Cb>применённый\u003C/b> профиль для текущей вкладки.\u003Cbr/>\u003Cb>Наведение курсора\u003C/b> на значок откроет всплывающую подсказку с подробностями."
+   },
+   "options_guide_autoSwitchProfileStep": {
+      "message": "Можно указать ZeroOmega автоматически переключаться между прокси-серверами с помощью мощного \u003Cb>Переключаемого профиля\u003C/b>.\u003Cbr>Однако, его функции не могут быть рассмотрены в этом кратком руководстве.\u003Cbr>Вы можете открыть этот профиль, чтобы познать его мощь чуть позже."
+   },
+   "options_guide_conditionProfileStep": {
+      "message": "ZeroOmega применяет выбранный профиль здесь к \u003Cb>любому запросу, соответствующему условию\u003C/b>.\u003Cbr>Специальный профиль \u003Cb>[Напрямую]\u003C/b> приведёт к отправке запроса без какого-либо прокси."
+   },
+   "options_guide_conditionStep": {
+      "message": "ZeroOmega может применять различные профили к запросам на основе \u003Cb>условий\u003C/b>.\u003Cbr>Например, условие \u003Cb>Шаблон хоста\u003C/b> позволяет вам установить профиль для всех URL-адресов в домене."
+   },
+   "options_guide_conditionTypeStep": {
+      "message": "Можно использовать различные типы условий, чтобы соответствовать хосту или полному URL-адресу.\u003Cbr>Нажмите на знак вопроса, чтобы открыть ссылку на тип."
+   },
+   "options_guide_fixedProfileStep": {
+      "message": "\u003Cb>Профиль прокси\u003C/b> содержит настройки, такие как IP-адрес и порт сервера для прокси.\u003Cbr>Профили — это основные элементы конфигурации в ZeroOmega.\u003Cbr>Мы уже создали пример профиля для вас. Попробуйте открыть его."
+   },
+   "options_guide_fixedServersStep": {
+      "message": "Можно здесь указать свой прокси-сервер и порт.\u003Cbr>ZeroOmega\u003Cb> не поставляется с какими-либо прокси серверами\u003C/b>.\u003Cbr>Обратитесь к своему сетевому провайдеру или к руководству по настройки прокси, если не знаете, что делать дальше."
+   },
+   "options_guide_switchDefaultStep": {
+      "message": "Если к какому-либо запросу не применяются никакие условия, будет использоваться профиль «По умолчанию».\u003Cbr>Условия всегда рассматриваются по порядку \u003Cb>сверху вниз\u003C/b>.\u003Cbr>Можно изменить их порядок, перетаскивая значок сортировки."
+   },
+   "options_hostLevelsBetween": {
+      "message": "≤ уровни хоста ≤"
+   },
+   "options_hourBetween": {
+      "message": "≤ текущий час ≤"
+   },
+   "options_importDownloadError": {
+      "message": "Ошибка при загрузке резервной копии!"
+   },
+   "options_importFormatError": {
+      "message": "Неправильная резервная копия!"
+   },
+   "options_importSuccess": {
+      "message": "Настройки импортированы."
+   },
+   "options_makeBackup": {
+      "message": "Создать резервную копию"
+   },
+   "options_makeBackupHelp": {
+      "message": "Создание полной резервной копии ваших настроек (включая профили и все прочие настройки)."
+   },
+   "options_menuShortcutConfigure": {
+      "message": "Настройка горячей клавиши"
+   },
+   "options_menuShortcutHelp": {
+      "message": "Нажатие горячей клавиши откроет всплывающее меню ZeroOmega. (По умолчанию: Alt+Shift+O)."
+   },
+   "options_menuShortcutMore": {
+      "message": "Элементы всплывающего меню также доступны с клавиатуры. Находясь в меню, нажмите ? (или /), чтобы узнать больше."
+   },
+   "options_modalHeader_applyOptions": {
+      "message": "Применить настройки"
+   },
+   "options_modalHeader_cannotDeleteProfile": {
+      "message": "Невозможно удалить профиль"
+   },
+   "options_modalHeader_deleteAttached": {
+      "message": "Удалить список правил"
+   },
+   "options_modalHeader_deleteProfile": {
+      "message": "Удалить профиль"
+   },
+   "options_modalHeader_deleteRule": {
+      "message": "Удалить правило"
+   },
+   "options_modalHeader_newProfile": {
+      "message": "Новый профиль"
+   },
+   "options_modalHeader_proxyAuth": {
+      "message": "Аутентификация прокси"
+   },
+   "options_modalHeader_renameProfile": {
+      "message": "Переименовать профиль"
+   },
+   "options_modalHeader_replaceProfile": {
+      "message": "Заменить профиль"
+   },
+   "options_modalHeader_resetOptions": {
+      "message": "Сбросить настройки"
+   },
+   "options_modalHeader_resetRules": {
+      "message": "Сбросить правила"
+   },
+   "options_modalHeader_welcome": {
+      "message": "Добро пожаловать в ZeroOmega"
+   },
+   "options_modifyReferringProfiles": {
+      "message": "Вы должны изменить эти профили и заставить их перестать ссылаться на этот профиль, прежде чем сможете его удалить."
+   },
+   "options_monitorWebRequests": {
+      "message": "Показывать счётчик неудавшихся веб-запросов на текущей вкладке"
+   },
+   "options_monitorWebRequestsHelp": {
+      "message": "Если какие-то ресурсы не удалось загрузить, на значке появится жёлтый счётчик.\u003Cbr>Можно настроить профиль для таких ресурсов через всплывающее меню."
+   },
+   "options_navHeader_actions": {
+      "message": "Действия"
+   },
+   "options_navHeader_profiles": {
+      "message": "Профили"
+   },
+   "options_navHeader_setting": {
+      "message": "Настройки"
+   },
+   "options_newProfile": {
+      "message": "Новый профиль…"
+   },
+   "options_newProfileName": {
+      "message": "Имя профиля"
+   },
+   "options_notCycledProfiles": {
+      "message": "Незадействованные профили"
+   },
+   "options_optionsNotSaved": {
+      "message": "Ваши изменения настроек не были сохранены и будут потеряны, если вы продолжите!"
+   },
+   "options_pacScriptLastUpdate": {
+      "message": "PAC-скрипт загружен $TIME$:",
+      "placeholders": {
+         "TIME": {
+            "content": "$1"
+         },
+         "_unused_0": {
+            "content": "$0"
+         }
+      }
+   },
+   "options_pacScriptObsolete": {
+      "message": "PAC-скрипт устарел, так как URL-адрес был изменён. Нажмите кнопку загрузки выше для обновления."
+   },
+   "options_pacUrlFile": {
+      "message": "Профили PAC с файлом: URL-адреса могут применяться только напрямую. Они не могут использоваться в качестве профилей результатов, так как доступ к локальным файлам невозможен из-за ограничений браузера."
+   },
+   "options_pacUrlFileDisabled": {
+      "message": "Поэтому вы не можете использовать локальный файл PAC для данного профиля. Вы можете создать новый профиль PAC, если это действительно нужно."
+   },
+   "options_pacUrlHelp": {
+      "message": "PAC-скрипт будет обновляться с этого URL-адреса. Если его оставить пустым, будет использоваться следующий скрипт."
+   },
+   "options_pac_profile_unsupported_moz": {
+      "message": "Профили PAC НЕ будут работать в Mozilla Firefox из-за технических ограничений!"
+   },
+   "options_profileDescFixedProfile": {
+      "message": "Туннелирование трафика через прокси-серверы."
+   },
+   "options_profileDescMorePacProfile": {
+      "message": "Это может понадобится только если у вас есть PAC-скрипт или его URL-адрес. Не пытайтесь создать скрипт, если у вас нет знаний о PAC."
+   },
+   "options_profileDescPacProfile": {
+      "message": "Выбор прокси на основе сетевого/локального PAC-скрипта."
+   },
+   "options_profileDescRuleListProfile": {
+      "message": "Используется набор условий из сети, опубликованный другим пользователем."
+   },
+   "options_profileDescSwitchProfile": {
+      "message": "Автоматическое применение различных профилей в различных условиях, таких как домены или шаблоны.\nВы также можете импортировать опубликованные в сети правила для более удобного переключения. (Заменяет режим автопереключения со списком правил.)"
+   },
+   "options_profileDescVirtualProfile": {
+      "message": "Виртуальный профиль может действовать, при необходимости, как любой другой профиль. Он хорошо работает с «Переключаемым профилем», позволяя вам изменить результат нескольких условий одним щелчком мыши."
+   },
+   "options_profileDownloadError": {
+      "message": "Ошибка при загрузке данных профиля!"
+   },
+   "options_profileDownloadError_ContentTypeRejectedError": {
+      "message": "Загружены неправильные данные! Можно открыть URL-адрес профиля в своём браузере, чтобы проверить его."
+   },
+   "options_profileDownloadError_HttpError": {
+      "message": "При обновлении произошла ошибка HTTP ($STATUS$).",
+      "placeholders": {
+         "STATUS": {
+            "content": "$1"
+         },
+         "_unused_0": {
+            "content": "$0"
+         }
+      }
+   },
+   "options_profileDownloadError_HttpNotFoundError": {
+      "message": "URL-адрес профиля не найден на сервере. Пожалуйста, перепроверьте его."
+   },
+   "options_profileDownloadError_HttpServerError": {
+      "message": "При обновлении удалённый сервер сообщил ошибку ($STATUS$).",
+      "placeholders": {
+         "STATUS": {
+            "content": "$1"
+         },
+         "_unused_0": {
+            "content": "$0"
+         }
+      }
+   },
+   "options_profileDownloadError_NetworkError": {
+      "message": "При обновлении произошла сетевая ошибка."
+   },
+   "options_profileDownloadSuccess": {
+      "message": "Профиль успешно обновлён."
+   },
+   "options_profileEditSource": {
+      "message": "Изменить исходный код"
+   },
+   "options_profileEditSourceHelp": {
+      "message": "Показать справку о формате исходного кода"
+   },
+   "options_profileEditSourceHelpUrl": {
+      "message": "https://github.com/FelisCatus/SwitchyOmega/wiki/SwitchyOmega-conditions-format#result-profile"
+   },
+   "options_profileExportPac": {
+      "message": "Экспортировать PAC"
+   },
+   "options_profileExportRuleList": {
+      "message": "Опубликовать список правил"
+   },
+   "options_profileExportRuleListHelp": {
+      "message": "Экспортировать правила переключения в текстовом формате для публикации."
+   },
+   "options_profileNameConflict": {
+      "message": "Профиль с данным именем уже существует."
+   },
+   "options_profileNameEmpty": {
+      "message": "Имя профиля не может быть пустым."
+   },
+   "options_profileNameHidden": {
+      "message": "Профили с именами, начинающимися с подчёркивания, будут скрыты во всплывающем меню. Тем не менее, они могут использоваться, например, в переключаемом профиле."
+   },
+   "options_profileNameReserved": {
+      "message": "Имена профилей, начинающиеся с двойного подчёркивания, зарезервированы."
+   },
+   "options_profileNotFound": {
+      "message": "Профиль $PROFILE$ не существует! Настройки могут быть повреждены.",
+      "placeholders": {
+         "PROFILE": {
+            "content": "$1"
+         },
+         "_unused_0": {
+            "content": "$0"
+         }
+      }
+   },
+   "options_profileReferredBy": {
+      "message": "Этот профиль нельзя удалить, так как на него ссылаются следующие профили:"
+   },
+   "options_profileTabPrefix": {
+      "message": "Профиль: "
+   },
+   "options_profileType": {
+      "message": "Выберете тип профиля:"
+   },
+   "options_profileTypeFixedProfile": {
+      "message": "Профиль прокси"
+   },
+   "options_profileTypePacProfile": {
+      "message": "Профиль PAC"
+   },
+   "options_profileTypeRuleListProfile": {
+      "message": "Профиль списка правил"
+   },
+   "options_profileTypeSwitchProfile": {
+      "message": "Переключаемый профиль"
+   },
+   "options_profileTypeVirtualProfile": {
+      "message": "Виртуальный профиль"
+   },
+   "options_profileUnsupported": {
+      "message": "Тип профиля $TYPE$ не поддерживается!",
+      "placeholders": {
+         "TYPE": {
+            "content": "$1"
+         },
+         "_unused_0": {
+            "content": "$0"
+         }
+      }
+   },
+   "options_profileUnsupportedHelp": {
+      "message": "Возможно, неправильный параметр, или он из более новой версии."
+   },
+   "options_protocol_direct": {
+      "message": "НАПРЯМУЮ"
+   },
+   "options_protocol_useDefault": {
+      "message": "(настройки по умолчанию)"
+   },
+   "options_proxyAuthHidePassword": {
+      "message": "Скрыть пароль"
+   },
+   "options_proxyAuthNone": {
+      "message": "Без аутентификации"
+   },
+   "options_proxyAuthPassword": {
+      "message": "Пароль"
+   },
+   "options_proxyAuthShowPassword": {
+      "message": "Показать пароль"
+   },
+   "options_proxyAuthUsername": {
+      "message": "Имя пользователя"
+   },
+   "options_proxy_auth": {
+      "message": "Аутентификация"
+   },
+   "options_proxy_authAllWarningPac": {
+      "message": "Внимание: имя пользователя/пароль могут быть отправлены на непредсказуемые серверы, возвращённые PAC-скриптом."
+   },
+   "options_proxy_authAllWarningPacScript": {
+      "message": "Убедитесь, что вы доверяете приведённому ниже скрипту, прежде чем предоставлять конфиденциальные учётные данные."
+   },
+   "options_proxy_authAllWarningPacUrl": {
+      "message": "Убедитесь, что вы доверяете скрипту по указанному выше URL-адресу, перед вводом конфиденциальных учётных данных."
+   },
+   "options_proxy_authNotSupported": {
+      "message": "Ваш браузер НЕ поддерживает аутентификацию прокси $PROTOCOLDISP$! Пожалуйста, не сообщайте об этой проблеме разработчикам ZeroOmega. Вместо этого обратитесь в службу поддержки вашего браузера.",
+      "placeholders": {
+         "PROTOCOLDISP": {
+            "content": "$1"
+         },
+         "_unused_0": {
+            "content": "$0"
+         }
+      }
+   },
+   "options_proxy_authReferencedWarning": {
+      "message": "К тому же, использование этого профиля в других профилях (например, «Переключаемого профиля») может привести к отправке имени пользователя/пароля на прокси-серверы, настроенные в других профилях."
+   },
+   "options_proxy_expand": {
+      "message": "Показать расширенный вид"
+   },
+   "options_proxy_port": {
+      "message": "Порт"
+   },
+   "options_proxy_protocol": {
+      "message": "Протокол"
+   },
+   "options_proxy_proxyDNS": {
+      "message": "Отправлять запросы DNS через SOCKS-прокси"
+   },
+   "options_proxy_proxyDNSHelp": {
+      "message": "Эту функцию следует отключать при использовании DNS-over-HTTPS в браузерах на базе Firefox."
+   },
+   "options_proxy_scheme": {
+      "message": "Схема"
+   },
+   "options_proxy_server": {
+      "message": "Сервер"
+   },
+   "options_proxy_single": {
+      "message": "Использовать прокси выше для всех протоколов."
+   },
+   "options_quickSwitch": {
+      "message": "Быстрое переключение"
+   },
+   "options_refreshOnProfileChange": {
+      "message": "Обновлять текущую вкладку при изменении профиля"
+   },
+   "options_renameProfile": {
+      "message": "Переименовать"
+   },
+   "options_renameProfileName": {
+      "message": "Новое имя профиля"
+   },
+   "options_replaceProfile": {
+      "message": "Заменить профиль"
+   },
+   "options_replaceProfileConfirm": {
+      "message": "Заменить $FromProfile$ на $ToProfile$?",
+      "placeholders": {
+         "FromProfile": {
+            "content": "$1"
+         },
+         "ToProfile": {
+            "content": "$2"
+         },
+         "_unused_0": {
+            "content": "$0"
+         }
+      }
+   },
+   "options_replaceProfileHelp": {
+      "message": "Если вы продолжите, все правила, указывающие на $FromProfile$, будут обновлены для использования $ToProfile$. Другие настройки, такие как профиль при запуске и быстрое переключение, также будут изменены соответствующим образом. Однако сами два профиля НЕ будут изменены или удалены.",
+      "placeholders": {
+         "FromProfile": {
+            "content": "$1"
+         },
+         "ToProfile": {
+            "content": "$2"
+         },
+         "_unused_0": {
+            "content": "$0"
+         }
+      }
+   },
+   "options_replaceProfileSuccess": {
+      "message": "Настройки обновлены."
+   },
+   "options_reset": {
+      "message": "Сбросить настройки"
+   },
+   "options_resetOptionsConfirm": {
+      "message": "Сбросить настройки? Все профили и настройки будут потеряны!"
+   },
+   "options_resetRules": {
+      "message": "Сбросить правила"
+   },
+   "options_resetRulesConfirm": {
+      "message": "Установить итоговый профиль ВСЕХ правил для следующего профиля?"
+   },
+   "options_resetRules_help": {
+      "message": "Установить профиль для всех правил"
+   },
+   "options_resetSuccess": {
+      "message": "Настройки сброшены."
+   },
+   "options_restoreLocal": {
+      "message": "Восстановить из файла"
+   },
+   "options_restoreLocalHelp": {
+      "message": "Восстановление настроек ZeroOmega из локального файла резервной копии."
+   },
+   "options_restoreOnline": {
+      "message": "Восстановить по сети"
+   },
+   "options_restoreOnlinePlaceholder": {
+      "message": "URL-адрес файла настроек (например: http://example.com/switchy.bak)"
+   },
+   "options_restoreOnlineSubmit": {
+      "message": "Восстановить"
+   },
+   "options_resultProfile": {
+      "message": "Профиль"
+   },
+   "options_resultProfileForSelectedDomains": {
+      "message": "Использовать этот профиль для всех выбранных доменов"
+   },
+   "options_revertProxyChanges": {
+      "message": "Отменить изменения прокси, сделанные другими приложениями."
+   },
+   "options_ruleListDefaultProfile": {
+      "message": "Профиль по умолчанию"
+   },
+   "options_ruleListFormat": {
+      "message": "Формат списка правил"
+   },
+   "options_ruleListHeaderName": {
+      "message": "Имя заголовка"
+   },
+   "options_ruleListHeaderNamePlaceholder": {
+      "message": "например: authorization"
+   },
+   "options_ruleListHeaderValue": {
+      "message": "Значение заголовка"
+   },
+   "options_ruleListHeaderValuePlaceholder": {
+      "message": "например: мой_токен"
+   },
+   "options_ruleListHeadersHelp": {
+      "message": "Можно создать пользовательские HTTP-заголовки, которые будут добавлены при загрузке списка правил. Это полезно, если, например, источник требует аутентификации."
+   },
+   "options_ruleListLastUpdate": {
+      "message": "Список правил загружен $TIME$:",
+      "placeholders": {
+         "TIME": {
+            "content": "$1"
+         },
+         "_unused_0": {
+            "content": "$0"
+         }
+      }
+   },
+   "options_ruleListLineCount": {
+      "message": "Строк правил: $COUNT$",
+      "placeholders": {
+         "COUNT": {
+            "content": "$1"
+         },
+         "_unused_0": {
+            "content": "$0"
+         }
+      }
+   },
+   "options_ruleListMatchProfile": {
+      "message": "Сопоставить профиль"
+   },
+   "options_ruleListObsolete": {
+      "message": "Список правил устарел, так как URL-адрес был изменён. Нажмите кнопку загрузки выше для обновления."
+   },
+   "options_ruleListUrlHelp": {
+      "message": "Список правил будет обновлён с этого URL-адреса. Если оставить его пустым, будет анализироваться следующий текст."
+   },
+   "options_ruleNote": {
+      "message": "Заметка"
+   },
+   "options_saveSuccess": {
+      "message": "Настройки сохранены."
+   },
+   "options_scheme_default": {
+      "message": "(по умолчанию)"
+   },
+   "options_showConditionTypeHelp": {
+      "message": "Показать справку"
+   },
+   "options_showConditionTypesAdvanced": {
+      "message": "Показывать расширенные типы условий"
+   },
+   "options_showConditionTypesAdvancedHelp": {
+      "message": "Разблокирует новые типы передовых, но сложных условий переключения. Для большинства сценариев основных типов условий должно быть достаточно, поэтому включать этот параметр не рекомендуется."
+   },
+   "options_showExternalProfile": {
+      "message": "Показывать пункт всплывающего меню для импорта настроек прокси из других приложений."
+   },
+   "options_showExternalProfileHelp": {
+      "message": "Когда выбран $SYSTEMPROFILE$, можно импортировать действующие настройки прокси из других приложений, выбрав $EXTERNALPROFILE$ в всплывающем меню. Настройки будут импортированы, как профиль, с указанным вами именем. Обратите внимание, что импортированный профиль является слепком, и не будет отражать какие-либо изменения, сделанные после импорта в исходном приложении.",
+      "placeholders": {
+         "EXTERNALPROFILE": {
+            "content": "$2"
+         },
+         "SYSTEMPROFILE": {
+            "content": "$1"
+         },
+         "_unused_0": {
+            "content": "$0"
+         }
+      }
+   },
+   "options_showInspectMenu": {
+      "message": "Узнавать прокси, использованный для элемента страницы, через контекстное меню"
+   },
+   "options_showResultProfileOnActionBadgeText": {
+      "message": "Показывать имя итогового профиля на метке значка действия"
+   },
+   "options_sort": {
+      "message": "Сортировка"
+   },
+   "options_startupProfile": {
+      "message": "Профиль при запуске"
+   },
+   "options_startupProfile_none": {
+      "message": "(Текущий профиль)"
+   },
+   "options_switchAttachedProfileInCondition": {
+      "message": "Правила списка правил"
+   },
+   "options_switchAttachedProfileInConditionDetails": {
+      "message": "(Любой запрос, соответствующий списку правил ниже)"
+   },
+   "options_switchAttachedProfileInConditionDisabled": {
+      "message": "(Правила списка правил ОТКЛЮЧЕНЫ)"
+   },
+   "options_switchDefaultProfile": {
+      "message": "По умолчанию"
+   },
+   "options_syncBackend": {
+      "message": "Модуль синхронизации"
+   },
+   "options_syncBackendGist": {
+      "message": "GitHub Gist"
+   },
+   "options_syncBackendWebdav": {
+      "message": "WebDAV"
+   },
+   "options_syncConflictAlert": {
+      "message": "Вы загрузили копию своих настроек на другое устройство с помощью синхронизации."
+   },
+   "options_syncConflictHelp": {
+      "message": "Можно загрузить сетевую копию на своё устройство, если хотите.\u003Cbr>Учтите, что это приведёт к \u003Cb>перезаписи существующих настроек и профилей\u003C/b> на данном устройстве."
+   },
+   "options_syncDisable": {
+      "message": "Отключить синхронизацию"
+   },
+   "options_syncEnable": {
+      "message": "Включить синхронизацию"
+   },
+   "options_syncEnableForce": {
+      "message": "Скачать синхронизированное"
+   },
+   "options_syncPristineHelp": {
+      "message": "Теперь можно автоматически синхронизировать свои настройки и профили на всех ваших компьютерах с браузером Chrome."
+   },
+   "options_syncReset": {
+      "message": "Очистить сетевую копию"
+   },
+   "options_syncSyncAlert": {
+      "message": "Ваши настройки автоматически синхронизируются с другими вашими устройствами."
+   },
+   "options_syncSyncHelp": {
+      "message": "Обратите внимание, что вы должны войти в Chrome на каждом из ваших устройств (включая это), чтобы синхронизация действительно работала.\u003Cbr>Можно проверить этот раздел на других устройствах, чтобы убедиться, что он работает."
+   },
+   "options_syncUnsupportedHelp": {
+      "message": "Синхронизация настроек не поддерживается на вашей платформе или в браузере. На данный момент поддерживается только браузер Chrome для ПК."
+   },
+   "options_syncUri": {
+      "message": "URI синхронизации"
+   },
+   "options_syncUriPlaceholderGist": {
+      "message": "ID Gist, например: https://gist.github.com/{пользователь}/{GistID}"
+   },
+   "options_syncUriPlaceholderWebdav": {
+      "message": "URL-адрес WebDAV, например: https://dav.example.com/path"
+   },
+   "options_syncWebdavHelp": {
+      "message": "Введите URL-адрес вашего сервиса WebDAV. Файлы будут находится в \u003CURI>/zeroomega/."
+   },
+   "options_syncWebdavPassword": {
+      "message": "Пароль"
+   },
+   "options_syncWebdavPasswordPlaceholder": {
+      "message": "Пароль WebDAV"
+   },
+   "options_syncWebdavUsername": {
+      "message": "Пользователь"
+   },
+   "options_syncWebdavUsernamePlaceholder": {
+      "message": "Имя пользователя WebDAV"
+   },
+   "options_tab_general": {
+      "message": "Основные"
+   },
+   "options_tab_importExport": {
+      "message": "Импорт и экспорт"
+   },
+   "options_tab_ui": {
+      "message": "Интерфейс"
+   },
+   "options_theme": {
+      "message": "Тема"
+   },
+   "options_title": {
+      "message": "Настройки ZeroOmega"
+   },
+   "options_useBuiltInSyncEnhance": {
+      "message": "Улучшенная синхронизация по сети с помощью встроенной синхронизации браузера"
+   },
+   "options_useBuiltInSyncEnhanceTip": {
+      "message": "\u003Cli>После входа пользователя в учётную запись браузера расширение будет автоматически загружено и восстановлены все синхронизированные настройки.\u003C/li>\u003Cli>При изменении настроек они будут немедленно синхронизированы с другими браузерами. (Если функция отключена, изменение настроек будет проверяться только каждые 5 минут.)\u003C/li>"
+   },
+   "options_virtualProfileReplace": {
+      "message": "Заменить целевой профиль"
+   },
+   "options_virtualProfileReplaceHelp": {
+      "message": "Можно перенести существующие настройки, чтобы использовать этот виртуальный профиль вместо $PROFILE$. Это обновит все существующие правила, относящиеся к $PROFILE$, и укажет их на этот виртуальный профиль, чтобы их профиль результатов можно было контролировать здесь.",
+      "placeholders": {
+         "PROFILE": {
+            "content": "$2"
+         },
+         "_unused_0": {
+            "content": "$0"
+         }
+      }
+   },
+   "options_virtualProfileTarget": {
+      "message": "Цель"
+   },
+   "options_virtualProfileTargetHelp": {
+      "message": "Когда этот профиль применяется, он действует точно так же, как профиль, выбранный ниже."
+   },
+   "options_weekDayShort_0": {
+      "message": "Вс"
+   },
+   "options_weekDayShort_1": {
+      "message": "Пн"
+   },
+   "options_weekDayShort_2": {
+      "message": "Вт"
+   },
+   "options_weekDayShort_3": {
+      "message": "Ср"
+   },
+   "options_weekDayShort_4": {
+      "message": "Чт"
+   },
+   "options_weekDayShort_5": {
+      "message": "Пт"
+   },
+   "options_weekDayShort_6": {
+      "message": "Сб"
+   },
+   "options_welcomeNormal": {
+      "message": "Вы успешно установили ZeroOmega, лучший инструмент для настройки прокси."
+   },
+   "options_welcomeNormalGuide": {
+      "message": "Пожалуйста, сообщите ZeroOmega используемые вами прокси на странице настроек. Это делается так."
+   },
+   "options_welcomeUpgrade": {
+      "message": "Вы успешно обновились до ZeroOmega. Не волнуйтесь, ваши настройки в целости и сохранности."
+   },
+   "options_welcomeUpgradeGuide": {
+      "message": "Теперь давайте пройдёмся по краткому руководству, рассказывающему о новых настройках."
+   },
+   "popup_addCondition": {
+      "message": "Добавить условие"
+   },
+   "popup_addConditionTo": {
+      "message": "Добавить условие к"
+   },
+   "popup_configureMonitorWebRequests": {
+      "message": "Настроить монитор сети"
+   },
+   "popup_errorLog": {
+      "message": "Сохранить журнал ошибок"
+   },
+   "popup_externalProfile": {
+      "message": "(Внешний профиль)"
+   },
+   "popup_externalProfileName": {
+      "message": "имя профиля"
+   },
+   "popup_issueTemplate": {
+      "message": "\n\n\n\u003C!-- Напишите свой комментарий над этой строкой.-->\nZeroOmega $projectVersion$\n$userAgent$",
+      "placeholders": {
+         "_unused_0": {
+            "content": "$0"
+         },
+         "projectVersion": {
+            "content": "$1"
+         },
+         "userAgent": {
+            "content": "$2"
+         }
+      }
+   },
+   "popup_proxyNotControllableDetails": {
+      "message": "Вы не можете переключать профили с помощью ZeroOmega, пока не решите указанную проблему."
+   },
+   "popup_proxyNotControllableDetails_upgrade": {
+      "message": "Нельзя включать две (или более) версии ZeroOmega одновременно. Отключите одну из них."
+   },
+   "popup_proxyNotControllableManage": {
+      "message": "Управление расширениям"
+   },
+   "popup_proxyNotControllable_app": {
+      "message": "Настройки прокси контролируются другими приложениями или расширениями. Отключите или удалите эти приложения или расширения."
+   },
+   "popup_proxyNotControllable_disabled": {
+      "message": "Настройки прокси отключены явным запросом других приложений или расширений."
+   },
+   "popup_proxyNotControllable_policy": {
+      "message": "Настройки прокси отменяются системой. Свяжитесь с вашим администратором."
+   },
+   "popup_proxyNotControllable_unknown": {
+      "message": "Не удалось выставить настройки прокси. Проверьте вашу систему и настройки браузера."
+   },
+   "popup_proxyNotControllable_upgrade": {
+      "message": "Настройки прокси теперь контролируются более новой версией ZeroOmega."
+   },
+   "popup_reload": {
+      "message": "Перезагрузить"
+   },
+   "popup_reportIssues": {
+      "message": "Сообщить о неполадках"
+   },
+   "popup_requestErrorAddCondition": {
+      "message": "Можно просмотреть следующие домены и использовать прокси для них при необходимости."
+   },
+   "popup_requestErrorCannotAddCondition": {
+      "message": "Можно добавить условия переключения для них только при использовании «Переключаемого профиля»."
+   },
+   "popup_requestErrorCount": {
+      "message": "Ресурсы с ошибками: $COUNT$",
+      "placeholders": {
+         "COUNT": {
+            "content": "$1"
+         },
+         "_unused_0": {
+            "content": "$0"
+         }
+      }
+   },
+   "popup_requestErrorHeading": {
+      "message": "Ресурсы, которые не удалось загрузить"
+   },
+   "popup_requestErrorWarning": {
+      "message": "Невозможно загрузить несколько ресурсов из-за проблем с сетью, прокси-сервером или сайтом."
+   },
+   "popup_requestErrorWarningHelp": {
+      "message": "ZeroOmega просто сообщает о них, а не является причиной."
+   },
+   "popup_showOptions": {
+      "message": "Настройки"
+   },
+   "popup_title": {
+      "message": "Всплывающее окно ZeroOmega"
+   },
+   "profile_direct": {
+      "message": "[Напрямую]"
+   },
+   "profile_direct_badge_text": {
+      "message": "Напрямую"
+   },
+   "profile_system": {
+      "message": "[Системный прокси]"
+   },
+   "profile_system_badge_text": {
+      "message": "Системный"
+   },
+   "ruleListFormat_AutoProxy": {
+      "message": "Автопрокси"
+   },
+   "ruleListFormat_Switchy": {
+      "message": "Переключающийся"
+   },
+   "ruleList_error_invalidRule": {
+      "message": "Некорректное правило в строке $LNO$: $SOURCE$",
+      "placeholders": {
+         "LNO": {
+            "content": "$1"
+         },
+         "SOURCE": {
+            "content": "$2"
+         },
+         "_unused_0": {
+            "content": "$0"
+         }
+      }
+   },
+   "ruleList_error_missingResultProfile": {
+      "message": "Отсутствует имя итогового профиля в строке $LNO$: $SOURCE$",
+      "placeholders": {
+         "LNO": {
+            "content": "$1"
+         },
+         "SOURCE": {
+            "content": "$2"
+         },
+         "_unused_0": {
+            "content": "$0"
+         }
+      }
+   },
+   "ruleList_error_noDefaultRule": {
+      "message": "Отсутствует правило для условия «*»!"
+   },
+   "ruleList_error_resultNotEnabled": {
+      "message": "Отсутствует директива «@with result»!"
+   },
+   "ruleList_error_unknownProfile": {
+      "message": "Неизвестный профиль: $PROFILE$",
+      "placeholders": {
+         "PROFILE": {
+            "content": "$1"
+         },
+         "_unused_0": {
+            "content": "$0"
+         }
+      }
+   },
+   "ruleList_usageUrl": {
+      "message": "https://github.com/FelisCatus/SwitchyOmega/wiki/RuleListUsage"
+   },
+   "upgrade_profile_auto": {
+      "message": "Автопереключение"
+   }
+}

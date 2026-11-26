@@ -1,0 +1,157 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+@layer ut.components {
+  .ut-segmented-control {
+    width: 100%;
+    display: flex;
+    gap: 6px;
+    padding: 3px;
+    box-sizing: border-box;
+    border: 0;
+    border-radius: var(--ut-radius-md);
+    background: var(--ut-color-glass-background);
+    box-shadow: var(--ut-shadow-glass);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+
+  .ut-segmented-control[data-appearance="embedded"] {
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  .ut-segmented-control__option {
+    min-width: 0;
+    min-height: 0;
+    display: inline-flex;
+    flex: 1 1 0;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    overflow: hidden;
+    border: 1px solid var(--ut-color-segment-border);
+    border-radius: var(--ut-radius-field);
+    appearance: none;
+    background: var(--ut-color-segment-background);
+    color: var(--ut-color-segment-foreground);
+    font: inherit;
+    font-size: var(--ut-font-size-md);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    cursor: pointer;
+    transition:
+      background-color var(--ut-motion-duration-fast) ease,
+      border-color var(--ut-motion-duration-fast) ease,
+      color var(--ut-motion-duration-fast) ease,
+      transform var(--ut-motion-duration-fast) ease;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .ut-segmented-control__option:not(:disabled):not([aria-disabled="true"]):not([aria-selected="true"]):not(
+        [aria-pressed="true"]
+      ):hover {
+      border-color: var(--ut-color-segment-border-hover);
+      background: var(--ut-color-segment-background-hover);
+      color: var(--ut-color-segment-foreground-hover);
+    }
+  }
+
+  .ut-segmented-control__option:is(
+      [aria-selected="true"],
+      [aria-pressed="true"]
+    ) {
+    border-color: var(--ut-color-segment-selected-border);
+    background: var(--ut-background-segment-selected);
+    box-shadow: var(--ut-shadow-segment-selected);
+    color: var(--ut-color-segment-selected-foreground);
+  }
+
+  .ut-segmented-control__option:focus-visible {
+    outline: none;
+  }
+
+  .ut-segmented-control__option:not(:disabled):not([aria-disabled="true"]):active {
+    filter: brightness(0.92);
+    transform: none;
+  }
+
+  html[data-browser="safari"] .ut-segmented-control {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}
+
+/* View selection opts in explicitly; legacy day/entity selectors retain their API.
+ * Unlayered declarations also survive the host page's element reset. */
+.ut-segmented-control[data-content] {
+  display: flex; flex: 1 1 auto; width: 100%; min-width: 0;
+  box-sizing: border-box; height: 44px; min-height: 44px;
+  padding: 4px; gap: 4px; border: 0; border-radius: var(--ut-radius-compact-surface);
+  background: var(--ut-color-background-surface);
+  box-shadow: inset 0 0 0 1px var(--ut-color-border-subtle);
+  backdrop-filter: none; overflow: visible;
+}
+.ut-segmented-control[data-content][data-embedded="true"] {
+  width: auto; height: 36px; min-height: 36px; padding: 0;
+  border-radius: 0; background: transparent; box-shadow: none;
+}
+.ut-segmented-control[data-content] > [role="tab"] {
+  display: block; position: relative; flex: 1 1 0; box-sizing: border-box;
+  width: 0; min-width: 0; height: 36px; min-height: 36px;
+  padding: 0 3px; border: 0; border-radius: var(--ut-radius-md); appearance: none;
+  background: transparent; color: var(--ut-color-text-secondary);
+  font: inherit; font-size: 14px; font-weight: 500; line-height: 20px;
+  white-space: nowrap; text-overflow: ellipsis; overflow: hidden;
+  cursor: pointer; box-shadow: none; outline: none; filter: none; transform: none;
+  transition: background-color 120ms ease, color 120ms ease;
+}
+.ut-segmented-control[data-content="icon"] > [role="tab"] { padding: 0; overflow: visible; }
+.ut-segmented-control[data-content] > [role="tab"][aria-selected="true"] {
+  background: var(--ut-interaction-soft-l2, var(--ut-segment-selected-fallback));
+  color: var(--ut-color-text-primary); font-weight: 600;
+}
+@media (hover: hover) {
+  .ut-segmented-control[data-content] > [role="tab"][aria-selected="true"]:where(:not(:disabled, [aria-disabled="true"], :active):hover) {
+    background: var(--ut-interaction-soft-l2-hover, var(--ut-segment-selected-fallback));
+  }
+  .ut-segmented-control[data-content] > [role="tab"]:not(:disabled):not([aria-disabled="true"]):not([aria-selected="true"]):hover {
+    background: var(--_ut-interaction-tab-hover, var(--ut-segment-hover-fallback));
+  }
+}
+.ut-segmented-control[data-content] > [role="tab"]:not(:disabled):not([aria-disabled="true"]):active {
+  background: var(--ut-interaction-soft-l2-pressed, var(--ut-segment-pressed-fallback));
+  transform: none; filter: none;
+}
+.ut-segmented-control[data-content] > [role="tab"]:is(:disabled, [aria-disabled="true"]) {
+  color: var(--ut-color-text-disabled); opacity: .5; cursor: default;
+}
+.ut-segmented-control[data-content] > [role="tab"]:is(:focus, :focus-visible) { outline: none; box-shadow: none; }
+.ut-segmented-control[data-content="icon"] .ut-header-nav__icon,
+.ut-segmented-control[data-content="icon"] .ut-header-nav__icon svg { width: 20px; height: 20px; color: inherit; }
+@media (prefers-reduced-motion: reduce) {
+  .ut-segmented-control[data-content] > [role="tab"] { transition: none; }
+}
+
+/* Preserve the mixed fallback on supporting engines without exposing unsupported
+ * custom-property values to older browsers. Product selection tokens still win. */
+.ut-segmented-control[data-content] {
+  --ut-segment-selected-fallback: var(--ut-color-background-hover);
+  --ut-segment-hover-fallback: var(--ut-color-background-hover);
+  --ut-segment-pressed-fallback: var(--ut-color-background-pressed);
+}
+@supports (color: color-mix(in srgb, black, white)) {
+  .ut-segmented-control[data-content] {
+    --ut-segment-selected-fallback: color-mix(in srgb, var(--ut-color-text-primary) 8%, transparent);
+    --ut-segment-hover-fallback: color-mix(in srgb, var(--ut-color-text-primary) 4%, transparent);
+    --ut-segment-pressed-fallback: color-mix(in srgb, var(--ut-color-text-primary) 11%, transparent);
+  }
+}

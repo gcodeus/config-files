@@ -1,0 +1,66 @@
+#sessionGate:has(.break-intervention) {
+  overflow: auto;
+}
+.break-intervention {
+  box-sizing: border-box;
+  min-height: 100dvh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: max(24px, env(safe-area-inset-top))
+    max(24px, env(safe-area-inset-right))
+    calc(8dvh + max(24px, env(safe-area-inset-bottom)))
+    max(24px, env(safe-area-inset-left));
+}
+.break-intervention__group {
+  width: 100%;
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.break-intervention .intervention-mark {
+  margin-bottom: 28px;
+}
+.break-intervention__label {
+  margin-top: 10px;
+  color: var(--ut-color-text-secondary);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+#sessionGate .break-intervention__skip {
+  margin-top: 36px;
+  align-self: center;
+}
+.break-intervention[data-phase="completing"] .break-intervention__label {
+  margin-top: 0;
+  color: var(--ut-color-text-primary);
+  font-size: 28px;
+  font-weight: 650;
+}
+.break-intervention .sessionGateError {
+  margin-top: 16px;
+}
+.break-intervention [hidden] {
+  display: none;
+}
+@media (max-width: 600px) {
+  .break-intervention {
+    padding-bottom: calc(12dvh + max(24px, env(safe-area-inset-bottom)));
+  }
+}
+@media (max-height: 400px) {
+  .break-intervention {
+    padding-block: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .break-intervention button {
+    transition: none;
+  }
+}

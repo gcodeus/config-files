@@ -1,0 +1,98 @@
+/**
+ * UnTrap for YouTube
+ * Copyright © 2026 Yevhen Tretiakov. All rights reserved.
+ *
+ * This source code is proprietary and confidential.
+ * Unauthorized copying, modification, distribution, or use is strictly prohibited.
+ */
+
+#moreScreen { gap: 16px; }
+#moreScreen .ut-menu-list { padding: 0; margin: 0; }
+#moreScreen .ut-menu-list .ut-menu-list__item {
+  min-height: 52px;
+  padding: 12px 16px;
+  font-size: 15px;
+  font-weight: 500;
+}
+#moreScreen .ut-row__leading { min-width: 0; gap: 16px; }
+#moreScreen .ut-icon-tile { width: 20px; height: 20px; flex: 0 0 20px; }
+#moreScreen .ut-outline-icon svg { width: 20px; height: 20px; }
+#moreScreen .ut-row__trailing { max-width: 45%; gap: 10px; color: var(--ut-color-text-secondary); font-size: 13px; }
+#moreScreen .moreTwoLineCopy,
+#moreScreen .everywhereSettingsCopy { display: flex; min-width: 0; flex-direction: column; gap: 2px; }
+#moreScreen .moreTwoLineCopy > :first-child,
+#moreScreen .everywhereSettingsCopy > :first-child { font-weight: 600; }
+#moreScreen .moreTwoLineCopy > :last-child,
+#moreScreen .everywhere-settings-subtitle { font-size: 13px; font-weight: 400; color: var(--ut-color-text-secondary); }
+#moreScreen .ut-menu-list__item:has(.moreTwoLineCopy),
+#moreScreen #fromMoreToEcosystemScreen { min-height: 64px; }
+#moreScreen .ut-disclosure-content { display: none; }
+#moreScreen .ut-disclosure-content[data-state="visible"] { display: block; }
+#moreScreen .ut-disclosure-content a { text-decoration: none; }
+#moreScreen .moreTogglePreference { cursor: pointer; }
+#moreScreen .moreTogglePreference .ut-row__trailing { flex: 0 0 auto; max-width: none; }
+#moreScreen .actionSurfacePreference[data-initializing] .ut-switch__track,
+#moreScreen .actionSurfacePreference[data-initializing] .ut-switch__track:before { transition: none; }
+#moreScreen .supportDiagnosticStatus { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+#moreScreen .moreFooter { text-align: center; font-size: 11px; color: var(--ut-color-text-secondary); line-height: 1.5; }
+#moreScreen .moreFooter p { margin: 0; }
+#moreScreen .moreFooter p + p { margin-top: 6px; }
+#moreScreen .moreFooter a { color: inherit; text-underline-offset: 2px; }
+#moreScreen .disableExtensionFeature { display: contents; }
+[dir="rtl"] i.fa-chevron-right { transform: rotate(180deg); }
+
+#moreScreen .disableExtensionCustomDuration {
+  display: none;
+}
+
+#moreScreen .disableExtensionCustomDuration[data-state="visible"] {
+  display: flex;
+}
+
+#moreScreen .disableExtensionDurationInput {
+  padding-inline-end: 72px;
+}
+
+#moreScreen .disableExtensionDurationSuffix {
+  flex: 0 0 auto;
+  color: var(--ut-color-text-secondary);
+  font-size: var(--ut-font-size-md);
+  text-transform: lowercase;
+  pointer-events: none;
+}
+
+
+#moreScreen .disableExtensionDialog { width: min(100%, 480px); }
+#moreScreen .disableExtensionDialogHeader { padding: 24px 24px 12px; position: relative; }
+#moreScreen .disableExtensionDialogHeader .ut-surface__heading { gap: 10px; }
+#moreScreen .disableExtensionShieldIcon {
+  display: grid; place-items: center; border-radius: 50%;
+  background: var(--ut-form-control-hover-background); color: var(--ut-color-text-secondary);
+  flex-shrink: 0;
+}
+#moreScreen .disableExtensionDialogClose { position: absolute; inset-inline-end: 20px; top: 20px; }
+#moreScreen .disableExtensionDialogHeader .ut-surface__title { font-size: 24px; line-height: 1.2; padding-inline-end: 32px; }
+#moreScreen .disableExtensionDialogHeader .ut-surface__description { font-size: 14px; line-height: 1.5; }
+#moreScreen .disableExtensionDialogBody { padding: 12px 24px; gap: 24px; }
+#moreScreen .disableExtensionCustomDuration { margin-top: 12px; }
+#moreScreen .disableExtensionInfo:has(.disableExtensionInfoCard) { border-top: 1px solid var(--ut-color-divider-subtle); padding-top: 20px; }
+#moreScreen .disableExtensionInfo:has(.disableExtensionInfoCardSlot:empty) { display: none; }
+#moreScreen .disableExtensionInfoCard { display: grid; grid-template-columns: 40px minmax(0,1fr) fit-content(40%); gap: 4px 12px; align-items: center; }
+#moreScreen .disableExtensionShieldIcon { width: 40px; height: 40px; grid-column: 1; grid-row: 1 / 3; align-self: start; }
+#moreScreen .disableExtensionInfoCopy { display: contents; }
+#moreScreen .disableExtensionInfoTitle,
+#moreScreen .disableExtensionInfoText { margin: 0; line-height: 1.4; }
+#moreScreen .disableExtensionInfoTitle { font-size: 13px; font-weight: 600; grid-column: 2; grid-row: 1; }
+#moreScreen .disableExtensionInfoText { margin-top: 0; font-size: 12px; color: var(--ut-color-text-secondary); grid-column: 2 / -1; grid-row: 2; }
+#moreScreen .disableExtensionInfoNavigation { display: inline-flex; gap: 6px; padding: 0; min-height: 0; grid-column: 3; grid-row: 1; white-space: normal; overflow-wrap: anywhere; color: var(--ut-color-accent); }
+#moreScreen .disableExtensionInfoNavigation i { font-size: 12px; }
+#moreScreen .disableExtensionDialogFooter { padding: 20px 24px 24px; margin: 0; }
+@media (max-width: 380px) {
+  #moreScreen .disableExtensionDialogHeader { padding: 20px 16px 12px; }
+  #moreScreen .disableExtensionDialogBody { padding-inline: 16px; }
+  #moreScreen .disableExtensionDialogFooter { padding: 16px; }
+  #moreScreen .disableExtensionInfoCard { grid-template-columns: 36px minmax(0,1fr) fit-content(40%); column-gap: 10px; }
+}
+
+#moreScreen .disableExtensionDialogHeader,
+#moreScreen .disableExtensionDialogFooter { border: 0; }

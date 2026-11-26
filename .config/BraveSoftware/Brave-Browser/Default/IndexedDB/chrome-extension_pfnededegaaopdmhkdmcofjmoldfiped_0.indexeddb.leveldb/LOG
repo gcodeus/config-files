@@ -1,0 +1,9 @@
+2026/11/25-23:12:20.494 a7a Reusing MANIFEST /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/chrome-extension_pfnededegaaopdmhkdmcofjmoldfiped_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/25-23:12:20.494 a7a Recovering log #26
+2026/11/25-23:12:20.497 a7a Reusing old log /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/chrome-extension_pfnededegaaopdmhkdmcofjmoldfiped_0.indexeddb.leveldb/000026.log 
+2026/11/26-09:09:53.257 a7d Compacting 1@1 + 1@2 files
+2026/11/26-09:09:53.272 a7d Generated table #29@1: 64 keys, 9640 bytes
+2026/11/26-09:09:53.272 a7d Compacted 1@1 + 1@2 files => 9640 bytes
+2026/11/26-09:09:53.275 a7d compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/11/26-09:09:53.275 a7d Delete type=2 #27
+2026/11/26-09:09:53.275 a7d Delete type=2 #24

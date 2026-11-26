@@ -1,0 +1,6 @@
+2026/11/25-06:55:12.042 ab2 Reusing MANIFEST /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_music.yandex.ru_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/25-06:55:12.042 ab2 Recovering log #7
+2026/11/25-06:55:12.056 ab2 Reusing old log /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_music.yandex.ru_0.indexeddb.leveldb/000007.log 
+2026/11/25-08:50:32.141 ab5 Level-0 table #12: started
+2026/11/25-08:50:32.201 ab5 Level-0 table #12: 1154428 bytes OK
+2026/11/25-08:50:32.206 ab5 Delete type=0 #7

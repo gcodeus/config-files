@@ -1,0 +1,6 @@
+2026/11/26-06:11:15.819 a7d Creating DB /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.reddit.com_0.indexeddb.leveldb since it was missing.
+2026/11/26-06:11:15.829 a7d Reusing MANIFEST /home/kirill/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.reddit.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/26-06:11:51.554 a7d Level-0 table #5: started
+2026/11/26-06:11:51.557 a7d Level-0 table #5: 1693 bytes OK
+2026/11/26-06:11:51.560 a7d Delete type=0 #3
+2026/11/26-06:11:51.561 a7d Manual compaction at level-0 from (begin) .. (end); will stop at (end)

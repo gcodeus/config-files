@@ -1,0 +1,3071 @@
+{
+  "_legal": {
+    "copyright": "Copyright © 2026 Yevhen Tretiakov. All rights reserved.",
+    "notice": "This configuration contains proprietary information and is protected by copyright law. Unauthorized reproduction, redistribution, modification, or incorporation into third-party products is prohibited.",
+    "owner": "Yevhen Tretiakov",
+    "product": "UnTrap"
+  },
+  "catalogVersion": "1.0.27",
+  "effectSets": [
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_grayscale_channel_banner.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytd-app) ytd-browse[page-subtype=\"channels\"] #page-header-banner { filter: grayscale(1) !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_button_join.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytd-app) ytd-browse[page-subtype=\"channels\"] yt-page-header-view-model yt-flexible-actions-view-model button-view-model:has(button[aria-label^=\"Join\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_button_purchase.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"channels\"] yt-page-header-view-model #inner-header-container #buttons #purchase-button"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_button_subscribe.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytd-app) ytd-browse[page-subtype=\"channels\"] yt-page-header-view-model yt-flexible-actions-view-model button-view-model:has(button[aria-label^=\"Subscrib\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_buttons_play_all.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"channels\"] ytd-section-list-renderer #play-button"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_channel_banner.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"channels\"] #page-header-banner"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_channel_id.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytd-app) ytd-browse[page-subtype=\"channels\"] yt-page-header-view-model yt-content-metadata-view-model > .ytContentMetadataViewModelMetadataRow:nth-child(1)",
+        "html:has(ytd-app) ytd-browse[page-subtype=\"channels\"] yt-page-header-view-model yt-content-metadata-view-model > .ytContentMetadataViewModelDelimiter"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_channel_menu_button_search.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytd-app) ytd-browse[page-subtype=\"channels\"] #contentContainer tp-yt-app-toolbar ytd-expandable-tab-renderer:has(#interaction)"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_channel_menu_buttons_row.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"channels\"] #contentContainer tp-yt-app-toolbar tp-yt-paper-tabs"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_channel_name.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"channels\"] yt-page-header-view-model yt-dynamic-text-view-model"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_channel_name_badge.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"channels\"] yt-page-header-view-model yt-dynamic-text-view-model svg"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_channel_subscribers_counter.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytd-app) ytd-browse[page-subtype=\"channels\"] yt-page-header-view-model yt-content-metadata-view-model .ytContentMetadataViewModelMetadataRow:last-child .ytContentMetadataViewModelMetadataText:first-child",
+        "html:has(ytd-app) ytd-browse[page-subtype=\"channels\"] yt-page-header-view-model yt-content-metadata-view-model .ytContentMetadataViewModelMetadataRow:last-child .ytContentMetadataViewModelMetadataText:first-child + .ytContentMetadataViewModelDelimiter"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_channel_videos_counter.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytd-app) ytd-browse[page-subtype=\"channels\"] yt-page-header-view-model yt-content-metadata-view-model .ytContentMetadataViewModelMetadataRow:last-child .ytContentMetadataViewModelMetadataText:last-child",
+        "html:has(ytd-app) ytd-browse[page-subtype=\"channels\"] yt-page-header-view-model yt-content-metadata-view-model .ytContentMetadataViewModelMetadataRow:last-child .ytContentMetadataViewModelMetadataText:first-child + .ytContentMetadataViewModelDelimiter"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_home_tab_section_featured_channels.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"channels\"] ytd-item-section-renderer:has(ytd-grid-channel-renderer)",
+        "ytd-browse[page-subtype=\"channels\"] ytd-item-section-renderer:has(#channel-memberships-button)"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_home_tab_section_for_you.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"channels\"] ytd-item-section-renderer:has(ytd-thumbnail[size=\"large\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_home_tab_section_live.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"channels\"] ytd-item-section-renderer:has(#image-container > a[href*=\"live_view\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_home_tab_section_our_members.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"channels\"] ytd-recognition-shelf-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_home_tab_section_playlist.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytd-app) ytd-browse[page-subtype=\"channels\"] ytd-item-section-renderer:has(yt-lockup-view-model a[href*=\"/playlist?list=\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_home_tab_section_popular_videos.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"channels\"] ytd-item-section-renderer:has(#image-container > a[href*=\"/videos?view=0&sort=p\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_home_tab_section_releases.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"channels\"] ytd-shelf-renderer:has(a[href*=\"releases\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_home_tab_section_shorts.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"channels\"] ytd-reel-shelf-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_home_tab_section_videos.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"channels\"] ytd-item-section-renderer:has(#image-container > a[href*=\"/videos?view=0&sort=dd\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_links.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"channels\"] yt-page-header-view-model yt-attribution-view-model"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_hide_tagline.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"channels\"] yt-page-header-view-model yt-description-preview-view-model"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_page_grayscale_channel_avatar.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        " ytd-browse[page-subtype=\"channels\"] yt-decorated-avatar-view-model { filter: grayscale(1) !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_channel_page_hide_channel_avatar.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"channels\"] yt-decorated-avatar-view-model"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_embed_hide_button_action_dots.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#movie_player .ytp-chrome-top .ytp-overflow-button"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_embed_hide_button_more_from.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#movie_player .ytp-chrome-top .ytp-cards-button"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_embed_hide_button_share.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#player-controls .icon-share_arrow"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_embed_hide_end_screen_infos.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#player-controls thumbnail-endscreen-element"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_embed_hide_end_screen_suggestions.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "creator-endscreen"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_embed_hide_shadow_around_player_bar.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-watch-player-controls .player-controls-background-container"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_embed_hide_top_shadow.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#player-controls .ytmCuedOverlayGradient"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_embed_player_hide_button_youtube.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#player-controls .watch-on-youtube-button-wrapper:has(a.ytSpecButtonShapeNextText)"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_embed_player_hide_channel_avatar.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#player-controls .ytmVideoInfoChannelContainer",
+        "#player-controls expanding-endscreen-element"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_embed_player_hide_full_screen_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#player-controls .ytwPlayerBottomControlsFullscreenButtonWrapper"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_embed_player_hide_pause_recommenndations.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#movie_player .ytp-pause-overlay-container"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_embed_player_hide_play_pause_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#player-controls .player-control-play-pause-icon",
+        "#player-controls .endscreen-replay-button",
+        "#player-controls .ytmCuedOverlayPlayButton"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_embed_player_hide_settings_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#player-controls .player-settings-icon"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_embed_player_hide_subtitles_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#player-controls yt-closed-captions-toggle-button"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_embed_player_hide_video_time.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#player-controls player-time-display"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_embed_player_hide_video_title.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#player-controls embedded-player-video-details .ytmVideoInfoVideoTitleContainer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_embed_player_hide_video_watermark.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#movie_player .iv-branding .branding-img-container"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_embed_player_hide_volume_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#player-controls volume-controls"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_embed_player_hide_watch_on_youtube_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#player-controls .watch-on-youtube-button-wrapper:has(a.ytSpecButtonShapeNextTonal)"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_global_add_summarize_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytd-app) #summarizeButtonContainer { display: flex !important; justify-content: flex-end !important; margin: 0 8px !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_global_disable_video_autoplay.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "div#video-preview",
+        "div#video-preview ytd-video-preview",
+        "ytd-grid-video-renderer a#thumbnail div#mouseover-overlay",
+        "ytd-rich-item-renderer a#thumbnail div#mouseover-overlay",
+        "animated-thumbnail-overlay-view-model"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_global_hide_all_ads.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "yt-mealbar-promo-renderer",
+        "ytd-ad-slot-renderer",
+        "ytd-in-feed-ad-layout-renderer",
+        "ytd-promoted-sparkles-web-renderer",
+        "ytd-promoted-sparkles-text-search-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_global_hide_all_shorts.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-video-renderer:has(a.yt-simple-endpoint[href*=\"shorts\"])",
+        "ytd-search-header-renderer iron-selector yt-chip-cloud-chip-renderer:nth-child(2)",
+        "ytd-mini-guide-entry-renderer:has(a.yt-simple-endpoint[href*=\"shorts\"])",
+        "ytd-rich-section-renderer:has(a[href^=\"/shorts/\"])",
+        "ytd-rich-item-renderer:has(a[href^=\"/shorts/\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_global_hide_pop_ups.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-paper-dialog"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_global_show_native_video_player.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "div#movie_player\n  > div.html5-video-container\n  ~ div:not(.ytp-cued-thumbnail-overlay):not(.ytp-ad-module)",
+        ".html5-video-player div:not(:empty):not(.html5-video-container):not(.html5-video-player) { z-index: auto !important; }",
+        ".html5-video-player div:empty, .html5-video-container div:empty { transform: none !important; z-index: -1 !important; }",
+        ".html5-video-container div:not(:empty):not(.html5-video-container):not(.html5-video-player) { transform: none !important; z-index: -1 !important; }",
+        ".html5-video-player { cursor: auto !important; pointer-events: auto !important; z-index: 2000 !important; }",
+        ".html5-video-container { cursor: auto !important; pointer-events: auto !important; z-index: 2000 !important; }",
+        "video { cursor: auto !important; pointer-events: auto !important; z-index: 2000 !important; }",
+        "video::-webkit-media-controls { display: revert !important; -webkit-appearance: revert !important; }",
+        "video::-webkit-media-controls-panel { display: revert !important; -webkit-appearance: revert !important; }",
+        "video::-webkit-media-controls-panel-container { display: revert !important; -webkit-appearance: revert !important; }",
+        "video::-webkit-media-controls-start-playback-button { display: revert !important; -webkit-appearance: revert !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_disable_logo_link.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#masthead-container #logo[href=\"/\"] { pointer-events: none !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_hide_button_sign_in.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#masthead-container #end ytd-button-renderer:has(a[href*=\"ServiceLogin\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_hide_create_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#masthead-container #end #buttons ytd-button-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_hide_logo.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-topbar-logo-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_hide_logo_country_code.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-topbar-logo-renderer #country-code"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_hide_logo_wordmark.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-topbar-logo-renderer g:nth-child(2)"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_hide_notifications_bell.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#masthead-container #end #buttons ytd-notification-topbar-button-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_hide_notifications_counter.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#masthead-container #end #buttons ytd-notification-topbar-button-renderer .yt-spec-icon-badge-shape__badge"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_hide_search_bar.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#masthead-container #center"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_hide_sidebar_burger.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#masthead #guide-button"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_hide_top_header.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#masthead-container"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_hide_upload_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#masthead-container #end button[aria-label=\"Create\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_hide_voice_search_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#masthead-container #voice-search-button"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_header_logo_color.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        {
+          "id": "default",
+          "styles": [
+            ""
+          ]
+        },
+        {
+          "id": "monochrome",
+          "styles": [
+            "ytd-topbar-logo-renderer  path[fill=\"#FF0033\"] { fill: rgb(255, 255, 255) !important; }",
+            "ytd-topbar-logo-renderer path[fill=\"white\"] { fill: rgb(15, 15, 15) !important; }",
+            "html:not([dark]) ytd-topbar-logo-renderer path[fill=\"#FF0033\"] { fill: rgb(33, 33, 33) !important; }"
+          ]
+        },
+        {
+          "id": "grayscale",
+          "styles": [
+            "ytd-topbar-logo-renderer { filter: grayscale(1) !important; }"
+          ]
+        }
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_hide_video_card_author_name.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-app yt-content-metadata-view-model .ytContentMetadataViewModelMetadataRow:first-child",
+        "#dismissible .ytd-channel-name",
+        "ytd-playlist-video-renderer #channel-name",
+        "ytd-playlist-video-renderer #separator"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_hide_video_card_badges.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#dismissible ytd-badge-supported-renderer div.badge-shape.style-scope.ytd-badge-supported-renderer.style-scope.ytd-badge-supported-renderer",
+        "ytd-video-renderer ytd-badge-supported-renderer badge-shape"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_hide_video_card_chapters.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#dismissible #expandable-metadata"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_hide_video_card_description.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#dismissible .metadata-snippet-container",
+        "#dismissible .metadata-snippet-container-one-line",
+        "#dismissible #description-text"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_hide_video_card_fundraiser_badges.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".ytContentMetadataViewModelBadge .ytBadgeShapeCommerce"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_hide_video_card_grayscale_author_avatar.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-rich-item-renderer yt-lockup-metadata-view-model yt-decorated-avatar-view-model { filter: grayscale(1) !important; }",
+        "#dismissible #channel-thumbnail { filter: grayscale(1) !important; }",
+        "#dismissible #avatar  { filter: grayscale(1) !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_hide_video_card_hide_author_avatar.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-rich-item-renderer yt-lockup-metadata-view-model yt-decorated-avatar-view-model",
+        "#dismissible #channel-thumbnail"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_hide_video_card_live_badges.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "yt-thumbnail-overlay-badge-view-model:has(path[d=\"M4.222 4.223a11 11 0 000 15.555 1 1 0 101.414-1.414 9 9 0 010-12.727 1 1 0 10-1.414-1.414Zm13.79.353a1 1 0 000 1.414 8.5 8.5 0 010 12.022 1 1 0 001.413 1.414 10.501 10.501 0 000-14.85 1 1 0 00-1.413 0Zm-2.83 2.827a1 1 0 000 1.414 4.501 4.501 0 010 6.365 1.001 1.001 0 001.414 1.414 6.5 6.5 0 000-9.193 1 1 0 00-1.415 0Zm-7.78 0a6.5 6.5 0 000 9.194 1 1 0 001.415-1.415 4.5 4.5 0 010-6.364 1.001 1.001 0 00-1.415-1.415ZM12 10a2 2 0 100 4 2 2 0 000-4Z\"])",
+        ".yt-spec-avatar-shape__live-badge--badge-medium",
+        "#dismissible ytd-thumbnail-overlay-time-status-renderer[overlay-style=LIVE] #time-status.ytd-thumbnail-overlay-time-status-renderer",
+        "badge-shape.yt-badge-shape--thumbnail-live",
+        "yt-thumbnail-view-model .ytBadgeShapeThumbnailLive",
+        "ytd-rich-item-renderer:has(lockup-attachments-view-model toggle-button-view-model) yt-thumbnail-badge-view-model",
+        "badge-shape.ytBadgeShapeLive"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_hide_video_card_verified_badges.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".yt-core-attributed-string__image-element:has(path[d=\"M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm5.707 7.293a1 1 0 010 1.414L10 17.414l-3.707-3.707a1 1 0 111.414-1.414L10 14.586l6.293-6.293a1 1 0 011.414 0Z\"])",
+        ".yt-core-attributed-string__image-element:has(path[d=\"M9.03 2.242 8.272 3H7.2A4.2 4.2 0 003 7.2v1.072l-.758.758a4.2 4.2 0 000 5.94l.758.758V16.8A4.2 4.2 0 007.2 21h1.072l.758.758a4.2 4.2 0 005.94 0l.758-.758H16.8a4.2 4.2 0 004.2-4.2v-1.072l.758-.758a4.2 4.2 0 000-5.94L21 8.272V7.2A4.2 4.2 0 0016.8 3h-1.072l-.758-.758a4.2 4.2 0 00-5.94 0Zm7.73 6.638a.5.5 0 01.241.427v1.743a.256.256 0 01-.386.219L14.001 9.7v4.55a2.75 2.75 0 11-2-2.646V6.888a.5.5 0 01.759-.428l4 2.42Z\"])",
+        ".ytAttributedStringInlineBlockMod:has(path[d=\"M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm5.707 7.293a1 1 0 010 1.414L10 17.414l-3.707-3.707a1 1 0 111.414-1.414L10 14.586l6.293-6.293a1 1 0 011.414 0Z\"])",
+        "ytd-channel-name .ytBadgeSupportedRendererBadgeShapeStyleTypeVerifiedArtist"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_home_disable_infinity_scroll.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_home_hide_ads_first_slot.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:has(ytd-ad-slot-renderer)",
+        "ytd-statement-banner-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_home_hide_banners_ads_with_close.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"home\"] ytd-rich-item-renderer:has(ytd-feed-nudge-renderer)",
+        "ytd-browse[page-subtype=\"home\"] ytd-popup-container:has(ytd-single-option-survey-renderer)",
+        "ytd-browse[page-subtype=\"home\"] #masthead-ad",
+        "ytd-browse[page-subtype=\"home\"] ytd-statement-banner-renderer:has(a[href*=\"premium\"])",
+        "ytd-browse[page-subtype=\"home\"] ytd-banner-promo-renderer:has(a[href*=\"premium\"])",
+        "ytd-browse[page-subtype=\"home\"] ytd-rich-section-renderer:has(ytd-inline-survey-renderer)"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_home_hide_header_with_categories.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"home\"] ytd-two-column-browse-results-renderer[page-subtype=\"home\"] #header #chips-wrapper"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_home_hide_shorts_row.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer ytd-rich-section-renderer:has(a[href*=\"shorts\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_home_hide_suggestion_mixes.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:has(a[href*=\"list=\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_home_hide_suggestions.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"home\"]",
+        "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_home_hide_trending_etc.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer ytd-rich-section-renderer:has(path[d*=\"M17.293 5.293 12 10.586 6.707 5.293a1 1 0 10-1.414 1.414L10.586 12l-5.293 5.293a1 1 0 001.414 1.414L12 13.414l5.293 5.293a1 1 0 001.414-1.414L13.414 12l5.293-5.293a1 1 0 10-1.414-1.414Z\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_home_hide_watched_videos.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"home\"] ytd-rich-item-renderer:has(yt-thumbnail-overlay-progress-bar-view-model)"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_home_suggestions_columns_count.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        {
+          "id": "default",
+          "styles": {
+            "default": [
+              ""
+            ],
+            "preloadedRows": [
+              ""
+            ],
+            "row_1": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 1) { display: block !important; }"
+            ],
+            "row_2": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 2) { display: block !important; }"
+            ]
+          }
+        },
+        {
+          "id": "1",
+          "styles": {
+            "default": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 1 !important; }"
+            ],
+            "preloadedRows": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 1 !important; }"
+            ],
+            "row_1": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 1) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 1 !important; }"
+            ],
+            "row_2": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 2) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 1 !important; }"
+            ]
+          }
+        },
+        {
+          "id": "2",
+          "styles": {
+            "default": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 2 !important; }"
+            ],
+            "preloadedRows": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 2 !important; }"
+            ],
+            "row_1": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 2) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 2 !important; }"
+            ],
+            "row_2": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 4) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 2 !important; }"
+            ]
+          }
+        },
+        {
+          "id": "3",
+          "styles": {
+            "default": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 3 !important; }"
+            ],
+            "preloadedRows": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 3 !important; }"
+            ],
+            "row_1": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 3) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 3 !important; }"
+            ],
+            "row_2": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 6) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 3 !important; }"
+            ]
+          }
+        },
+        {
+          "id": "4",
+          "styles": {
+            "default": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 4 !important; }"
+            ],
+            "preloadedRows": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 4 !important; }"
+            ],
+            "row_1": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 4) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 4 !important; }"
+            ],
+            "row_2": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 8) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 4 !important; }"
+            ]
+          }
+        },
+        {
+          "id": "5",
+          "styles": {
+            "default": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 5 !important; }"
+            ],
+            "preloadedRows": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 5 !important; }"
+            ],
+            "row_1": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 5) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 5 !important; }"
+            ],
+            "row_2": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 10) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 5 !important; }"
+            ]
+          }
+        },
+        {
+          "id": "6",
+          "styles": {
+            "default": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 6 !important; }"
+            ],
+            "preloadedRows": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 6 !important; }"
+            ],
+            "row_1": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 6) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 6 !important; }"
+            ],
+            "row_2": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 12) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 6 !important; }"
+            ]
+          }
+        },
+        {
+          "id": "7",
+          "styles": {
+            "default": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 7 !important; }"
+            ],
+            "preloadedRows": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 7 !important; }"
+            ],
+            "row_1": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 7) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 7 !important; }"
+            ],
+            "row_2": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 14) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 7 !important; }"
+            ]
+          }
+        },
+        {
+          "id": "8",
+          "styles": {
+            "default": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 8 !important; }"
+            ],
+            "preloadedRows": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 8 !important; }"
+            ],
+            "row_1": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 8) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 8 !important; }"
+            ],
+            "row_2": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 16) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 8 !important; }"
+            ]
+          }
+        },
+        {
+          "id": "9",
+          "styles": {
+            "default": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 9 !important; }"
+            ],
+            "preloadedRows": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 9 !important; }"
+            ],
+            "row_1": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 9) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 9 !important; }"
+            ],
+            "row_2": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 18) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 9 !important; }"
+            ]
+          }
+        },
+        {
+          "id": "10",
+          "styles": {
+            "default": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 10 !important; }"
+            ],
+            "preloadedRows": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 10 !important; }"
+            ],
+            "row_1": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 10) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 10 !important; }"
+            ],
+            "row_2": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 20) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 10 !important; }"
+            ]
+          }
+        },
+        {
+          "id": "11",
+          "styles": {
+            "default": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 11 !important; }"
+            ],
+            "preloadedRows": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 11 !important; }"
+            ],
+            "row_1": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 11) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 11 !important; }"
+            ],
+            "row_2": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 22) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 11 !important; }"
+            ]
+          }
+        },
+        {
+          "id": "12",
+          "styles": {
+            "default": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 12 !important; }"
+            ],
+            "preloadedRows": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 12 !important; }"
+            ],
+            "row_1": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 12) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 12 !important; }"
+            ],
+            "row_2": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 24) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 12 !important; }"
+            ]
+          }
+        },
+        {
+          "id": "13",
+          "styles": {
+            "default": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 13 !important; }"
+            ],
+            "preloadedRows": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 13 !important; }"
+            ],
+            "row_1": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 13) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 13 !important; }"
+            ],
+            "row_2": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 26) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 13 !important; }"
+            ]
+          }
+        },
+        {
+          "id": "14",
+          "styles": {
+            "default": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 14 !important; }"
+            ],
+            "preloadedRows": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 14 !important; }"
+            ],
+            "row_1": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 14) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 14 !important; }"
+            ],
+            "row_2": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 28) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 14 !important; }"
+            ]
+          }
+        },
+        {
+          "id": "15",
+          "styles": {
+            "default": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 15 !important; }"
+            ],
+            "preloadedRows": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 15 !important; }"
+            ],
+            "row_1": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 15) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 15 !important; }"
+            ],
+            "row_2": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 30) { display: block !important; }",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer { --ytd-rich-grid-items-per-row: 15 !important; }"
+            ]
+          }
+        }
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_home_suggestions_rows_count.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        {
+          "id": "default",
+          "styles": {
+            "1": [
+              "ytd-rich-item-renderer[rendered-from-rich-grid][is-in-first-column] {margin-left:7px !important;}",
+              "ytd-rich-item-renderer[rendered-from-rich-grid] {margin:7px !important;margin-bottom:15px !important;}"
+            ],
+            "2": [
+              "ytd-rich-item-renderer[rendered-from-rich-grid][is-in-first-column] {margin-left:7px !important;}",
+              "ytd-rich-item-renderer[rendered-from-rich-grid] {margin:7px !important;margin-bottom:15px !important;}"
+            ],
+            "3": [
+              "ytd-rich-item-renderer[rendered-from-rich-grid][is-in-first-column] {margin-left:7px !important;}",
+              "ytd-rich-item-renderer[rendered-from-rich-grid] {margin:7px !important;margin-bottom:15px !important;}"
+            ],
+            "4": [
+              "ytd-rich-item-renderer[rendered-from-rich-grid][is-in-first-column] {margin-left:7px !important;}",
+              "ytd-rich-item-renderer[rendered-from-rich-grid] {margin:7px !important;margin-bottom:15px !important;}"
+            ],
+            "5": [
+              "ytd-rich-item-renderer[rendered-from-rich-grid][is-in-first-column] {margin-left:7px !important;}",
+              "ytd-rich-item-renderer[rendered-from-rich-grid] {margin:7px !important;margin-bottom:15px !important;}"
+            ],
+            "6": [
+              "ytd-rich-item-renderer[rendered-from-rich-grid][is-in-first-column] {margin-left:7px !important;}",
+              "ytd-rich-item-renderer[rendered-from-rich-grid] {margin:7px !important;margin-bottom:15px !important;}"
+            ],
+            "7": [
+              "ytd-rich-item-renderer[rendered-from-rich-grid][is-in-first-column] {margin-left:7px !important;}",
+              "ytd-rich-item-renderer[rendered-from-rich-grid] {margin:7px !important;margin-bottom:15px !important;}"
+            ],
+            "8": [
+              "ytd-rich-item-renderer[rendered-from-rich-grid][is-in-first-column] {margin-left:7px !important;}",
+              "ytd-rich-item-renderer[rendered-from-rich-grid] {margin:7px !important;margin-bottom:15px !important;}"
+            ],
+            "9": [
+              "ytd-rich-item-renderer[rendered-from-rich-grid][is-in-first-column] {margin-left:7px !important;}",
+              "ytd-rich-item-renderer[rendered-from-rich-grid] {margin:7px !important;margin-bottom:15px !important;}"
+            ],
+            "10": [
+              "ytd-rich-item-renderer[rendered-from-rich-grid][is-in-first-column] {margin-left:7px !important;}",
+              "ytd-rich-item-renderer[rendered-from-rich-grid] {margin:7px !important;margin-bottom:15px !important;}"
+            ],
+            "11": [
+              "ytd-rich-item-renderer[rendered-from-rich-grid][is-in-first-column] {margin-left:7px !important;}",
+              "ytd-rich-item-renderer[rendered-from-rich-grid] {margin:7px !important;margin-bottom:15px !important;}"
+            ],
+            "12": [
+              "ytd-rich-item-renderer[rendered-from-rich-grid][is-in-first-column] {margin-left:7px !important;}",
+              "ytd-rich-item-renderer[rendered-from-rich-grid] {margin:7px !important;margin-bottom:15px !important;}"
+            ],
+            "13": [
+              "ytd-rich-item-renderer[rendered-from-rich-grid][is-in-first-column] {margin-left:7px !important;}",
+              "ytd-rich-item-renderer[rendered-from-rich-grid] {margin:7px !important;margin-bottom:15px !important;}"
+            ],
+            "14": [
+              "ytd-rich-item-renderer[rendered-from-rich-grid][is-in-first-column] {margin-left:7px !important;}",
+              "ytd-rich-item-renderer[rendered-from-rich-grid] {margin:7px !important;margin-bottom:15px !important;}"
+            ],
+            "15": [
+              "ytd-rich-item-renderer[rendered-from-rich-grid][is-in-first-column] {margin-left:7px !important;}",
+              "ytd-rich-item-renderer[rendered-from-rich-grid] {margin:7px !important;margin-bottom:15px !important;}"
+            ],
+            "default": [
+              "ytd-rich-item-renderer[rendered-from-rich-grid][is-in-first-column] {margin-left:7px !important;}",
+              "ytd-rich-item-renderer[rendered-from-rich-grid] {margin:7px !important;margin-bottom:15px !important;}"
+            ],
+            "preloadedRows": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer"
+            ]
+          }
+        },
+        {
+          "id": "preloadedRows",
+          "styles": {
+            "1": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer"
+            ],
+            "2": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer"
+            ],
+            "3": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer"
+            ],
+            "4": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer"
+            ],
+            "5": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer"
+            ],
+            "6": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer"
+            ],
+            "7": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer"
+            ],
+            "8": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer"
+            ],
+            "9": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer"
+            ],
+            "10": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer"
+            ],
+            "11": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer"
+            ],
+            "12": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer"
+            ],
+            "13": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer"
+            ],
+            "14": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer"
+            ],
+            "15": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer"
+            ],
+            "default": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer"
+            ]
+          }
+        },
+        {
+          "id": "row_1",
+          "styles": {
+            "1": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 1) {display:block !important;}"
+            ],
+            "2": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 2) {display:block !important;}"
+            ],
+            "3": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 3) {display:block !important;}"
+            ],
+            "4": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 4) {display:block !important;}"
+            ],
+            "5": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 5) {display:block !important;}"
+            ],
+            "6": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 6) {display:block !important;}"
+            ],
+            "7": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 7) {display:block !important;}"
+            ],
+            "8": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 8) {display:block !important;}"
+            ],
+            "9": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 9) {display:block !important;}"
+            ],
+            "10": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 10) {display:block !important;}"
+            ],
+            "11": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 11) {display:block !important;}"
+            ],
+            "12": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 12) {display:block !important;}"
+            ],
+            "13": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 13) {display:block !important;}"
+            ],
+            "14": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 14) {display:block !important;}"
+            ],
+            "15": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 15) {display:block !important;}"
+            ],
+            "default": [
+              ""
+            ]
+          }
+        },
+        {
+          "id": "row_2",
+          "styles": {
+            "1": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 2) {display:block !important;}"
+            ],
+            "2": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 4) {display:block !important;}"
+            ],
+            "3": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 6) {display:block !important;}"
+            ],
+            "4": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 8) {display:block !important;}"
+            ],
+            "5": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 10) {display:block !important;}"
+            ],
+            "6": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 12) {display:block !important;}"
+            ],
+            "7": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 14) {display:block !important;}"
+            ],
+            "8": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 16) {display:block !important;}"
+            ],
+            "9": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 18) {display:block !important;}"
+            ],
+            "10": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 20) {display:block !important;}"
+            ],
+            "11": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 22) {display:block !important;}"
+            ],
+            "12": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 24) {display:block !important;}"
+            ],
+            "13": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 26) {display:block !important;}"
+            ],
+            "14": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 28) {display:block !important;}"
+            ],
+            "15": [
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer",
+              "ytd-browse[page-subtype=\"home\"] ytd-rich-grid-renderer > #contents > ytd-rich-item-renderer:nth-child(-n + 30) {display:block !important;}"
+            ],
+            "default": [
+              ""
+            ]
+          }
+        }
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_metrics_hide_comments_count.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".ytd-comments #count yt-formatted-string span:first-child",
+        "#comment-teaser #header #count",
+        "ytd-shorts ytd-engagement-panel-title-header-renderer #contextual-info"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_metrics_hide_time_since_video_published.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "yt-lockup-view-model yt-content-metadata-view-model .ytContentMetadataViewModelMetadataRow:not(:first-child) span:nth-child(3)",
+        "yt-lockup-view-model yt-content-metadata-view-model .ytContentMetadataViewModelMetadataRow:not(:first-child) span.ytContentMetadataViewModelDelimiter",
+        "#dismissible #metadata-line .inline-metadata-item:nth-child(4)",
+        "#dismissible #metadata-line span:nth-child(2)",
+        "ytd-playlist-video-renderer #video-info span:nth-child(3)",
+        "ytd-playlist-video-renderer #video-info span:nth-child(2)",
+        "#video-preview-container #metadata-line span:nth-child(4)",
+        "ytd-channel-video-player-renderer #metadata-line .inline-metadata-item:nth-child(4)"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_metrics_hide_views.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".ytd-page-manager:not(:has([page-subtype=\"history\"])) yt-lockup-view-model yt-content-metadata-view-model .ytContentMetadataViewModelMetadataRow[role=\"group\"]:not(:first-child) span:nth-child(1):not(:has(a))",
+        ".ytd-page-manager:not(:has([page-subtype=\"history\"])) yt-lockup-view-model yt-content-metadata-view-model .ytContentMetadataViewModelMetadataRow[role=\"group\"]:not(:first-child) span.ytContentMetadataViewModelDelimiter",
+        "#dismissible #metadata-line .inline-metadata-item:nth-child(3)",
+        "#dismissible #metadata-line span:nth-child(1)",
+        "ytd-playlist-video-renderer #video-info span:nth-child(1)",
+        "ytd-playlist-video-renderer #video-info span:nth-child(2)",
+        ".ytd-page-manager[page-subtype=\"history\"] yt-lockup-view-model yt-content-metadata-view-model .yt-content-metadata-view-model__metadata-row:first-child > span:last-child",
+        ".ytd-page-manager[page-subtype=\"history\"] yt-lockup-view-model yt-content-metadata-view-model .yt-content-metadata-view-model__metadata-row:first-child > span.yt-content-metadata-view-model__delimiter",
+        "ytd-channel-video-player-renderer #metadata-line .inline-metadata-item:nth-child(3)"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_redirect_home_to.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        {
+          "id": "home",
+          "styles": [
+            ""
+          ]
+        },
+        {
+          "id": "search",
+          "styles": [
+            "html:has(ytd-browse[page-subtype=\"home\"][role=\"main\"]) #guide { visibility: hidden !important; pointer-events: none !important; }",
+            "html:has(ytd-browse[page-subtype=\"home\"][role=\"main\"]) #page-manager { visibility: hidden !important; pointer-events: none !important; }",
+            "html:has(ytd-browse[page-subtype=\"home\"][role=\"main\"]) ytd-rich-section-renderer { visibility: hidden !important; pointer-events: none !important; }",
+            "html:has(ytd-browse[page-subtype=\"home\"][role=\"main\"]) ytd-rich-item-renderer { visibility: hidden !important; pointer-events: none !important; }",
+            "html:has(ytd-browse[page-subtype=\"home\"][role=\"main\"]) .yt-spec-avatar-shape__badge-text { visibility: hidden !important; pointer-events: none !important; }",
+            "html:has(ytd-browse[page-subtype=\"home\"][role=\"main\"]) > body { overflow: hidden !important; width: 100vw !important; height: 100vh !important; }",
+            "html:has(ytd-browse[page-subtype=\"home\"][role=\"main\"]) #masthead #end { position: relative !important; z-index: 999999 !important; }",
+            "html:has(ytd-browse[page-subtype=\"home\"][role=\"main\"]) #masthead #start { position: relative !important; z-index: 999999 !important; }",
+            "html:has(ytd-browse[page-subtype=\"home\"][role=\"main\"]) yt-searchbox { margin-left: 0px !important; max-width: 768px !important; }",
+            "html:has(ytd-browse[page-subtype=\"home\"][role=\"main\"]) #center:has(yt-searchbox) { position: fixed !important; z-index: 99999 !important; top: 0 !important; left: 0 !important; display: flex !important; visibility: visible !important; box-sizing: border-box !important; width: 100% !important; height: 100vh !important; margin: 0 !important; padding: 16px !important; pointer-events: all !important; justify-content: center !important; align-items: center !important; }",
+            "html:has(ytd-browse[page-subtype=\"home\"][role=\"main\"]) yt-searchbox > form { width: 100% !important; max-width: 768px !important; }"
+          ]
+        }
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_bar_hide_previous_searches.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-app .ytSuggestionComponentSuggestion:has(> div path[d=\"M8.76 1.487a11 11 0 11-7.54 12.706 1 1 0 011.96-.4 9 9 0 0014.254 5.38A9 9 0 0016.79 4.38 9 9 0 004.518 7H7a1 1 0 010 2H1V3a1 1 0 012 0v2.678a11 11 0 015.76-4.192ZM12 6a1 1 0 00-1 1v5.58l.504.288 3.5 2a1 1 0 10.992-1.736L13 11.42V7a1 1 0 00-1-1Z\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_bar_hide_suggestions.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-app .ytSuggestionComponentSuggestion:has(> div path[d=\"M11 2a9 9 0 105.641 16.01.966.966 0 00.152.197l3.5 3.5a1 1 0 101.414-1.414l-3.5-3.5a1 1 0 00-.197-.153A8.96 8.96 0 0020 11a9 9 0 00-9-9Zm0 2a7 7 0 110 14 7 7 0 010-14Z\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_hide_ads_promoted_videos.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#container.ytd-search ytd-search-pyv-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_hide_ads_promoted_websites.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#container.ytd-search ytd-promoted-sparkles-web-renderer",
+        "#container.ytd-search ytd-promoted-sparkles-text-search-renderer",
+        "#container.ytd-search ytd-ad-slot-renderer:not(:has(ytd-carousel-ad-renderer))"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_hide_ads_suggested_products.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#container.ytd-search ytd-carousel-ad-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_hide_results_channels.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#container.ytd-search ytd-channel-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_hide_results_for_you.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#container.ytd-search ytd-shelf-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_hide_results_mixes.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#container.ytd-search yt-lockup-view-model div[class*=\"content-id-RD\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_hide_results_people_also_search.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#container.ytd-search ytd-horizontal-card-list-renderer:not(.ytd-expandable-metadata-renderer)"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_hide_results_playlists.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#container.ytd-search yt-lockup-view-model div[class*=\"content-id-PL\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_hide_results_shorts.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#container.ytd-search grid-shelf-view-model",
+        "#container.ytd-search ytd-video-renderer:has(a.yt-simple-endpoint[href*=\"shorts\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_hide_watched_videos.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#container.ytd-search ytd-video-renderer:has(#progress)"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_page_disable_infinite_scrolling.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#container.ytd-search ytd-continuation-item-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_page_hide_about_these_results.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#container.ytd-search #about-these-results"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_page_hide_filters.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#container.ytd-search #filter-button { visibility: hidden !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_page_hide_right_sidebar.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#container.ytd-search ytd-secondary-search-container-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_search_page_hide_search_categories.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#container.ytd-search #scroll-container:has(#chips)"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_disable_exclude_scrolling.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-shorts #shorts-container { overflow-y: hidden !important; }",
+        "ytd-shorts #navigation-button-up",
+        "ytd-shorts #navigation-button-down"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_channel_exclude_avatar.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-shorts yt-reel-channel-bar-view-model yt-decorated-avatar-view-model"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_channel_user_exclude_name.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-shorts yt-reel-channel-bar-view-model .ytReelChannelBarViewModelChannelName a"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_comments_exclude_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytd-app) ytd-shorts reel-action-bar-view-model button-view-model:has(button[aria-label*=' comments'])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_comments_exclude_count.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytd-app) ytd-shorts reel-action-bar-view-model button-view-model:has(button[aria-label*=' comments']) .ytSpecButtonShapeWithLabelLabel"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_dislike_exclude_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytd-app) ytd-shorts reel-action-bar-view-model dislike-button-view-model"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_dislike_share_exclude_labels.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytd-app) ytd-shorts reel-action-bar-view-model dislike-button-view-model .ytSpecButtonShapeWithLabelLabel",
+        "html:has(ytd-app) ytd-shorts reel-action-bar-view-model button-view-model:has(button[aria-label^='Share']) .ytSpecButtonShapeWithLabelLabel"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_exclude_description.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-shorts .ytShortsVideoTitleViewModelHost"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_like_exclude_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytd-app) ytd-shorts reel-action-bar-view-model like-button-view-model"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_likes_exclude_count.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytd-app) ytd-shorts like-button-view-model .ytSpecButtonShapeWithLabelLabel"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_more_exclude_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytd-app) ytd-shorts :is(ytd-shorts-player-controls, ytd-shorts-player-controls-cow) #menu-button button[aria-label='More actions']"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_mute_exclude_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-shorts volume-controls"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_play_exclude_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytd-app) ytd-shorts :is(ytd-shorts-player-controls, ytd-shorts-player-controls-cow) #play-pause-button-shape"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_share_exclude_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytd-app) ytd-shorts reel-action-bar-view-model button-view-model:has(button[aria-label^='Share'])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_sound_exclude_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytd-app) ytd-shorts reel-action-bar-view-model pivot-button-view-model"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_shorts_page_hide_subscribe_exclude_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-shorts .ytReelChannelBarViewModelReelSubscribeButton"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_explore_hide_explore_title.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:not(:has(ytd-guide-collapsible-section-entry-renderer)):has(a[href*=\"/channel/\"]) #guide-section-title"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_explore_hide_gaming_buttton.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:not(:has(ytd-guide-collapsible-section-entry-renderer)):has(a[href*=\"/channel/\"]) a[href*=\"gaming\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_explore_hide_learning_buttton.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:not(:has(ytd-guide-collapsible-section-entry-renderer)):has(a[href*=\"/channel/\"]) a[href*=\"/channel/UCtFRv9O2AHqOZjjynzrv-xg\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_explore_hide_live_buttton.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:not(:has(ytd-guide-collapsible-section-entry-renderer)):has(a[href*=\"/channel/\"]) a[href*=\"/channel/UC4R8DWoMoI7CAwX8_LjQHig\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_explore_hide_movies_buttton.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:not(:has(ytd-guide-collapsible-section-entry-renderer)):has(a[href*=\"/channel/\"]) a[href*=\"feed/storefront\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_explore_hide_music_buttton.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:not(:has(ytd-guide-collapsible-section-entry-renderer)):has(a[href*=\"/channel/\"]) a[href*=\"/channel/UC-9-kyTW8ZkZNDHQJ6FgpwQ\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_explore_hide_news_buttton.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:not(:has(ytd-guide-collapsible-section-entry-renderer)):has(a[href*=\"/channel/\"]) a[href*=\"/channel/UCYfdidRxbB8Qhf0Nx7ioOYw\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_explore_hide_podcasts_buttton.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer a[href*=\"podcasts\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_explore_hide_sports_buttton.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:not(:has(ytd-guide-collapsible-section-entry-renderer)):has(a[href*=\"/channel/\"]) a[href*=\"/channel/UCEgdi0XIXXZ-qJOFPf4JSKw\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_explore_hide_trending_buttton.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide [role=\"navigation\"] ytd-guide-section-renderer:not(:has(ytd-guide-collapsible-section-entry-renderer)) a[href*=\"feed/trending\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_grayscale_subscriptions_icons.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:has(a[href*=\"feed/guide_builder\"]) yt-img-shadow { filter: grayscale(1) !important; }",
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:has(a[href*=\"/@\"]) yt-img-shadow { filter: grayscale(1) !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_helper_buttons_hide_feedback_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:has(a[href*=\"/reporthistory\"]) #items ytd-guide-entry-renderer:nth-child(4)"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_helper_buttons_hide_help_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:has(a[href*=\"/reporthistory\"]) #items ytd-guide-entry-renderer:nth-child(3)"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_helper_buttons_hide_report_history_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:has(a[href*=\"/reporthistory\"]) a[href*=\"reporthistory\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_helper_buttons_hide_settings_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:has(a[href*=\"/reporthistory\"]) a[href*=\"account\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_all_subscriptions_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] ytd-guide-collapsible-section-entry-renderer:has(a[href=\"/feed/subscriptions\"]) #header-entry"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_button_browse_channels.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] ytd-guide-entry-renderer:has(a#endpoint[href=\"/feed/guide_builder\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_button_downloads.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] a[href=\"/feed/downloads\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_button_history.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] a[href=\"/feed/history\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_button_home.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] a[href=\"/\"]:not(#logo)",
+        "ytd-mini-guide-renderer[role=\"navigation\"] a[href=\"/\"]:not(#logo)"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_button_icons.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #items yt-icon",
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #items yt-img-shadow"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_button_liked_videos.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] a[href=\"/playlist?list=LL\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_button_playlists.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] a[href=\"/feed/playlists\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_button_shorts.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-mini-guide-entry-renderer:has(a[href=\"/shorts/\"])",
+        "ytd-guide-entry-renderer:has(svg path[d=\"m13.467 1.19-8 4.7a5 5 0 00-.255 8.46 5 5 0 005.32 8.462l8-4.7a5 5 0 00.258-8.462 5 5 0 001.641-6.464l-.12-.217a5 5 0 00-6.844-1.78m5.12 2.79a2.999 2.999 0 01-1.067 4.107l-1.327.78a1 1 0 00.096 1.775l.943.423a3 3 0 01.288 5.323l-8 4.7a3 3 0 01-3.039-5.173l1.327-.78a1 1 0 00-.097-1.775l-.942-.423a3 3 0 01-.288-5.323l8-4.7a3 3 0 014.106 1.066ZM15 12l-5-3v6l5-3Z\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_button_subscriptions.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] a[href=\"/feed/subscriptions\"]",
+        "ytd-mini-guide-renderer[role=\"navigation\"] a[href=\"/feed/subscriptions\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_button_watch_later.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] a[href=\"/playlist?list=WL\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_button_you.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] a[href=\"/feed/you\"]",
+        "ytd-mini-guide-renderer[role=\"navigation\"] a[href=\"/feed/you\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_button_your_channel.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] a:has(path[d*=\"20h14v1H3V6h1v14zM6\"]), tp-yt-app-drawer#guide[role=\"navigation\"] a[href^=\"/create_channel\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_button_your_clips.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] a[href=\"/feed/clips\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_button_your_movies.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] a[href*=\"/feed/storefront\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_button_your_videos.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] a[title=\"Your videos\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_button_youtube_music.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] a[href*=\"music.youtube\"]",
+        "ytd-mini-guide-renderer[role=\"navigation\"] a[href*=\"music.youtube\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_entire_sidebar.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide",
+        "ytd-mini-guide-renderer[role=\"navigation\"]",
+        "yt-icon-button#guide-button",
+        "ytd-app[guide-persistent-and-visible] ytd-page-manager.ytd-app { margin-left: 0 !important; left: 0 !important; }",
+        "ytd-app[mini-guide-visible] ytd-page-manager.ytd-app { margin-left: 0 !important; left: 0 !important; }",
+        "ytd-playlist-sidebar-renderer { margin-left: 0 !important; left: 0 !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_home_section.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-mini-guide-renderer[role=\"navigation\"] a[href=\"/\"]:not(#logo)",
+        "tp-yt-app-drawer#guide[role=\"navigation\"] ytd-guide-entry-renderer[is-primary]:not(:has(a[href*=\"/feed/you\"]))"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_library_button_show_more.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] ytd-guide-collapsible-section-entry-renderer:has(a[href*=\"feed/you\"]) #header-entry .arrow-icon"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_section_explore.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:not(:has(ytd-guide-collapsible-section-entry-renderer)):has(a[href*=\"/channel/\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_section_footer.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #footer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_section_helper_buttons.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:has(a[href*=\"/reporthistory\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_section_library.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections #items ytd-guide-collapsible-section-entry-renderer:has(a[href*=\"feed/you\"])",
+        "ytd-mini-guide-renderer[role=\"navigation\"] a[href=\"/feed/you\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_section_more_from_youtube.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:has(a[href*=\"youtubekids\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_section_sign_in.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-signin-promo-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_section_subscriptions.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-mini-guide-renderer ytd-mini-guide-entry-renderer:has(a[href=\"/feed/subscriptions\"])",
+        "tp-yt-app-drawer ytd-guide-section-renderer:has(a[href=\"/feed/subscriptions\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_subscriptionns_live_icon.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections span.yt-icon-shape:has(path[d=\"M18.364 4.224a1 1 0 011.414 0 11 11 0 010 15.557 1 1 0 01-1.414-1.414 9 9 0 000-12.729 1 1 0 010-1.414ZM4.222 4.222a1 1 0 011.414 1.415 9 9 0 000 12.728 1 1 0 11-1.414 1.414 11.002 11.002 0 010-15.557Zm3.181 3.181a1.002 1.002 0 011.415 1.415 4.503 4.503 0 00-.975 4.904c.226.545.558 1.042.975 1.46a1.001 1.001 0 01-1.415 1.414 6.502 6.502 0 010-9.193Zm7.779 0c.39-.39 1.024-.39 1.415 0a6.5 6.5 0 010 9.193 1.001 1.001 0 01-1.415-1.415 4.5 4.5 0 000-6.363 1.001 1.001 0 010-1.415ZM12 10a2 2 0 110 4 2 2 0 010-4Z\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_subscriptionns_notifications_dots.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections #newness-dot"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_subscriptions_button_show_more.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:has(a[href=\"/feed/subscriptions\"]) #collapser-item",
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:has(a[href*=\"/@\"]) #collapser-item",
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:has(a[href=\"/feed/subscriptions\"]) #expander-item",
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:has(a[href*=\"/@\"]) #expander-item"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_hide_subscriptions_icons.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:has(a[href=\"/feed/subscriptions\"]) yt-img-shadow",
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:has(a[href*=\"/@\"]) yt-img-shadow"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_more_section_hide_kids_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:has(a[href*=\"youtubekids\"]) a[href*=\"youtubekids\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_more_section_hide_music_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:has(a[href*=\"youtubekids\"]) a[href*=\"music\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_more_section_hide_premium_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:has(a[href*=\"youtubekids\"]) a[href*=\"premium\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_more_section_hide_studio_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:has(a[href*=\"youtubekids\"]) a[href*=\"studio\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_more_section_hide_title.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:has(a[href*=\"youtubekids\"]) #guide-section-title"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_sidebar_subscriptions_hide_title.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer a[href=\"/feed/subscriptions\"]",
+        "tp-yt-app-drawer#guide[role=\"navigation\"] #sections ytd-guide-section-renderer:has(a[href*=\"/@\"]) #guide-section-title"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_subscriptions_hide_live_videos.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"subscriptions\"] ytd-rich-item-renderer:has(path[d=\"M4.222 4.223a11 11 0 000 15.555 1 1 0 101.414-1.414 9 9 0 010-12.727 1 1 0 10-1.414-1.414Zm13.79.353a1 1 0 000 1.414 8.5 8.5 0 010 12.022 1 1 0 001.413 1.414 10.501 10.501 0 000-14.85 1 1 0 00-1.413 0Zm-2.83 2.827a1 1 0 000 1.414 4.501 4.501 0 010 6.365 1.001 1.001 0 001.414 1.414 6.5 6.5 0 000-9.193 1 1 0 00-1.415 0Zm-7.78 0a6.5 6.5 0 000 9.194 1 1 0 001.415-1.415 4.5 4.5 0 010-6.364 1.001 1.001 0 00-1.415-1.415ZM12 10a2 2 0 100 4 2 2 0 000-4Z\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_subscriptions_hide_shorts.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"subscriptions\"] ytd-rich-section-renderer:has(div ytd-rich-shelf-renderer[is-shorts])",
+        "ytd-browse[page-subtype=\"subscriptions\"] ytd-rich-section-renderer:has(a.yt-simple-endpoint[href*=\"shorts\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_subscriptions_hide_upcoming_videos.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"subscriptions\"] ytd-rich-item-renderer:has(.ytd-thumbnail-overlay-time-status-renderer):has(ytd-toggle-button-renderer)",
+        "ytd-browse[page-subtype=\"subscriptions\"] ytd-item-section-renderer:not(:first-child):has(.ytd-thumbnail-overlay-time-status-renderer):has(ytd-toggle-button-renderer):has(ytd-expanded-shelf-contents-renderer)",
+        "ytd-browse[page-subtype=\"subscriptions\"] ytd-item-section-renderer:has(.ytd-thumbnail-overlay-time-status-renderer):has(ytd-toggle-button-renderer):has(ytd-expanded-shelf-contents-renderer) ytd-expanded-shelf-contents-renderer",
+        "ytd-browse[page-subtype=\"subscriptions\"] ytd-item-section-renderer:has(.ytd-thumbnail-overlay-time-status-renderer):has(ytd-toggle-button-renderer):has(ytd-expanded-shelf-contents-renderer) #title-container h2",
+        "ytd-browse[page-subtype=\"subscriptions\"] ytd-rich-item-renderer:has(lockup-attachments-view-model)"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_subscriptions_hide_watched_videos.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse[page-subtype=\"subscriptions\"] ytd-rich-item-renderer:has(yt-thumbnail-overlay-progress-bar-view-model)"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_card_disable_play_on_hover.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#video-preview",
+        "animated-thumbnail-overlay-view-model"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_card_display_full_title.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "yt-lockup-metadata-view-model h3 a.yt-lockup-metadata-view-model__title {  max-height: unset !important; -webkit-line-clamp: unset !important; }",
+        "yt-lockup-metadata-view-model h3 a.ytLockupMetadataViewModelTitle {  max-height: unset !important; -webkit-line-clamp: unset !important; }",
+        "ytd-video-renderer h3.title-and-badge a#video-title { max-height: unset !important; -webkit-line-clamp: unset !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_card_hide_includes_paid_promotion.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytm-paid-content-overlay-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_card_hide_menu_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".ytLockupMetadataViewModelMenuButton",
+        "ytd-video-renderer ytd-menu-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_card_hide_thumbnail.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-ad-slot-renderer #media-container",
+        "ytd-ad-slot-renderer #thumbnail-container",
+        "ytd-ad-slot-renderer #text-image-container",
+        "#video-preview",
+        "animated-thumbnail-overlay-view-model",
+        "ytd-hero-playlist-thumbnail-renderer",
+        "yt-collections-stack",
+        "ytd-playlist-thumbnail #playlist-thumbnails",
+        "ytd-playlist-thumbnail { height: inherit !important; }",
+        "ytd-thumbnail-overlay-resume-playback-renderer",
+        "#mouseover-overlay.ytd-thumbnail",
+        "#hover-overlays:is(.ytd-thumbnail, .ytd-playlist-thumbnail)",
+        "ytd-thumbnail yt-image",
+        "ytd-thumbnail { max-width: inherit !important; min-width: inherit !important;  height: inherit !important;  width: inherit !important; }",
+        "#thumbnail-container.ytd-playlist-panel-video-renderer { height: inherit !important;  width: inherit !important; }",
+        "ytd-thumbnail-overlay-bottom-panel-renderer { justify-content: start !important; height: inherit !important; margin-bottom: 0px !important; background: none !important; }",
+        "#thumbnail { position: static !important; }",
+        "ytd-thumbnail-overlay-bottom-panel-renderer { position: static !important; }",
+        "ytd-thumbnail-overlay-time-status-renderer { position: static !important; }",
+        "ytd-thumbnail-overlay-bottom-panel-renderer yt-icon { margin-left: 0px !important; }",
+        "#overlays.ytd-thumbnail { display: block !important; }",
+        "#dismissible:has(a[href*=\"watch\"]) { display: block !important; }",
+        "yt-collection-thumbnail-view-model",
+        "#thumbnail-container.ytd-playlist-panel-video-renderer > ytd-thumbnail.ytd-playlist-panel-video-renderer {  position: static !important; transform: inherit !important; }",
+        "#thumbnail-container.ytd-playlist-panel-video-renderer { overflow: inherit !important; }",
+        "ytd-playlist-panel-video-renderer #index-container",
+        "#container.ytd-playlist-panel-video-renderer { display: flex !important; flex-direction: column !important; }",
+        "#thumbnail-container.ytd-playlist-panel-video-renderer { margin-left: 0px !important; }",
+        "#meta.ytd-playlist-panel-video-renderer { padding: 0px !important; }",
+        "ytd-playlist-panel-video-renderer { padding: 16px !important; }",
+        "#overlays.ytd-thumbnail ytd-thumbnail-overlay-time-status-renderer { margin: 0px !important; }",
+        ".thumbnail-overlay-badge-shape.ytd-thumbnail-overlay-time-status-renderer { margin: 0px !important; }",
+        "ytd-playlist-thumbnail { padding: 0px !important;  background: none !important; }",
+        ".thumbnail-overlay-badge-shape.ytd-thumbnail-overlay-time-status-renderer badge-shape { padding: 0px !important;  background: none !important; }",
+        "#container.ytd-playlist-video-renderer { display: flex !important; flex-direction: column !important; }",
+        "yt-thumbnail-view-model"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_card_hide_title.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#dismissible #video-title-link",
+        "#dismissible #video-title",
+        "#dismissible #title-wrapper",
+        "yt-lockup-metadata-view-model h3"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_card_hide_video_duration.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".ytThumbnailBottomOverlayViewModelBadge",
+        ".ytd-thumbnail-overlay-time-status-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_card_mirror_thumbnail.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "yt-thumbnail-view-model { transform: scale(-1, 1) !important; }",
+        "ytd-thumbnail img { transform: scale(-1, 1) !important; }",
+        "#thumbnail-container img { transform: scale(-1, 1) !important; }",
+        "ytd-playlist-thumbnail img { transform: scale(-1, 1) !important; }",
+        "ytd-hero-playlist-thumbnail-renderer img { transform: scale(-1, 1) !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_card_remove_corner_radius.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#home-page-skeleton .rich-thumbnail { border-radius: 0px !important; }",
+        "#thumbnail { border-radius: 0px !important; }",
+        "ytd-thumbnail a#thumbnail { border-radius: 0px !important; }",
+        ".rich-thumbnail.ytd-ghost-grid-renderer { border-radius: 0px !important; }",
+        "#media-container.ytd-display-ad-renderer { border-radius: 0px !important; }",
+        "yt-thumbnail-view-model { border-radius: 0px !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_card_title_case.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        {
+          "id": "default",
+          "styles": [
+            "yt-lockup-metadata-view-model h3 a.ytLockupMetadataViewModelTitle { text-transform: none !important; }",
+            "#above-the-fold h1 { text-transform: none !important; }"
+          ]
+        },
+        {
+          "id": "lowerCase",
+          "styles": [
+            "yt-lockup-metadata-view-model h3 a.ytLockupMetadataViewModelTitle { text-transform: lowercase !important; }",
+            "#above-the-fold h1 { text-transform: lowercase !important; }"
+          ]
+        },
+        {
+          "id": "upperCase",
+          "styles": [
+            "yt-lockup-metadata-view-model h3 a.ytLockupMetadataViewModelTitle { text-transform: uppercase !important; }",
+            "#above-the-fold h1 { text-transform: uppercase !important; }"
+          ]
+        },
+        {
+          "id": "capitalize",
+          "styles": [
+            "yt-lockup-metadata-view-model h3 a.ytLockupMetadataViewModelTitle { text-transform: capitalize !important; }",
+            "#above-the-fold h1 { text-transform: capitalize !important; }"
+          ]
+        }
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_Grayscale_creator_avatar.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-video-owner-renderer img { filter: grayscale(1) !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_auto_shows_chapters_in_sidebar.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-engagement-panel-section-list-renderer[visibility=\"ENGAGEMENT_PANEL_VISIBILITY_HIDDEN\"][target-id=\"engagement-panel-macro-markers-description-chapters\"] { display: flex !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_center_content.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-flexy #secondary",
+        "#cinematics div:has(> canvas) { transform: scale(1.3, 1.7) !important; }",
+        "ytd-watch-flexy[is-two-columns_]:not([fullscreen]):not([theater]) { --ytd-watch-flexy-max-player-width: calc(var(--ytd-watch-flexy-chat-max-height) * var(--ytd-watch-flexy-width-ratio) / var(--ytd-watch-flexy-height-ratio)) !important; }",
+        "ytd-watch-flexy[is-two-columns_]:not([fullscreen]):not([theater]) .html5-video-container video { left: calc(50% - var(--ytd-watch-flexy-max-player-width) / 2) !important; }",
+        "ytd-watch-flexy[is-two-columns_]:not([fullscreen]):not([theater]) .ytp-chrome-bottom { width: calc(100% - 12px) !important; }",
+        "ytd-watch-flexy[is-two-columns_]:not([fullscreen]):not([theater]) .ytp-chapter-hover-container:only-child { width: calc(100% - 12px) !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_description_hide_about_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-metadata ytd-video-description-infocards-section-renderer ytd-button-renderer:has(a[href*=\"about\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_description_hide_channel_info.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-metadata ytd-video-description-infocards-section-renderer #header"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_description_hide_transcript_block.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-metadata #description ytd-video-description-transcript-section-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_description_hide_videos_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-metadata ytd-video-description-infocards-section-renderer ytd-button-renderer:has(a[href*=\"videos\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_disable_like_animation.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "segmented-like-dislike-button-view-model\n  like-button-view-model\n  button[aria-pressed=\"true\"]\n  yt-icon {\n  content: url(\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAApAAAAKQCAYAAAAotUpQAAAAAXNSR0IArs4c6QAAIABJREFUeF7t3QvYv2s5J/zvvA7vOGhMc5gkm3g1JNLOpkhbbSSVCpkYSqJMadKURo0KoSSb9iRthIpEG21pQ2iDopcS2smujCYphZnjbj2rVau11vO7n995X/d139fnOY519HrXdZ/3eX3Oa7q+/f7/53n+TXwRIECAAAECBAgQmCHwb2astZQAAQIECBAgQIBABEiHgAABAgQIECBAYJaAADmLy2ICBAgQIECAAAEB0hkgQIAAAQIECBCYJSBAzuKymAABAgQIECBAQIB0BggQIECAAAECBGYJCJCzuCwmQIAAAQIECBAQIJ0BAgQIECBAgACBWQIC5CwuiwkQIECAAAECBARIZ4AAAQIECBAgQGCWgAA5i8tiAgQIECBAgAABAdIZIECAAAECBAgQmCUgQM7ispgAAQIECBAgQECAdAYIECBAgAABAgRmCQiQs7gsJkCAAAECBAgQECCdAQIECBAgQIAAgVkCAuQsLosJECBAgAABAgQESGeAAAECBAgQIEBgloAAOYvLYgIECBAgQIAAAQHSGSBAgAABAgQIEJglIEDO4rKYAAECBAgQIEBAgHQGCBAgQIAAAQIEZgkIkLO4LCZAgAABAgQIEBAgnQECBAgQIECAAIFZAgLkLC6LCRAgQIAAAQIEBEhngAABAgQIECBAYJaAADmLy2ICBAgQIECAAAEB0hkgQIAAAQIECBCYJSBAzuKymAABAgQIECBAQIB0BggQIECAAAECBGYJCJCzuCwmQIAAAQIECBAQIJ0BAgQIECBAgACBWQIC5CwuiwkQIECAAAECBARIZ4AAAQIECBAgQGCWgAA5i8tiAgQIECBAgAABAdIZIECAAAECBAgQmCUgQM7ispgAAQIECBAgQECAdAYIECBAgAABAgRmCQiQs7gsJkCAAAECBAgQECCdAQIECBAgQIAAgVkCAuQsLosJECBAgAABAgQESGeAAAECBAgQIEBgloAAOYvLYgIECBAgQIAAAQHSGSBAgAABAgQIEJglIEDO4rKYAAECBAgQIEBAgHQGCBAgQIAAAQIEZgkIkLO4LCZAgAABAgQIEBAgnQECBAgQIECAAIFZAgLkLC6LCRAgQIAAAQIEBEhngAABAgQIECBAYJaAADmLy2ICBAgQIECAAAEB0hkgQIAAAQIECBCYJSBAzuKymAABAgQIECBAQIB0BggQIECAAAECBGYJCJCzuCwmQIAAAQIECBAQIJ0BAgQIECBAgACBWQIC5CwuiwkQIECAAAECBARIZ4AAAQIECBAgQGCWgAA5i8tiAgQIECBAgAABAdIZIECAAAECBAgQmCUgQM7ispgAAQIECBAgQECAdAYIECBAgAABAgRmCQiQs7gsJkCAAAECBAgQECCdAQIECBAgQIAAgVkCAuQsLosJECBAgAABAgQESGeAAAECBAgQIEBgloAAOYvLYgIECBAgQIAAAQHSGSBAgAABAgQIEJglIEDO4rKYAAECBAgQIEBAgHQGCBAgQIAAAQIEZgkIkLO4LCZAgAABAgQIEBAgnQECBAgQIECAAIFZAgLkLC6LCRAgQIAAAQIEBEhngAABAgQIECBAYJaAADmLy2ICBAgQIECAAAEB0hkgQIAAAQIECBCYJSBAzuKymAABAgQIECBAQIB0BggQIECAAAECBGYJCJCzuCwmQIAAAQIECBAQIJ0BAgQIECBAgACBWQIC5CwuiwkQIECAAAECBARIZ4AAAQIECBAgQGCWgAA5i8tiAgQIECBAgAABAdIZIECAAAECBAgQmCUgQM7ispgAAQIECBAgQECAdAYIECBAgAABAgRmCQiQs7gsJkCAAAECBAgQECCdAQIECBAgQIAAgVkCAuQsLosJECBAgAABAgQESGeAAAECBAgQIEBgloAAOYvLYgIECBAgQIAAAQHSGSBAgAABAgQIEJglIEDO4rKYAAECBAgQIEBAgHQGCBAgQIAAAQIEZgkIkLO4LCZAgAABAgQIEBAgnQECBAgQIECAAIFZAgLkLC6LCRAgQIAAAQIEBEhngAABAgQIECBAYJaAADmLy2ICBAgQIECAAAEB0hkgQIAAAQIECBCYJSBAzuKymAABAgQIECBAQIB0BggQIECAAAECBGYJCJCzuCwmQIAAAQIECBAQIJ0BAgQIECBAgACBWQIC5CwuiwkQIECAAAECBARIZ4AAAQIECBAgQGCWgAA5i8tiAgQIECBAgAABAdIZIECAAAECBAgQmCUgQM7ispgAAQK7E/ioJJ+W5FOSfHySS5785/T/Pf0z3RN/k+RvP+if6f9+S5I/S/IPuxOxIQIEThUQIE8lsoAAAQK7EPiYJF+a5ItOAuMUGqd/PuHI3f11kj89+WcKlE9P8soja3qcAIHOBQTIzgekPQIECBwhcO0k0z/XOvnPI0rNevStSZ6R5CUn/7xx1tMWEyDQvYAA2f2INEiAAIFZAldPctMkN0ty2VlPLrf48UmekOT5y71CZQIEWgoIkC21vYsAAQLLCExBcQqMU3CcAmSvX7+aZAqTP99rg/oiQOAwAQHyMCerCBAg0KPAFBa/6eSfHvu7sJ5ekeQRSR6zpab1SoDAeQICpNNAgACB7Qlc/yQ0fu32Wv+Qjqe/I/lwn0hufIraH1JAgBxy7DZNgMBGBa6b5C4nf1S90S1cYNvPPgmS03dw+yJAYAMCAuQGhqRFAgSGF/j3Se6V5O47l3jAyT7/Zef7tD0CmxcQIDc/QhsgQGDnArdK8l1JrrDzfZ67vReehMiXDrJf2ySwSQEBcpNj0zQBAgMIXCrJ/ZPcdoC9nn+L7zkJkQ8ecO+2TGATAgLkJsakSQIEBhP48iTTH+defrB9n3+7P5HkWwc3sH0CXQoIkF2ORVMECAwsMP1dx+8beP/n3/r0w8en7zr3RYBARwICZEfD0AoBAkMLfHqSBya55dAKF7z56XdsX4YLAQL9CAiQ/cxCJwQIjCswhcdf9kfWpx4Ad9apRBYQaCPg/zG2cfYWAgQIXJjAJZM8L8nnIjpV4PVJPuPUVRYQILC4gAC5OLEXECBA4EIF/l2S1yT5FEYHC0y/T3v6JiNfBAisKCBArojv1QQIDC3wEUn+PsnFhlY42+afkuRrzvaopwgQqBAQICsU1SBAgMB8gfcm+cj5j3niROCRSe5IgwCBdQQEyHXcvZUAgbEF3ppk+kHhvo4TmALkFCR9ESDQWECAbAzudQQIDC/wat8wU3YG/iHJDZP4tYdlpAoROExAgDzMySoCBAhUCLwgyXUrCqnxAYEpPE4hcgqTvggQaCQgQDaC9hoCBIYXeJJv/FjsDHz/ye/OXuwFChMg8KECAqQTQYAAgeUFHpbk25Z/zbBveFeSqyX5w2EFbJxAYwEBsjG41xEgMJzA/ZJ893C7br/hRye5ffvXeiOBMQUEyDHnbtcECLQRuFOSh7R5lbckuV6S6e+Z+iJAYGEBAXJhYOUJEBhW4GuT/Nywu19n47+S5GbrvNpbCYwlIECONW+7JUCgjcD0Sdj0+619tRf4vCS/2/613khgLAEBcqx52y0BAssLXCnJ7y3/Gm+4EAHfke1oEGggIEA2QPYKAgSGEfjkJG8eZrd9bvS1ST4nyb/02Z6uCOxDQIDcxxztggCB9QX+bZL3rN+GDpLcKsmTSRAgsJyAALmcrcoECIwl8O4kHzXWlrvd7ROSfEO33WmMwA4EBMgdDNEWCBBYXeCvklxy9S40cK7AXyf5BBwECCwnIEAuZ6syAQJjCEy//WT6O3e++hL48iS/2ldLuiGwHwEBcj+ztBMCBNoLvDDJtdq/1hsPEJh+gPu3H7DOEgIEziAgQJ4BzSMECBBI8pQkX0WiW4HXJ/mMbrvTGIGNCwiQGx+g9gkQWEXgEUnusMqbvXSOwH9M8vY5D1hLgMBhAgLkYU5WESBA4FyB701ybxybEPjiJL+1iU41SWBjAgLkxgamXQIEVhW4S5IfXbUDL58jcNskj53zgLUECBwmIEAe5mQVAQIEbp3kiRg2JfADSb5rUx1rlsBGBATIjQxKmwQIrCpwgyTPWbUDLz+LwC/6RqezsHmGwOkCAuTpRlYQIDC2wFWSvHJsgs3ufvoxS9fZbPcaJ9CxgADZ8XC0RoDA6gKXTvLG1bvQwFkFBMizynmOwCkCAqQjQoAAgQsW+Ogk74KzaQEBctPj03zPAgJkz9PRGwECawq8I8nHrtmAdx8tIEAeTagAgQsWECCdDAIECHy4wFuSfBKYzQsIkJsfoQ30KiBA9joZfREgsJbA/5/kcmu93HtLBZ6b5IalFRUjQOD9AgKkg0CAAIHzBF6c5BpAdiMw/RDx6YeJ+yJAoFhAgCwGVY4Agc0KPDXJzTfbvcYvSMAPEncuCCwkIEAuBKssAQKbEnhUkm/ZVMeaPUTgzkkeeshCawgQmCcgQM7zspoAgf0J3N+vu9vfUE929FVJpt9G44sAgWIBAbIYVDkCBDYlcNckD95Ux5qdI/B5SX53zgPWEiBwmIAAeZiTVQQI7E/gvyR5/P62ZUcnAtMPgb8YDQIElhEQIJdxVZUAgb4FbpTkWX23qLsjBX49yXWPrOFxAgQuRECAdDQIEBhN4POTvHy0TQ+43wckueeA+7ZlAk0EBMgmzF5CgEAnAp+W5M876UUbywrcIskvLfsK1QmMKyBAjjt7OycwmsD09+H+LslHjrbxQff7yUn+YtC92zaBxQUEyMWJvYAAgU4E3pbk4zrpRRvLCjw/yfWXfYXqBMYWECDHnr/dExhFYPpj6+mPr32NITD93cfp70D6IkBgIQEBciFYZQkQ6EbgVUmu0E03GmkhMH2j1CtbvMg7CIwqIECOOnn7JjCGwEuSfMkYW7XLE4EpOE4B0hcBAgsKCJAL4ipNgMCqAk9LcrNVO/DyNQT8+J411L1zOAEBcriR2zCBIQQeneR2Q+zUJs8vcIMkz8NCgMCyAgLksr6qEyDQXuAHk3xn+9d6YwcC0zdLXSbJ/+mgFy0Q2LWAALnr8docgeEE7pbkQcPt2obPFfjJJN+CgwCB5QUEyOWNvYEAgTYC35jksW1e5S2dCtwqyZM77U1bBHYlIEDuapw2Q2BYgRsnecawu7fxSeDvT/74evptQ74IEFhYQIBcGFh5AgQWF7hqkt9e/C1e0LvALyT56t6b1B+BvQgIkHuZpH0QGFPg05P86Zhbt+vzCdwhyaOoECDQRkCAbOPsLQQI1At8bJK/TPLR9aVV3KDAf/I/JjY4NS1vVkCA3OzoNE5geIEpPH7C8AoAJoEXJLkeCgIE2gkIkO2svYkAgTqB1yX5jLpyKm1c4H8kmX7+py8CBBoJCJCNoL2GAIEygVck+byyagrtQeALkkznwhcBAo0EBMhG0F5DgECJwK8luU5JJUX2IvB7Sa6yl83YB4GtCAiQW5mUPgkQeFqSm2EgcD6BH0pyDyoECLQVECDbensbAQJnE3hMktue7VFP7Vzghkmeu/M92h6B7gQEyO5GoiECBM4n8MAkd6dC4AIE3nDy22f+lQ4BAm0FBMi23t5GgMA8gemPJh8w7xGrBxJ4dJLbD7RfWyXQjYAA2c0oNEKAwPkEpj+ynv7o2heBCxP42iRPwkOAQHsBAbK9uTcSIHC6wE2S/Mrpy6wYWODvk0y/febtAxvYOoHVBATI1ei9mACBCxH4oiQvpUPgFIFfTPJVlAgQWEdAgFzH3VsJELhggem3y7w2if9uckJOE7hjkkeetsi/J0BgGQH/Jb2Mq6oECMwXuHiS6btq//38Rz0xoMD0PzZeP+C+bZlAFwICZBdj0AQBAknelORTSBA4QODXk1z3gHWWECCwkIAAuRCssgQIzBJ4TZLPnvWExSML3CvJ948MYO8E1hYQINeegPcTIPBbSa6GgcAMgasmedmM9ZYSIFAsIEAWgypHgMAsgeckucGsJyweXeD3k1x5dAT7J7C2gAC59gS8n8C4Ak/xY1jGHf4RO3+QX215hJ5HCRQJCJBFkMoQIDBL4KeSfNOsJywmcI7AlyWZPrn2RYDAigIC5Ir4Xk1gUIHpE6S7Dbp32z5OYPoxT9Nvn/mX48p4mgCBYwUEyGMFPU+AwByBeyb5gTkPWEvggwSmT66/mQgBAusLCJDrz0AHBEYRmC7+nxxls/a5iMB/TvLzi1RWlACBWQIC5CwuiwkQOKPAzZI87YzPeozAJPCOkz++fhsOAgTWFxAg15+BDgjsXeDqSX5j75u0v8UFnprklou/xQsIEDhIQIA8iMkiAgTOKHDZJK9O8v+e8XmPEThX4L8meTgOAgT6EBAg+5iDLgjsUeDjkvxxkv+4x83ZU3OB6X+MvK75W72QAIELFBAgHQwCBJYS+NMkn75UcXWHEvj1JNcdasc2S6BzAQGy8wFpj8BGBaZfN3fFjfau7f4E7p3k/v21pSMC4woIkOPO3s4JLCXw4iTXWKq4ukMKXC3J7wy5c5sm0KmAANnpYLRFYKMCz0hy4432ru0+BaZPs6/cZ2u6IjCugAA57uztnEC1wM8mmX7Qsy8ClQI/nOS/VxZUiwCB4wUEyOMNVSBAIHlkkm8FQWABgRslefYCdZUkQOAIAQHyCDyPEiDwfoEHJrk7CwILCLwhyWck+ecFaitJgMARAgLkEXgeJUAg3+W7Y52CBQUek+R2C9ZXmgCBMwoIkGeE8xgBAvmWJI/iQGBBga9LMv3dWl8ECHQmIEB2NhDtENiIwC2S/OJGetXmNgXekeQzk/zNNtvXNYF9CwiQ+56v3RFYQuCaSV60RGE1CXyQwC8lmf6Hii8CBDoUECA7HIqWCHQscLkkL0/yMR33qLV9CNwpycP2sRW7ILA/AQFyfzO1IwJLCVwiyauSXGqpF6hL4IMEPivJa4kQINCngADZ51x0RaA3gem/K/4oyWV7a0w/uxR4YZLr7HJnNkVgJwIC5E4GaRsEFhaY/tj68xd+h/IEzhX4n0m+DwcBAv0KCJD9zkZnBHoReEGS6/bSjD6GEPiiJL89xE5tksBGBQTIjQ5O2wQaCUzfCfuVjd7lNQQmgd9PcmUUBAj0LSBA9j0f3RFYU+BxSb5hzQa8e0iBBye525A7t2kCGxIQIDc0LK0SaCjwkCTTj1HxRaC1wJcn+dXWL/U+AgTmCQiQ87ysJjCCwP2T9/+Oa18EWgu88eS3z7y39Yu9jwCBeQIC5DwvqwnsXeCeSX5g75u0v24FfjrJN3XbncYIEPiAgADpMBAgcK7AHZI8AgeBFQW+PskTV3y/VxMgcKCAAHkglGUEdi7wVUmesvM92l7fAu84+UH1f913m7ojQGASECCdAwIErp1k+lmP/w8KAisKPC3JzVd8v1cTIDBDQICcgWUpgR0KXD7JS5JcfId7s6VtCdw5yUO31bJuCYwrIECOO3s7J3DJJC9LcmkUBDoQuFySP+6gDy0QIHCAgAB5AJIlBHYo8BEnv/Fj+gTSF4G1BV6Y5DprN+H9BAgcLiBAHm5lJYE9Cbw0yfT7hn0R6EHgu5N8bw+N6IEAgcMEBMjDnKwisCeBZye54Z42ZC+bF/jiJL+1+V3YAIGBBATIgYZtqwSSPDnJV5Mg0JHAq5JcqaN+tEKAwAECAuQBSJYQ2InAo5Pcbid7sY39CPxIku/Yz3bshMAYAgLkGHO2SwIPTnJXDAQ6FPiKJM/ssC8tESBwEQICpONBYP8C901yn/1v0w43KPDGk98+808b7F3LBIYWECCHHr/NDyBwtyQPGmCftrhNgccmue02W9c1gbEFBMix52/3+xa4fZKf2PcW7W7jAv8lyc9sfA/aJzCkgAA55NhtegCBr0nypAH2aYvbFfjfJ398/Vfb3YLOCYwrIECOO3s736/AdZM8K8m/3e8W7WwHAk9LcvMd7MMWCAwpIEAOOXab3rHAFZI8P8kldrxHW9uHwLcnecg+tmIXBMYTECDHm7kd71fgE5O8OMll9rtFO9uRwGcn+aMd7cdWCAwlIEAONW6b3bHARyb5nSRX3vEebW0/Ai9Kcu39bMdOCIwnIECON3M73qfAdCFfc59bs6sdCkw/l/R7drgvWyIwjIAAOcyobXTHAk9PMv02D18EtiLwJUl+cyvN6pMAgQ8XECCdCgLbFnhikltvewu6H0zgVUmuNNiebZfA7gQEyN2N1IYGEnhEkjsMtF9b3YfAjyT5jn1sxS4IjCsgQI47ezvftsADktxj21vQ/aACN0nyjEH3btsEdiMgQO5mlDYykMC9knzfQPu11f0IvOnkt8+8Zz9bshMCYwoIkGPO3a63KzD98OUf2277Oh9c4LFJbju4ge0T2IWAALmLMdrEIAK3SfLTg+zVNvcp8A1JnrDPrdkVgbEEBMix5m232xW4RZJf3G77OieQ/53ks5L8JQsCBLYvIEBuf4Z2sH+B6yX5pSQX2/9W7XDHAk9LcvMd78/WCAwlIEAONW6b3aDA9PPynplk+j3XvghsWeAuSX58yxvQOwEC5wkIkE4DgX4FPjnJ807+2K/fLnVG4DCByyd5zWFLrSJAoHcBAbL3CelvVIGPSjL9fusvHBXAvnclMJ3la+9qRzZDYHABAXLwA2D73QpMnzxOf/fRF4E9CNwnyffsYSP2QIDAOQICpJNAoD+Bp/pmg/6GoqOjBK6R5DeOquBhAgS6EhAguxqHZghk+kHL38iBwI4EXp3kijvaj60QIOATSGeAQFcC03eo3rmrjjRD4HiBH01y1+PLqECAQE8CPoHsaRp6GVlg+t3W0++49kVgbwI3TfL0vW3KfgiMLiBAjn4C7L8HgXskeUAPjeiBQLHAm05+DNW7i+sqR4DAygIC5MoD8PrhBe6Y5OHDKwDYq8D0d3pvu9fN2ReBkQUEyJGnb+9rC3xdkp9ZuwnvJ7CgwPQNYY9fsL7SBAisJCBArgTvtcML3OTk91t/xPASAPYq8M4kl0vyF3vdoH0RGFlAgBx5+va+lsC1TsLjf1irAe8l0EDgl5N8ZYP3eAUBAisICJAroHvl0AJXPgmPnzq0gs2PIHCXJNOPpvJFgMAOBQTIHQ7VlroVuHSSZyT53G471BiBOoHpnP9hXTmVCBDoSUCA7GkaetmzwEcneW6Sq+95k/ZG4ETgRUmuTYMAgf0KCJD7na2d9SXwrCQ36qsl3RBYTOC+Se63WHWFCRBYXUCAXH0EGhhA4ElJvmaAfdoigXMFrpnkJTgIENivgAC539naWR8CP5nkm/toRRcEmgi8OskVm7zJSwgQWE1AgFyN3osHEPjhJN8xwD5tkcAHC/xokrsiIUBg3wIC5L7na3frCdwnyfT3wHwRGE3gpkmePtqm7ZfAaAIC5GgTt98WAtOnLw9u8SLvINCZwJtOfvvMP3bWl3YIECgWECCLQZUbXmD6+47T33v0RWBEgccluc2IG7dnAqMJCJCjTdx+lxSYvtN6+o5rXwRGFfjGJI8fdfP2TWAkAQFypGnb65ICX3byKwo/asmXqE2gY4F3JvnsJG/puEetESBQJCBAFkEqM7TAF5+Ex48fWsHmRxf45SRfOTqC/RMYRUCAHGXS9rmUwOVPwuN/WuoF6hLYiMBdkvz4RnrVJgECRwoIkEcCenxogUufhMerDK1g8wTOEbhCkj+AQYDAGAIC5Bhztst6gYud/Ky7a9eXVpHA5gRenORam+tawwQInFlAgDwznQcHF5j+vtf0A5N9ESBwzg/Nvx8IAgTGERAgx5m1ndYJ/EySr6srpxKBzQtcM8lLNr8LGyBA4GABAfJgKgsJvF/g4UnuyIIAgQ8IvDrJFXkQIDCWgAA51rzt9jiBH0zynceV8DSB3Qn8WJL/trtd2RABAhcpIEA6IAQOE/iuJPc/bKlVBIYSuFmSXxlqxzZLgEAESIeAwOkCd0rykNOXWUFgOIE3n/z2mX8Ybuc2TGBwAQFy8ANg+6cKTL/b97GnrrKAwJgCj0tymzG3btcExhYQIMeev91ftMDNkzwVEgECFyow/Q+sx/MhQGA8AQFyvJnb8WECX3oSHj/2sOVWERhO4J1JPifJ9MfYvggQGExAgBxs4LZ7kMAXnPyKwk86aLVFBMYUmL5xZvoGGl8ECAwoIEAOOHRbvkiBy56Ex8txIkDgIgWmH90z/QgfXwQIDCggQA44dFu+UIFLnYTHqzIiQOBUgSsk+YNTV1lAgMAuBQTIXY7Vps4gcLGTv/N4/TM86xECowm8OMm1Rtu0/RIgcJ6AAOk0EDhH4BeS3BIGAQIHCdw3yf0OWmkRAQK7FBAgdzlWm5op8NN+lt1MMctHF5g+fZw+hfRFgMCgAgLkoIO37Q8ITN8E8O08CBA4WGD6e4/T33/0RYDAwAICZN3wr11XauhKL2y4++9Ncu+G7/MqAnsQmP5H19P2sBF7eL/A+5K8J8m7z/fP9P/vnxgRuDABAbLubPyfulJDV2p5Jn89ieA/9HGzeQIELkJgCpWvO98/f3Lyf7+d3NgCLS/rvUsLkDUTbnkmBciamalCgMB4Aq9P8pwkz0vy0iR/Ox7B2DtueVnvXVqArJlwyzMpQNbMTBUCBAj8WpLfPPlnCpa+di7Q8rLeOWUEyJoJtzyTAmTNzFQhQIDABwu8Jsn0qy6nf34bzT4FWl7W+xQ8b1cCZM2EW55JAbJmZqoQIEDgwgRekuTpJ2HytZj2I9Dyst6P2gXvRICsmXDLMylA1sxMFQIECBwi8PAkj0jyh4cstqZvgZaXdd8Sx3cnQB5vOFVoeSYFyJqZqUKAAIFDBabv7J5C5BQm//TQh6zrT6DlZd3f7ms7EiBrPFueSQGyZmaqECBAYK7A331QkHzr3IetX1+g5WW9/m6X7UCArPFteSYFyJqZqUKAAIGzCrzh5PeqP/asBTy3jkDLy3qdHbZ7qwBZY93yTAqQNTNThQABAscKTAHyfkmmQOlrAwItL+sNcBzVogB5FN8HHm5GC35SAAAgAElEQVR5JgXImpmpQoAAgQoBn0ZWKDaq0fKybrSl1V4jQNbQtzyTAmTNzFQhQIBApcD0aeQ9k/x1ZVG1agVaXta1nfdXTYCsmUnLMylA1sxMFQIECFQLvDrJ3ZM8t7qwejUCLS/rmo77rSJA1sym5ZkUIGtmpgoBAgSWEphC5IOWKq7u2QVaXtZn73IbTwqQNXNqeSYFyJqZqUKAAIElBZ5w8mmkP9JeUnlm7ZaX9czWNrdcgKwZWcszKUDWzEwVAgQILC0w/ZH27ZO8bOkXqX+YQMvL+rCOtrtKgKyZXcszKUDWzEwVAgQItBD4yyS3TvLCFi/zjosWaHlZ730WAmTNhFueSQGyZmaqECBAoJXA+5LcQIhsxX3h72l5Wa+/22U7ECBrfFueSQGyZmaqECBAoLXAdYTI1uQf+r6Wl/W6O13+7QJkjXHLMylA1sxMFQIECKwhcFV/J3IN9nPe2fKyXm+Xbd4sQNY4tzyTAmTNzFQhQIDAWgIfneTda7185Pe2vKz37ixA1ky45ZkUIGtmpgoBAgTWEnhxkmut9fKR39vyst67swBZM+GWZ1KArJmZKgQIEFhT4P5J7r1mAyO+u+VlvXdfAbJmwi3PpABZMzNVCBAgsLbAHZM8cu0mRnp/y8t6764CZM2EW55JAbJmZqoQIECgB4FrJPmNHhoZoYeWl/XePQXImgm3PJMCZM3MVCFAgEAPAs9KcuMeGhmhh5aX9d49BciaCbc8kwJkzcxUIUCAQC8Cd0rysF6a2XMfLS/rPTtOexMgaybc8kwKkDUzU4UAAQK9CLwlyfRH2W/opaG99tHyst6r4bn7EiBrJtzyTAqQNTNThQABAj0J/ESSb+2poT320vKy3qPfB+9JgKyZcMszKUDWzEwVAgQI9CZw0yRP762pPfXT8rLek9sF7UWArJlwyzMpQNbMTBUCBAj0JvDsJDfqrak99dPyst6TmwC53DRbnkkBcrk5qkyAAIG1Bb42yZPWbmKv7295We/V8Nx9+QSyZsItz6QAWTMzVQgQINCjwIuSXLvHxvbQU8vLeg9eF7UHAbJmwi3PpABZMzNVCBAg0KvAbZM8ttfmttxXy8t6y06H9C5AHqJ0+pqWZ1KAPH0eVhAgQGDLAi9P8oVb3kCvvbe8rHs1qOpLgKyRbHkmBciamalCgACBngVukuQZPTe4xd5aXtZb9JnTswA5R+vC17Y8kwJkzcxUIUCAQM8Cj0xyx54b3GJvLS/rLfrM6VmAnKMlQNZoqUKAAAECpwlMv53mM5O8+7SF/v3hAgLk4VanrRQgTxM67N+3PJM+gTxsJlYRIEBg6wJfk+QpW99ET/23vKx72vcSvQiQNaotz6QAWTMzVQgQINC7wOOTfGPvTW6pv5aX9ZZcztKrAHkWtQ9/puWZFCBrZqYKAQIEehd4e5LLJHlH741upb+Wl/VWTM7apwB5VrkPfa7lmRQga2amCgECBLYgcOMkz9pCo1voseVlvQWPY3oUII/RO+/ZlmdSgKyZmSoECBDYgsD9k9x7C41uoceWl/UWPI7pUYA8Rk+ArNFThQABAgQuTOCFSa6Dp0ZAgKxxnKoIkDWWLc+kTyBrZqYKAQIEtiDwviQfk2T6T19HCrS8rI9stfvHBciaEbU8kwJkzcxUIUCAwFYEvjTJr22l2Z77bHlZ9+xQ0ZsAWaGYtDyTAmTNzFQhQIDAVgTul+S+W2m25z5bXtY9O1T0JkBWKAqQNYqqECBAgMAFCTw8yX9Fc7yAAHm84bkVBMgay5Zn0ieQNTNThQABAlsRmH4bzfRbaXwdKdDysj6y1e4fFyBrRtTyTAqQNTNThQABAlsR8J3YRZNqeVkXtdxtGQGyZjQtz6QAWTMzVQgQILAVgdckufxWmu25z5aXdc8OFb0JkBWK/g5kjaIqBAgQIHBBAn+b5OPRHC8gQB5veG4FAbLGsuWZ9AlkzcxUIUCAwJYEWt4zW3KZ1SvEWVwXuViArLFseSYFyJqZqUKAAIGtCPzjyQ8T30q/3fbZ8rLuFqGoMQGyBrLlmRQga2amCgECBLYi8LYkl9hKsz332fKy7tmhojcBskLR34GsUVSFAAECBC5I4I1JPg3N8QIC5PGG51YQIGssW55Jn0DWzEwVAgQIbEXgj5J89laa7bnPlpd1zw4VvQmQFYo+gaxRVIUAAQIELkjglUk+H83xAgLk8YY+gawznCq1PJM+gaydnWoECBDoXeAlSa7Ze5Nb6K/lZb0Fj2N69AnkMXrnPdvyTAqQNTNThQABAlsReFKSr91Ksz332fKy7tmhojcBskLRJ5A1iqoQIECAwAUJ/FCSe6A5XkCAPN7w3AoCZI1lyzPpE8iamalCgACBrQjcKcnDttJsz322vKx7dqjoTYCsUPQJZI2iKgQIECBwQQI3SfIMNMcLCJDHG/oEss5wqtTyTPoEsnZ2qhEgQKB3gSsmeXXvTW6hv5aX9RY8junRJ5DH6J33bMszKUDWzEwVAgQIbEXg4knesZVme+6z5WXds0NFbwJkhaJPIGsUVSFAgACB8wu8OcmlsdQICJA1jlMVAbLGsuWZ9AlkzcxUIUCAwBYEnpzkVltodAs9tryst+BxTI8C5DF65z3b8kwKkDUzU4UAAQJbELhrkh/dQqNb6LHlZb0Fj2N6FCCP0RMga/RUIUCAAIELE7hakt/BUyMgQNY4TlUEyBrLlmfSJ5A1M1OFAAECvQv8a5KP6L3JLfXX8rLekstZehUgz6L24c+0PJMCZM3MVCFAgEDvAr+Z5Et6b3JL/bW8rLfkcpZeBcizqAmQNWqqECBAgMBFCTwoyd0R1QkIkHWWAmSNZcsz6RPImpmpQoAAgd4Fbpnkqb03uaX+Wl7WW3I5S68C5FnUfAJZo6YKAQIECFyUwCcm+UtEdQICZJ2lAFlj2fJM+gSyZmaqECBAoGeBNyT5/3pucIu9tbyst+gzp2cBco7Wha9teSYFyJqZqUKAAIGeBX4uya17bnCLvbW8rLfoM6dnAXKOlgBZo6UKAQIECJwm8O1JHnLaIv9+noAAOc/rolYLkDWWLc+kTyBrZqYKAQIEehb4giSv6LnBLfbW8rLeos+cngXIOVo+gazRUoUAAQIELkrgn5J8FKJ6AQGyzlSArLFseSZ9AlkzM1UIECDQq8CLk1yr1+a23FfLy3rLTof0LkAeonT6mpZnUoA8fR5WECBAYMsCD0hyzy1voNfeW17WvRpU9SVA1ki2PJMCZM3MVCFAgECvAl+Z5Jd7bW7LfbW8rLfsdEjvAuQhSqevaXkmBcjT52EFAQIEtixwySR/s+UN9Np7y8u6V4OqvgTIGsmWZ1KArJmZKgQIEOhR4PVJPqPHxvbQU8vLeg9eF7UHAbJmwi3PpABZMzNVCBAg0KPAE5J8Q4+N7aGnlpf1HrwEyOWn2PJMCpDLz9MbCBAgsJbAtyV5xFov3/t7W17We7f0CWTNhFueSQGyZmaqECBAoEeBKyf5/R4b20NPLS/rPXj5BHL5KbY8kwLk8vP0BgIECKwh8K4kF1vjxaO8s+VlvXdTn0DWTLjlmRQga2amCgECBHoT+LUkX9pbU3vqp+VlvSe3C9qLAFkz4ZZnUoCsmZkqBAgQ6E3g/knu3VtTe+qn5WW9JzcBcrlptjyTAuRyc1SZAAECawp8RZJnrtnA3t/d8rLeu6VPIGsm3PJMCpA1M1OFAAECvQl8XJK/662pPfXT8rLek5tPIJebZsszKUAuN0eVCRAgsJbAa5N81lovH+W9LS/rvZv6BLJmwi3PpABZMzNVCBAg0JPAY5PctqeG9thLy8t6j34fvCcBsmbCLc+kAFkzM1UIECDQk8C3JvmJnhraYy8tL+s9+gmQ9VNteSYFyPr5qUiAAIG1Ba6Q5A/WbmLv7295We/d0ieQNRNueSYFyJqZqUKAAIFeBP4+yX/opZk999Hyst6z47Q3AbJmwi3PpABZMzNVCBAg0IvA85LcoJdm9txHy8t6z44CZN10W55JAbJubioRIECgB4HvSXKfHhrZew8tL+u9W/oEsmbCLc+kAFkzM1UIECDQi8CNkjy7l2b23EfLy3rPjj6BrJtuyzMpQNbNTSUCBAj0IHDxJO/ooZG999Dyst67pU8gaybc8kwKkDUzU4UAAQI9CPxhks/toZERemh5We/dU4CsmXDLMylA1sxMFQIECPQg8Ogkt++hkRF6aHlZ791TgKyZcMszKUDWzEwVAgQI9CBwuySP6aGREXpoeVnv3VOArJlwyzMpQNbMTBUCBAj0IPDZSf6oh0ZG6KHlZb13TwGyZsItz6QAWTMzVQgQILC2wNuSXGLtJkZ6f8vLeu+uAmTNhFueSQGyZmaqECBAYG2BX03y5Ws3MdL7W17We3cVIGsm3PJMCpA1M1OFAAECawt8d5LvXbuJkd7f8rLeu6sAWTPhlmdSgKyZmSoECBBYW+D6SZ6/dhMjvb/lZb13VwGyZsItz6QAWTMzVQgQILC2wMWSvGvtJkZ6f8vLeu+uAmTNhFueSQGyZmaqECBAYE2B309y5TUbGPHdLS/rvfsKkDUTbnkmBciamalCgACBNQUeleQOazYw4rtbXtZ79xUgaybc8kwKkDUzU4UAAQJrCtwmyePWbGDEd7e8rPfuK0DWTLjlmRQga2amCgECBNYUuGyS163ZwIjvbnlZ791XgKyZcMszKUDWzEwVAgQIrCXwl0k+ca2Xj/zelpf13p0FyJoJtzyTAmTNzFQhQIDAWgLPSHKTtV4+8ntbXtZ7dxYgaybc8kwKkDUzU4UAAQJrCdwryfev9fKR39vyst67swBZM+GWZ1KArJmZKgQIEFhL4LpJpv8u99VYoOVl3XhrzV8nQNaQtzyTAmTNzFQhQIDAGgL/muRjkrxnjZeP/s6Wl/XerQXImgm3PJMCZM3MVCFAgMAaAi9P8oVrvNg7k5aX9d69BciaCbc8kwJkzcxUIUCAwBoCD0typzVe7J0CZOUZECBrNAXIGkdVCBAgsHeBr0/yxL1vstf9tbysezWo6kuArJFseSZ9AlkzM1UIECCwhsBlkvzZGi/2Tp9AVp4BAbJGU4CscVSFAAECexZ4U5JP3fMGe99by8u6d4tj+xMgjxU85/mWZ9InkDUzU4UAAQKtBX4pyS1av9T7zhNoeVnv3V2ArJlwyzMpQNbMTBUCBAi0FvjOJA9s/VLvEyCXOAMCZI2qAFnjqAoBAgT2LHDNJC/Z8wZ731vLy7p3i2P7EyCPFTzn+ZZn0ieQNTNThQABAi0F3nvyA8T/ueVLvetDBVpe1nu3FyBrJtzyTAqQNTNThQABAi0FXprk6i1f6F0fLtDyst67vwBZM+GWZ1KArJmZKgQIEGgp8ONJ7tLyhd4lQC55BgTIGl0BssZRFQIECOxV4D8n+fm9bm4r+2p5WW/F5Kx9CpBnlfvQ51qeSZ9A1sxMFQIECLQU+LQkb2z5Qu/yCeSSZ0CArNEVIGscVSFAgMAeBabfPDP9BhpfKwu0vKxX3urirxcga4hbnkmfQNbMTBUCBAi0Enhyklu1epn3XLhAy8t673MQIGsm3PJMCpA1M1OFAAECrQT+e5IfbvUy7xEgW5wBAbJGWYCscVSFAAECexSYfnzP9GN8fK0s0PKyXnmri79egKwhbnkmfQJZMzNVCBAg0ELgXUn+XRL3bQvtU97R8rLuYLuLtuBA1/C2PJMCZM3MVCFAgEALgRcnuVaLF3nH6QItL+vTu9n2CgGyZn4tz6QAWTMzVQgQINBC4MFJ7tbiRd5xukDLy/r0bra9QoCsmV/LMylA1sxMFQIECLQQ+Ookv9DiRd5xukDLy/r0bra9QoCsmV/LMylA1sxMFQIECLQQ+OQkf9HiRd5xukDLy/r0bra9QoCsmV/LMylA1sxMFQIECCwt8Nokn7X0S9Q/XKDlZX14V9tcKUDWzK3lmRQga2amCgECBJYW+NkkX7f0S9Q/XKDlZX14V9tcKUDWzK3lmRQga2amCgECBJYW+G9Jfmzpl6h/uEDLy/rwrra5UoCsmVvLMylA1sxMFQIECCwtcNUkL1v6JeofLtDysj68q22uFCBr5tbyTAqQNTNThQABAksKvCPJxZd8gdrzBVpe1vO729YTAmTNvFqeSQGyZmaqECBAYEmBFyS53pIvUHu+QMvLen5323pCgKyZV8szKUDWzEwVAgQILCnwwCTfueQL1J4v0PKynt/dtp4QIGvm1fJMCpA1M1OFAAECSwrcIskvLfkCtecLtLys53e3rScEyJp5tTyTAmTNzFQhQIDAkgKXSvJXS75A7fkCLS/r+d1t6wkBsmZeLc+kAFkzM1UIECCwlMBrklx+qeLqnl2g5WV99i638aQAWTOnlmdSgKyZmSoECBBYSuBxSW6zVHF1zy7Q8rI+e5fbeFKArJlTyzMpQNbMTBUCBAgsJXDnJA9dqri6ZxdoeVmfvcttPClA1syp5ZkUIGtmpgoBAgSWEvj8JK9cqri6ZxdoeVmfvcttPClA1syp5ZkUIGtmpgoBAgSWEHhbkkssUVjN4wVaXtbHd9t3BQGyZj4tz6QAWTMzVQgQILCEwHOSfNkShdU8XqDlZX18t31XECBr5tPyTAqQNTNThQABAksI3D/JvZcorObxAi0v6+O77buCAFkzn5ZnUoCsmZkqBAgQWELgpkmevkRhNY8XaHlZH99t3xUEyJr5tDyTAmTNzFQhQIDAEgLT33+c/h6krw4FWl7WHW6/tCUBsoaz5ZkUIGtmpgoBAgSqBX4/yZWri6pXJ9Dysq7rus9KAmTNXFqeSQGyZmaqECBAoFrgp5J8c3VR9eoEWl7WdV33WUmArJlLyzMpQNbMTBUCBAhUC9wxySOri6pXJ9Dysq7rus9KAmTNXFqeSQGyZmaqECBAoFrgSkleVV1UvTqBlpd1Xdd9VhIga+bS8kwKkDUzU4UAAQKVAn+V5FKVBdWqF2h5Wdd331dFAbJmHi3PpABZMzNVCBAgUCnwjCQ3qSyoVr1Ay8u6vvu+KgqQNfNoeSYFyJqZqUKAAIFKgfsluW9lQbXqBVpe1vXd91VRgKyZR8szKUDWzEwVAgQIVArcOMmzKguqVS/Q8rKu776vigJkzTxankkBsmZmqhAgQKBKYLpLPy7J/6oqqM4yAi0v62V20E9VAbJmFi3PpABZMzNVCBAgUCXwiiRfUFVMneUEWl7Wy+2ij8oCZM0cWp5JAbJmZqoQIECgSmD62Y/Tz4D01blAy8u6c4qj2xMgjyZ8f4GWZ1KArJmZKgQIEKgSuH2SR1cVU2c5gZaX9XK76KOyAFkzh5ZnUoCsmZkqBAgQqBL43CR/WFVMneUEWl7Wy+2ij8oCZM0cWp5JAbJmZqoQIECgQuDNSS5dUUiN5QVaXtbL72bdNwiQNf4tz6QAWTMzVQgQIFAh8LQkN68opMbyAi0v6+V3s+4bBMga/5ZnUoCsmZkqBAgQqBC4d5L7VxRSY3mBlpf18rtZ9w0CZI1/yzMpQNbMTBUCBAhUCNwwyXMrCqmxvEDLy3r53az7BgGyxr/lmRQga2amCgECBI4VeN/JDxB/57GFPN9GoOVl3WZH671FgKyxb3kmBciamalCgACBYwV+K8kXH1vE8+0EWl7W7Xa1zpsEyBr3lmdSgKyZmSoECBA4VuChSe58bBHPtxNoeVm329U6bxIga9xbnkkBsmZmqhAgQOBYgdskedyxRTzfTqDlZd1uV+u8SYCscW95JgXImpmpQoAAgWMFLpfkj48t4vl2Ai0v63a7WudNAmSNe8szKUDWzEwVAgQIHCPw50k+/ZgCnm0v0PKybr+7tm8UIGu8W55JAbJmZqoQIEDgGIGnJPmaYwp4tr1Ay8u6/e7avlGArPFueSYFyJqZqUKAAIFjBO6Z5AHHFPBse4GWl3X73bV9owBZ493yTAqQNTNThQABAscIXC/JC44p4Nn2Ai0v6/a7a/tGAbLGu+WZFCBrZqYKAQIEzirwj0kukWT6T18bEmh5WW+I5UytCpBnYvuwh1qeSQGyZmaqECBA4KwCL0lyzbM+7Ln1BFpe1uvtss2bBcga55ZnUoCsmZkqBAgQOKvAjyT5jrM+7Ln1BFpe1uvtss2bBcga55ZnUoCsmZkqBAgQOKvA1yd54lkf9tx6Ai0v6/V22ebNAmSNc8szKUDWzEwVAgQInFXgM5P8yVkf9tx6Ai0v6/V22ebNAmSNc8szKUDWzEwVAgQInEXgdUkue5YHPbO+QMvLev3dLtuBAFnj2/JMCpA1M1OFAAECZxH4uSS3PsuDnllfoOVlvf5ul+1AgKzxbXkmBciamalCgACBswjcLcmDz/KgZ9YXaHlZr7/bZTsQIGt8W55JAbJmZqoQIEDgLALXTvKiszzomfUFWl7W6+922Q4EyBrflmdSgKyZmSoECBCYK/COJB+f5L1zH7S+D4GWl3UfO16uCwGyxrblmRQga2amCgECBOYK/FqSL537kPX9CLS8rPvZ9TKdCJA1ri3PpABZMzNVCBAgMFfgh5LcY+5D1vcj0PKy7mfXy3QiQNa4tjyTAmTNzFQhQIDAXIFbJXny3Ies70eg5WXdz66X6USArHFteSYFyJqZqUKAAIG5Ap+e5M/nPmR9PwItL+t+dr1MJwJkjWvLMylA1sxMFQIECMwReE2Sy895wNr+BFpe1v3tvrYjAbLGs+WZFCBrZqYKAQIE5gg8Psk3znnA2v4EWl7W/e2+tiMBssaz5ZkUIGtmpgoBAgTmCNwlyY/PecDa/gRaXtb97b62IwGyxrPlmRQga2amCgECBOYIXD3JS+c8YG1/Ai0v6/52X9uRAFnj2fJMCpA1M1OFAAEChwq8Pcklk/zLoQ9Y16dAy8u6T4G6rgTIGsuWZ1KArJmZKgQIEDhU4DlJvuzQxdb1K9Dysu5XoaYzAbLGseWZFCBrZqYKAQIEDhX4/iT3OnSxdf0KtLys+1Wo6UyArHFseSYFyJqZqUKAAIFDBW6Z5KmHLrauX4GWl3W/CjWdCZA1ji3PpABZMzNVCBAgcKjApyZ506GLretXoOVl3a9CTWcCZI1jyzMpQNbMTBUCBAgcIvCqJFc6ZKE1/Qu0vKz71ziuQwHyOL9zn255JgXImpmpQoAAgUMEfirJNx+y0Jr+BVpe1v1rHNehAHmcnwBZ46cKAQIEehX4tiSP6LU5fc0TECDneV3UagGyxrLlmfQJZM3MVCFAgMAhAldN8rJDFlrTv0DLy7p/jeM6FCCP8/MJZI2fKgQIEOhR4K+SXKrHxvR0NgEB8mxuF/SUAFlj2fJM+gSyZmaqECBA4DSBZyb5itMW+ffbEWh5WW9H5WydCpBnczv/Uy3PpABZMzNVCBAgcJrA/ZLc97RF/v12BFpe1ttROVunAuTZ3ATIGjdVCBAg0LPATZM8vecG9TZPQICc53VRqwXIGsuWZ9InkDUzU4UAAQKnCXxSkreetsi/345Ay8t6Oypn61SAPJubTyBr3FQhQIBArwKvSPIFvTanr7MJCJBnc7ugpwTIGsuWZ9InkDUzU4UAAQIXJfCoJHdAtC+Blpf1vuQ+fDcCZM2EW55JAbJmZqoQIEDgogRun+TRiPYl0PKy3pecALnUPFueSQFyqSmqS4AAgfMErpLk94DsS6DlZb0vOQFyqXm2PJMC5FJTVJcAAQLnCLwlyafA2J9Ay8t6f3ofuiN/hF0z4ZZnUoCsmZkqBAgQuDCBpyW5OZ79CbS8rPenJ0AuMdOWZ1KAXGKCahIgQOA8gf+Z5PuA7E+g5WW9Pz0BcomZtjyTAuQSE1STAAEC5wncKMmzgexPoOVlvT89AXKJmbY8kwLkEhNUkwABAucIvC/J9APE/xbI/gRaXtb70xMgl5hpyzMpQC4xQTUJECBwjsBvJ/kiGPsUaHlZ71PwvF35JpqaCbc8kwJkzcxUIUCAwAUJPDTJndHsU6DlZb1PQQGyeq4tz6QAWT099QgQIHCewG2TPBbIPgVaXtb7FBQgq+fa8kwKkNXTU48AAQLnCXxmkj8Bsk+Blpf1PgUFyOq5tjyTAmT19NQjQIDAOQLPTXJDGPsVaHlZ71fxnJ35O5A1E255JgXImpmpQoAAgfML3C3Jg7HsV6DlZb1fRQGycrYtz6QAWTk5tQgQIHCewOWTvAbIfgVaXtb7VRQgK2fb8kwKkJWTU4sAAQLnCLwwyXVg7Fug5WW9b0l/hF0135ZnUoCsmpo6BAgQOE/gfyT5QSD7Fmh5We9bUoCsmm/LMylAVk1NHQIECJwncJUkvwdk3wItL+t9SwqQVfNteSYFyKqpqUOAAIFzBF6a5Oow9i/Q8rLeu6bvwq6ZcMszKUDWzEwVAgQInCtwnyTfg2P/Ai0v671rCpA1E255JgXImpmpQoAAgUngvSe/+/p3cexfoOVlvXdNAbJmwi3PpABZMzNVCBAgMAn8UJJ7oBhDoOVlvXdRAbJmwi3PpABZMzNVCBAg8OYkV0vyVhRjCLS8rPcuKkDWTLjlmRQga2amCgECBPzmmcHOQMvLeu+0AmTNhFueSQGyZmaqECAwtsDLT/7u47+MzTDW7lte1nuXFSBrJtzyTAqQNTNThQCBsQW+PskTxyYYb/ctL+u96wqQNRNueSYFyJqZqUKAwLgCz0hyk3G3P+7OW17We1cWIGsm3PJMCpA1M1OFAIFxBa6X5AXjbn/cnbe8rPeuLEDWTLjlmRQga2amCgECYwo8Osntx9y6Xbe8rPeuLUDWTLjlmRQga2amCgEC4wn8RpKvSPKO8bZux5NAy8t67+ICZM2EW55JAbJmZqoQIDCWwD+e/MzHPxhr23b7wQItL+u9ywuQNRNueSYFyJqZqUKAwFgC0yePzxxry3Z7foGWl/Xe9QXImgm3PJMCZM3MVCFAYByBb0vyiHG2a6cXJtDyst77FATImoKD+QAAAAgsSURBVAm3PJMCZM3MVCFAYAyBxya57RhbtcvTBFpe1qf1svV/L0DWTLDlmRQga2amCgEC+xeYftf1pfe/TTs8VKDlZX1oT1tdJ0DWTK7lmRQga2amCgEC+xe4uO+43v+Q5+yw5WU9p68trhUga6bW8kwKkDUzU4UAgX0LXCPJ9GN7fBH4gEDLy3rv7AJkzYRbnkkBsmZmqhAgsE+B9yT5nCR/ts/t2dUxAi0v62P63MKzAmTNlFqeSQGyZmaqECCwP4HXJblCkn/a39bsqEKg5WVd0W/PNQTImum0PJMCZM3MVCFAYF8Cz09y/X1tyW6qBVpe1tW991ZPgKyZSMszKUDWzEwVAgT2I/CYJLfbz3bsZCmBlpf1Unvopa4AWTOJlmdSgKyZmSoECOxD4H5J7ruPrdjF0gItL+ul97J2fQGyZgItz6QAWTMzVQgQ2LbA25LcI8lPb3sbum8p0PKybrmvNd4lQNaotzyTAmTNzFQhQGC7Aj+Z5EFJpm+a8UXgYIGWl/XBTW10oQBZM7iWZ1KArJmZKgQIbE/gBSfB8dnba13HPQi0vKx72O+SPQiQNbotz6QAWTMzVQgQ2I7AG06C48O207JOexRoeVn3uP/KngTIGs2WZ1KArJmZKgQIbEPgR07C41u30a4uexZoeVn37FDRmwBZoZi0PJMCZM3MVCFAoG+BXzkJji/pu03dbUmg5WW9JZez9CpAnkXtw59peSYFyJqZqUKAQH8C70zys0memERw7G8+m++o5WW9eaxTNiBA1ky45ZkUIGtmpgoBAv0I/NFJaJzC45/305ZO9ibQ8rLem9359yNA1ky45ZkUIGtmpgoBAusLPO8kOE6fOP7z+u3oYO8CLS/rvVsKkDUTbnkmBciamalCgMA6Am9KMv3e6unTxunH8vgi0Eyg5WXdbFMrvUiArIFveSYFyJqZqUKAQBuB6UfwvCjJy07+eUWb13oLgQ8XaHlZ791fgKyZcMszKUDWzEwVAgSWEZgC4wtPQuPvJJn+fqMvAl0ItLysu9jwgk0IkDW4Lc+kAFkzM1UIEDhc4O+STP+8/eQ/L+z/nsLiFCB9EehSoOVl3SWApggQIECAAAECBOYJCJDzvKwmQIAAAQIECAwvIEAOfwQAECBAgAABAgTmCQiQ87ysJkCAAAECBAgMLyBADn8EABAgQIAAAQIE5gkIkPO8rCZAgAABAgQIDC8gQA5/BAAQIECAAAECBOYJCJDzvKwmQIAAAQIECAwvIEAOfwQAECBAgAABAgTmCQiQ87ysJkCAAAECBAgMLyBADn8EABAgQIAAAQIE5gkIkPO8rCZAgAABAgQIDC8gQA5/BAAQIECAAAECBOYJCJDzvKwmQIAAAQIECAwvIEAOfwQAECBAgAABAgTmCQiQ87ysJkCAAAECBAgMLyBADn8EABAgQIAAAQIE5gkIkPO8rCZAgAABAgQIDC8gQA5/BAAQIECAAAECBOYJCJDzvKwmQIAAAQIECAwvIEAOfwQAECBAgAABAgTmCQiQ87ysJkCAAAECBAgMLyBADn8EABAgQIAAAQIE5gkIkPO8rCZAgAABAgQIDC8gQA5/BAAQIECAAAECBOYJCJDzvKwmQIAAAQIECAwvIEAOfwQAECBAgAABAgTmCQiQ87ysJkCAAAECBAgMLyBADn8EABAgQIAAAQIE5gkIkPO8rCZAgAABAgQIDC8gQA5/BAAQIECAAAECBOYJCJDzvKwmQIAAAQIECAwvIEAOfwQAECBAgAABAgTmCQiQ87ysJkCAAAECBAgMLyBADn8EABAgQIAAAQIE5gkIkPO8rCZAgAABAgQIDC8gQA5/BAAQIECAAAECBOYJCJDzvKwmQIAAAQIECAwvIEAOfwQAECBAgAABAgTmCQiQ87ysJkCAAAECBAgMLyBADn8EABAgQIAAAQIE5gkIkPO8rCZAgAABAgQIDC8gQA5/BAAQIECAAAECBOYJCJDzvKwmQIAAAQIECAwvIEAOfwQAECBAgAABAgTmCQiQ87ysJkCAAAECBAgMLyBADn8EABAgQIAAAQIE5gkIkPO8rCZAgAABAgQIDC8gQA5/BAAQIECAAAECBOYJCJDzvKwmQIAAAQIECAwvIEAOfwQAECBAgAABAgTmCQiQ87ysJkCAAAECBAgMLyBADn8EABAgQIAAAQIE5gkIkPO8rCZAgAABAgQIDC8gQA5/BAAQIECAAAECBOYJCJDzvKwmQIAAAQIECAwvIEAOfwQAECBAgAABAgTmCQiQ87ysJkCAAAECBAgMLyBADn8EABAgQIAAAQIE5gkIkPO8rCZAgAABAgQIDC8gQA5/BAAQIECAAAECBOYJCJDzvKwmQIAAAQIECAwvIEAOfwQAECBAgAABAgTmCQiQ87ysJkCAAAECBAgMLyBADn8EABAgQIAAAQIE5gkIkPO8rCZAgAABAgQIDC8gQA5/BAAQIECAAAECBOYJCJDzvKwmQIAAAQIECAwvIEAOfwQAECBAgAABAgTmCQiQ87ysJkCAAAECBAgMLyBADn8EABAgQIAAAQIE5gkIkPO8rCZAgAABAgQIDC8gQA5/BAAQIECAAAECBOYJCJDzvKwmQIAAAQIECAwvIEAOfwQAECBAgAABAgTmCQiQ87ysJkCAAAECBAgMLyBADn8EABAgQIAAAQIE5gkIkPO8rCZAgAABAgQIDC8gQA5/BAAQIECAAAECBOYJCJDzvKwmQIAAAQIECAwvIEAOfwQAECBAgAABAgTmCQiQ87ysJkCAAAECBAgML/B/Aa8aONwWg8F1AAAAAElFTkSuQmCC\") !important;\n  filter: invert() !important;\n}",
+        "html:not([dark]) segmented-like-dislike-button-view-model\n  like-button-view-model\n  button[aria-pressed=\"true\"]\n  yt-icon { filter: invert(0) !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_fixed_sidebar.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-flexy:not([theater]):not([fullscreen]):not(\n    [show-engagement-panel-scrim__]\n  )\n  #secondary-inner { position: fixed;\n  overflow-x: hidden;\n  overflow-y: auto;\n  height: calc(\n    100vh - var(--ytd-watch-flexy-masthead-height) - var(--ytd-margin-6x) * 2\n  );\n  max-width: var(--ytd-watch-flexy-sidebar-width);\n  scrollbar-width: thin !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_grayscale_comments_profile_pictures.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".ytd-comments #author-thumbnail { filter: grayscale(1) !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_grayscale_video_player.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-flexy video { filter: grayscale(1) !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_all_buttons_under_player.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-metadata #actions",
+        "ytd-watch-metadata #owner #subscribe-button",
+        "ytd-watch-metadata #owner #sponsor-button"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_badge_fundraiser.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-metadata .ytBadgeShapeCommerce"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_badge_verified.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-metadata ytd-video-owner-renderer #channel-name ytd-badge-supported-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_button_clip.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytd-app) #actions-inner button-view-model:has(path[d=\"M6 2.002a4 4 0 102.03 7.445L10.586 12l-2.554 2.555a4 4 0 101.414 1.414L12 13.416l7.07 7.071a2 2 0 002.829 0L9.446 8.032A4 4 0 006 2.002Zm8.826 8.588 7.073-7.074a2 2 0 00-2.828 0l-5.66 5.66 1.415 1.414ZM8 6a2 2 0 11-4 0 2 2 0 014 0Zm0 12a2 2 0 11-4 0 2 2 0 014 0Z\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_button_download.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#actions-inner ytd-download-button-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_button_join.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-metadata #sponsor-button"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_button_like_dislike.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-metadata segmented-like-dislike-button-view-model"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_button_more.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytd-app) ytd-watch-metadata yt-button-shape:has(path[d=\"M6 10a2 2 0 100 4 2 2 0 000-4Zm6 0a2 2 0 100 4 2 2 0 000-4Zm6 0a2 2 0 100 4 2 2 0 000-4Z\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_button_save.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#actions-inner yt-button-view-model:has(path[d*=\"M19 2H5a2 2 0 00-2 2v16.887c0 1.266 1.382 2.048 2.469 1.399L12 18.366l6.531 3.919c1.087.652 2.469-.131 2.469-1.397V4a2 2 0 00-2-2ZM5 20.233V4h14v16.233l-6.485-3.89-.515-.309-.515.309L5 20.233Z\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_button_share.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "html:has(ytd-app) ytd-watch-metadata button[aria-label=\"Share\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_button_subscribe.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-metadata #subscribe-button"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_button_thanks.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#actions-inner yt-button-view-model:has(path[d=\"M11 17h2v-1h1c.55 0 1-.45 1-1v-3c0-.55-.45-1-1-1h-3v-1h4V8h-2V7h-2v1h-1c-.55 0-1 .45-1 1v3c0 .55.45 1 1 1h3v1H9v2h2v1zm5.5-15c-1.74 0-3.41.88-4.5 2.28C10.91 2.88 9.24 2 7.5 2 4.42 2 2 4.64 2 7.99c0 4.12 3.4 7.48 8.55 12.58L12 22l1.45-1.44C18.6 15.47 22 12.11 22 7.99 22 4.64 19.58 2 16.5 2zm-3.75 17.85-.75.74-.74-.73-.04-.04C6.27 14.92 3 11.69 3 7.99 3 5.19 4.98 3 7.5 3c1.4 0 2.79.71 3.71 1.89L12 5.9l.79-1.01C13.71 3.71 15.1 3 16.5 3 19.02 3 21 5.19 21 7.99c0 3.7-3.28 6.94-8.25 11.86z\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_comment_add_textfield.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".ytd-comments ytd-comments-header-renderer #simple-box",
+        ".ytd-comments ytd-comments-header-renderer #title {  margin-bottom: 0px !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_comment_button_dislike.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".ytd-comments ytd-comment-engagement-bar #dislike-button"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_comment_button_like.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".ytd-comments ytd-comment-engagement-bar #like-button"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_comment_button_reply.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".ytd-comments ytd-comment-engagement-bar #reply-button-end"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_comment_creator_heart.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".ytd-comments ytd-comment-engagement-bar #creator-heart"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_comment_likes_count.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".ytd-comments ytd-comment-engagement-bar #vote-count-middle"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_comment_teaser.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#comment-teaser"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_comments.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".ytd-comments",
+        "#comment-teaser",
+        "ytd-shorts ytd-engagement-panel-title-header-renderer #title-container",
+        "ytd-shorts ytd-engagement-panel-title-header-renderer #menu"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_comments_profile_pictures.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".ytd-comments #author-thumbnail",
+        ".ytd-comments ytd-comment-replies-renderer .expander-header { margin-left: -56px !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_comments_published_time.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".ytd-comments #header-author #published-time-text"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_comments_replies.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".ytd-comments #replies"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_comments_sort_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".ytd-comments ytd-comments-header-renderer #sort-menu",
+        " ytd-shorts ytd-engagement-panel-title-header-renderer #menu"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_comments_usernames.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".ytd-comments #header-author #author-text",
+        ".ytd-comments #author-comment-badge"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_creator_avatar.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-metadata ytd-video-owner-renderer #avatar",
+        "ytd-watch-metadata ytd-video-description-infocards-section-renderer #header #thumbnail"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_creator_subscribers_counter.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-metadata ytd-video-owner-renderer #owner-sub-count",
+        "ytd-watch-metadata ytd-video-description-infocards-section-renderer #header #header-text #subtitle",
+        "ytd-watch-metadata ytd-structured-description-channel-lockup-renderer #text-wrapper #subscriber-count"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_creator_username.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-metadata ytd-video-owner-renderer #channel-name",
+        "ytd-watch-metadata ytd-video-description-infocards-section-renderer #header #header-text #title"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_description.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-metadata #description"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_doctor_license.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-metadata ytd-info-panel-content-renderer:has(a[href*=\"answer/9795167\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_fundraiser.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#donation-shelf"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_includes_paid_promotion.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-player .ytp-paid-content-overlay"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_live_chat.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#chat",
+        "#panels-full-bleed-container"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_merch_shelf.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-flexy ytd-merch-shelf-renderer",
+        "ytd-watch-flexy ytd-ticket-shelf-renderer",
+        "ytd-watch-flexy ytd-offers-shelf-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_metadata_row.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-metadata ytd-metadata-row-container-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_playlist_panel.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#playlist"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_related_categories.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#related yt-related-chip-cloud-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_related_playlists.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-next-secondary-results-renderer yt-lockup-view-model:has(yt-collections-stack)"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_related_videos.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#related",
+        "ytd-watch-flexy[theater] #columns { justify-content: center !important; }",
+        "html { overflow-x: hidden !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_related_watched_videos.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-next-secondary-results-renderer yt-lockup-view-model:has(.ytThumbnailOverlayProgressBarHostWatchedProgressBarSegment)"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_shorts_from_sidebar.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#related ytd-compact-video-renderer:has(a#thumbnail[href*=\"shorts\"])",
+        "#related ytd-reel-shelf-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_shorts_in_description.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-metadata #description ytd-reel-shelf-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_suggestions_ads.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#related #player-ads",
+        "#related ytd-in-feed-ad-layout-renderer",
+        "panel-ad-header-image-lockup-view-model"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_video_description_hashtags.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-metadata a[href*=\"hashtag\"]",
+        "ytd-watch-metadata #ytd-watch-info-text #info a[href*=\"playlist\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_video_likes_counter.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-metadata segmented-like-dislike-button-view-model .ytSpecButtonShapeNextButtonTextContent",
+        "ytd-watch-metadata segmented-like-dislike-button-view-model .ytSpecButtonShapeNextIcon { margin-right: 0px !important; margin-left: 0px !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_video_published_time.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-info-text #info span:nth-child(3), ytd-video-primary-info-renderer #info-strings yt-formatted-string"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_video_title.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-metadata #above-the-fold #title h1"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_hide_video_views_counter.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-info-text #info span:nth-child(1)",
+        "ytd-watch-info-text #info span:nth-child(2)",
+        "ytd-video-primary-info-renderer #count ytd-video-view-count-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_minimal_description.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-metadata #bottom-row #description-inline-expander",
+        "ytd-watch-metadata[description-collapsed] #description.ytd-watch-metadata { background: none !important; }",
+        "ytd-watch-metadata[description-collapsed] #description.ytd-watch-metadata { cursor: inherit !important; }",
+        "ytd-watch-metadata #description-inner { margin-left: 0px !important; }",
+        "ytd-watch-metadata #description { background: none !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_panels_max_height.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-watch-flexy {\n  --ytd-watch-flexy-comments-panel-max-height: calc(\n    100vh - var(--ytd-watch-flexy-masthead-height) - var(--ytd-margin-6x) * 2\n  ) !important;\n  --ytd-watch-flexy-panel-max-height: calc(\n    100vh - var(--ytd-watch-flexy-masthead-height) - var(--ytd-margin-6x) * 2\n  ) !important;\n  --ytd-watch-flexy-chat-max-height: calc(\n    100vh - var(--ytd-watch-flexy-masthead-height) - var(--ytd-margin-6x) * 2\n  ) !important;\n}"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_page_sidebar_disable_infinite_scrolling.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#related ytd-continuation-item-renderer"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_airplay_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#ytd-player .ytp-airplay-button"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_autoplay_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#ytd-player .ytp-button[data-tooltip-target-id=\"ytp-autonav-toggle-button\"]"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_chapters_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#ytd-player .ytp-chapter-container"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_end_screen_infos.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".ytp-ce-element.ytp-ce-element"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_end_screen_suggestions.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".html5-video-player.ended-mode .ytp-autonav-endscreen-countdown-overlay"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_full_screen_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#ytd-player .ytp-fullscreen-button"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_miniplayer_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#ytd-player .ytp-miniplayer-button",
+        ".ytp-popup .ytp-menuitem:has(path[d=\"M21.20 3.01C21.66 3.05 22.08 3.26 22.41 3.58C22.73 3.91 22.94 4.33 22.98 4.79L23 5V19C23.00 19.49 22.81 19.97 22.48 20.34C22.15 20.70 21.69 20.93 21.20 20.99L21 21H3L2.79 20.99C2.30 20.93 1.84 20.70 1.51 20.34C1.18 19.97 .99 19.49 1 19V13H3V19H21V5H11V3H21L21.20 3.01ZM1.29 3.29C1.10 3.48 1.00 3.73 1.00 4C1.00 4.26 1.10 4.51 1.29 4.70L5.58 9H3C2.73 9 2.48 9.10 2.29 9.29C2.10 9.48 2 9.73 2 10C2 10.26 2.10 10.51 2.29 10.70C2.48 10.89 2.73 11 3 11H9V5C9 4.73 8.89 4.48 8.70 4.29C8.51 4.10 8.26 4 8 4C7.73 4 7.48 4.10 7.29 4.29C7.10 4.48 7 4.73 7 5V7.58L2.70 3.29C2.51 3.10 2.26 3.00 2 3.00C1.73 3.00 1.48 3.10 1.29 3.29ZM19.10 11.00L19 11H12L11.89 11.00C11.66 11.02 11.45 11.13 11.29 11.29C11.13 11.45 11.02 11.66 11.00 11.89L11 12V17C10.99 17.24 11.09 17.48 11.25 17.67C11.42 17.85 11.65 17.96 11.89 17.99L12 18H19L19.10 17.99C19.34 17.96 19.57 17.85 19.74 17.67C19.90 17.48 20.00 17.24 20 17V12L19.99 11.89C19.97 11.66 19.87 11.45 19.70 11.29C19.54 11.13 19.33 11.02 19.10 11.00ZM13 16V13H18V16H13Z\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_more_from_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#ytd-player .ytp-chrome-top-buttons .ytp-button.ytp-cards-button"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_most_replayed_on_hover.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#ytd-player .ytp-heat-map-container"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_play_next_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "a.ytp-next-button"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_play_pause_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#ytd-player .ytp-play-button:has(path[d=\"M 17 8.6 L 10.89 4.99 C 9.39 4.11 7.5 5.19 7.5 6.93 C 7.5 6.93 7.5 6.93 7.5 6.93 L 7.5 29.06 C 7.5 30.8 9.39 31.88 10.89 31 C 10.89 31 10.89 31 10.89 31 L 17 27.4 C 17 27.4 17 27.4 17 27.4 C 17 27.4 17 27.4 17 27.4 L 17 8.6 C 17 8.6 17 8.6 17 8.6 C 17 8.6 17 8.6 17 8.6 Z M 17 8.6 L 17 8.6 C 17 8.6 17 8.6 17 8.6 C 17 8.6 17 8.6 17 8.6 V 27.4 C 17 27.4 17 27.4 17 27.4 C 17 27.4 17 27.4 17 27.4 L 33 18 C 33 18 33 18 33 18 C 33 18 33 18 33 18 V 18 L 17 8.6 C 17 8.6 17 8.6 17 8.6 C 17 8.6 17 8.6 17 8.6 Z\"])",
+        "#ytd-player .ytp-play-button:has(path[d=\"M 12.75 4.5 L 9.75 4.5 C 9.15 4.5 8.58 4.73 8.15 5.15 C 7.73 5.58 7.5 6.15 7.5 6.75 L 7.5 29.25 C 7.5 29.84 7.73 30.41 8.15 30.84 C 8.58 31.26 9.15 31.5 9.75 31.5 L 12.75 31.5 C 13.34 31.5 13.91 31.26 14.34 30.84 C 14.76 30.41 15 29.84 15 29.25 L 15 6.75 C 15 6.15 14.76 5.58 14.34 5.15 C 13.91 4.73 13.34 4.5 12.75 4.5 Z M 26.25 4.5 L 23.25 4.5 C 22.65 4.5 22.08 4.73 21.65 5.15 C 21.23 5.58 21 6.15 21 6.75 V 29.25 C 21 29.84 21.23 30.41 21.65 30.84 C 22.08 31.26 22.65 31.5 23.25 31.5 L 26.25 31.5 C 26.84 31.5 27.41 31.26 27.84 30.84 C 28.26 30.41 28.5 29.84 28.5 29.25 V 6.75 L 28.5 6.75 C 28.5 6.15 28.26 5.58 27.84 5.15 C 27.41 4.73 26.84 4.5 26.25 4.5 Z\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_replay_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        ".html5-video-player.ended-mode .ytp-play-button"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_settings_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#ytd-player .ytp-settings-button"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_shadow_around_player_bar.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#ytd-player .ytp-gradient-bottom"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_subtitles_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#ytd-player .ytp-subtitles-button"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_theater_mode_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#ytd-player .ytp-size-button"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_video_time.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#ytd-player .ytp-time-display"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_video_watermark.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#ytd-player .iv-branding .branding-img-container"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_hide_volume_button.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "#ytd-player .ytp-volume-area"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_video_player_remove_corner_radius.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-player { border-radius: 0px !important; }"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_you_page_hide_section_history.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse #primary ytd-rich-section-renderer:has(a[href=\"/feed/history\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_you_page_hide_section_liked_videos.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse #primary ytd-rich-section-renderer:has(#image-container a[href*=\"/playlist?list=LL\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_you_page_hide_section_playlists.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse #primary ytd-rich-section-renderer:has(a[href=\"/feed/playlists\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_you_page_hide_section_watch_later.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse #primary ytd-rich-section-renderer:has(a[href*=\"/playlist?list=WL\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_you_page_hide_section_your_clips.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse #primary ytd-rich-section-renderer:has(a[href=\"/feed/clips\"])"
+      ],
+      "platform": "desktop"
+    },
+    {
+      "id": "effect.binding.untrap.global.global.untrap_you_page_hide_your_avatar.desktop.legacy-styles",
+      "kind": "legacy_styles",
+      "payload": [
+        "ytd-browse #header #page-header yt-decorated-avatar-view-model"
+      ],
+      "platform": "desktop"
+    }
+  ],
+  "platform": "desktop",
+  "productId": "untrap",
+  "schemaVersion": 1
+}
