@@ -2824,3 +2824,5 @@
 [2026-11-26 09:58:58.095] [info]  [NAPI] [INFO] ssh_agent::authorization: Allowing list request.
 [2026-11-26 09:59:22.449] [info]  [NAPI] [INFO] ssh_agent::server::session_bind: verified fingerprint=SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU is_forwarding=false
 [2026-11-26 09:59:22.449] [info]  [NAPI] [INFO] ssh_agent::authorization: Allowing list request.
+[2026-12-20 06:48:21.031] [info]  [NAPI] [INFO] ssh_agent::server::session_bind: verified fingerprint=SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU is_forwarding=false
+[2026-12-20 06:48:21.032] [info]  [NAPI] [INFO] ssh_agent::authorization: Allowing list request.
